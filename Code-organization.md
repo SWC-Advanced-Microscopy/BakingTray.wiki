@@ -1,11 +1,10 @@
 An understanding of the classes that handle motion of the stage, PIFOC, and vibrotome are only necessary for users who wish to modify the code. 
 
 The system uses five linear motion devices:
-
-a) x and y stages for tile scanning and cutting.
-b) a linear actuator for vertical motion of the x and y stages before cutting.
-c) a PIFOC for rapid imaging of multiple optical sections in one physical section.
-d) an coarse objective z-stage for positioning the imaging plane at the cutting plane
+- x and y stages for tile scanning and cutting.
+- a linear actuator for vertical motion of the x and y stages before cutting.
+- a PIFOC for rapid imaging of multiple optical sections in one physical section.
+- an coarse objective z-stage for positioning the imaging plane at the cutting plane
 
 The design principle of Baking Tray is that each hardware item is associated with an abstract class. 
 Hardware are grouped in reasonable ways using classes. e.g.
