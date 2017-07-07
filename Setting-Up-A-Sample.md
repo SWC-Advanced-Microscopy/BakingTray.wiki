@@ -1,2 +1,2 @@
 ### The ScanImage CHANNELS window
-Select which channels are to be saved using the "Save" checkboxes. Select which channels are to be displayed on-screen during acquisition using the "Display" checkboxes. These settings can not be changed once acquisition commences. 
+Select which channels are to be saved using the "Save" checkboxes. Select which channels are to be displayed on-screen during acquisition using the "Display" checkboxes. You may display channels that will be not be acquired. These settings can not be changed once acquisition commences. 
