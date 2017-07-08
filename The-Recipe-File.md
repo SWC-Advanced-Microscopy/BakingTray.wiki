@@ -12,6 +12,6 @@ A recipe contain settings that are deemed more or less likely to change between 
 * `mosaic.numOpticalPlanes` - Integer defining into how many optical planes the slice should be divided. e.g. if the slice thickness is 0.1 (100 microns) and the number of optical planes is 10 then BakingTray will image 10 sections spaced 10 microns apart. 
 * `mosaic.overlapProportion` - The proportional overlap between adjacent tiles in x/y. A value of "0.05" means 5% overlap. We don't use the overlap to guide tile placement, so this number doesn't have to be large. 
 * `mosaic.sampleSize.[XY]` - The size of the sample in mm along X and Y. 
-* `mosaic.scanmode' - Currently this should be the string `tile`. If other scan modes are added later, such as stage-scannng, or auto-finding the sample then this will be changed.  
+* `mosaic.scanmode` - Currently this should be the string `tile`. If other scan modes are added later, such as stage-scannng, or auto-finding the sample then this will be changed.  
 
 Generally you will edit the recipe via the GUI. 
