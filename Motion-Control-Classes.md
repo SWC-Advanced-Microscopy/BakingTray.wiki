@@ -52,6 +52,6 @@ It performs these actions on one or more `linearstage` stage objects with which 
 The `linearcontroller` contains an `attachedStage` property. 
 To this we attach one stage object. 
 Say a single physical controller handles both the X an Y stages. 
-We would attach it twice: BT.xAxis and BT.yAxis. 
+We would attach it twice: `BT.xAxis` and `BT.yAxis`. 
 Each will have a different stage. 
 The author of the `linearcontroller` for this stage type is responsible for having the controller read which stage it's attacned to and send the correct command out.
