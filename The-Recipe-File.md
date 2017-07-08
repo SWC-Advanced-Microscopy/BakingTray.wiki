@@ -4,7 +4,7 @@ A recipe contain settings that are deemed more or less likely to change between 
 * `sample.ID` - A string defining the name of this sample. This is used to create directory names and so can not include problematic characters. If these are entered they are automatically substituted with something better. 
 * `sample.objectiveName` - The name of the objective. This can be any string and is not used for anything.
 
-* 'mosaic.sectionStartNum` - Number defining the index of the first section. Generally, this should be left at `1`
+* `mosaic.sectionStartNum` - Number defining the index of the first section. Generally, this should be left at `1`
 * `mosaic.numSections` - Integer defining how many sections to take
 * `mosaic.cuttingSpeed` - How fast to cut the block in mm/s
 * `mosaic.cutSize` - How long the cut should be in mm 
