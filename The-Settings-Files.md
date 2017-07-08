@@ -1,0 +1,1 @@
+BakingTray uses configuration files located in the `SETTINGS` directory.
