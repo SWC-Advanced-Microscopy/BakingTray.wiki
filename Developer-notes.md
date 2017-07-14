@@ -4,7 +4,7 @@ You may run BakingTray on any machine with no acquisition hardware or even now S
 Most features should work but simulated mode is less well tested than normal operation. 
 Simulated mode assists in development whilst not at the rig.
 
-### Running a minimal acquisition
+### Running a minimal acquisition and benchmarking
 You can initiate a minimal acquisition with no tile saving and even no GUI by setting up the recipe and then running:
 ```
 >> hBT.runTileScan; hBT.scanner.armScanner; hBT.scanner.initiateTileScan
