@@ -14,3 +14,7 @@ If you have the GUIs open then any relevant listeners in those GUIs will still f
 This is useful for working out things like timing bottlenecks. 
 For example see [issue #23](https://github.com/BaselLaserMouse/BakingTray/issues/23). 
 It's probably a good idea to benchmark a short acquisition if you're made changes to the acquisition GUI or to the `SIBT` tile acquired callback. 
+
+### Caching dynamic values
+Things like the `NumTiles` and `TileStepSize` properties of the recipe are calculated on the fly. 
+So don't access these repeatedly in a time-critical loop. 
