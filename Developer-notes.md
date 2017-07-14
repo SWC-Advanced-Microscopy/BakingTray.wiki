@@ -12,3 +12,5 @@ You can initiate a minimal acquisition with no tile saving and even no GUI by se
 
 If you have the GUIs open then any relevant listeners in those GUIs will still fire.
 This is useful for working out things like timing bottlenecks. 
+For example see [issue #23](https://github.com/BaselLaserMouse/BakingTray/issues/23). 
+It's probably a good idea to benchmark a short acquisition if you're made changes to the acquisition GUI or to the `SIBT` tile acquired callback. 
