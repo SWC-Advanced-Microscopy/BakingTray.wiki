@@ -3,7 +3,7 @@
 * You will need a functioning install of ScanImage 5. 
 Testing has been done with the latest release of ScanImage 5.2 but BakingTray should also work with its premium equivalent. 
 * You will need [supported motion hardware](https://github.com/BaselLaserMouse/BakingTray/tree/master/code/components/motion) or you will have to write your own control classes based on those that already exist. 
-* If you wish to slice the sample, you will need to set up a vibrotome (or use an existing commercial system that is already set up). 
+* By default, without a vibratome on the rig, BakingTray will just do time-lapse serial tile-scans. If you wish to cut the sample after each tile-scan you will need to bolt a vibrotome next to the objective. 
 * Add to your path: `code`, `resources`, and `components` plus its sub-directories. 
 
 
