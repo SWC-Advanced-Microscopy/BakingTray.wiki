@@ -35,10 +35,3 @@ BakingTray was tested on 2016a and should work on later releases.
 You will also need the MATLAB interface.
 If you need to install the SDK to compile the PI drivers, here is how
 http://ch.mathworks.com/matlabcentral/answers/101105-how-do-i-install-microsoft-windows-sdk-7-1
-
-
-
-
-Once ready you can start the software with:
->> BakingTray
-
