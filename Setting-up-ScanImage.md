@@ -174,4 +174,7 @@ Our setup yeilds the following times:
 Now repeat but with 3x10 microns and 370 physical sections
 * 35 hours - 716 microsecond scan lines, 0.98 mics/pix, 2.5 MHz
 
+### Other settings
+* ScanImage has the ability to blank the laser turn-arounds. This is mainly used to avoid photo-damage *in vivo* when using resonant scanners (and to a lesser extent linear scanners). We don't care much about bleaching and photo-damage, since our tissue is dead and we image each frame only once. On the other hand, the blanking can lead to ringing in the amplifier for samples with high autofluoresence or where this bright signal near the tile edges. Disable flyback blanking in ScanImage to minimise these artifacts. 
+
 
