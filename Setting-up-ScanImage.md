@@ -17,6 +17,7 @@ Non-square images are dicussed at the end.
 ### Calibrating the number of microns per pixel
 BakingTray uses the number of microns per pixel reported by ScanImage to determine where to move the stages. 
 If this number is wrong you will get stitching problems and nobody wants stitching problems. 
+You will need to perform these steps when you first set up your system and also if you ever have to replace a scanner, since different scanners have slightly different gains. 
 
 For square resonant images you do the following:
 
