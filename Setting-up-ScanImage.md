@@ -125,7 +125,7 @@ You could avoid this by unchecking "Square Pix", but then you'd have to calcualt
 My solution is the following:
 * Note the two scan multipliers and re-apply them after changing the image size. 
 * Then save a new configuration. You can now re-load it later. It's likely you'll only ever need three or four these, so no big deal. 
-
+* Also see `hBT.scanner.setImageSize` (a method of `SIBT`)
 
 
 ## Z scan settings
