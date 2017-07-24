@@ -10,7 +10,7 @@ So set up this sort of thing and save it as a user settings file which you call 
 Then set up some configuration files for different scan settings. 
 These ".cfg" files will save stuff like the image size, if the pixels are square, the bidirectional scan phase correction, the PMT gains, etc. 
 
-At this point you should [calibrate the number of microns per pixel](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage)
+At this point you should [calibrate the number of microns per pixel](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage).
 
 
 ## Z scan settings
