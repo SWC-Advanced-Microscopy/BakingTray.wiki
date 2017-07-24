@@ -118,12 +118,12 @@ You can automatically apply these settings by doing the following:
 
 Make a `.csv` file that looks like this:
 ```
-objective,pixelsperline,linesperframe,zoom,micronsperpixel,objres
-nikon16x,256,683,1,1.933,59.6
-nikon16x,300,800,1,1.322,58.75
-nikon16x,400,1067,1,1.005,59.6
-nikon16x,512,1365,1,0.785,59.55
-nikon16x,800,2133,1,0.502,59.55
+objective,pixelsperline,linesperframe,zoom,micronsperpixel,fastMult,slowMult,objres
+nikon16x,256,683,1,1.933,0.75,2.0,59.6
+nikon16x,300,800,1,1.322,0.75,2.0,58.75
+nikon16x,400,1067,1,1.005,0.75,2.0,59.6
+nikon16x,512,1365,1,0.785,0.75,2.0,59.55
+nikon16x,800,2133,1,0.502,0.75,2.0,59.55
 ```
 
 And place it in the `SETTINGS` folder and call it `scanImageFrameSizes.csv`.
@@ -134,5 +134,4 @@ BakingTray will find this file and add these resolutions to the Scanner menu in 
 You can then select them and the settings will be applied. 
 The method that does this is `hBT.scanner.setImageSize` (a method of `SIBT`), should you want to apply this at the command line. 
 Alternatively, you can manually change settings in ScanImage. 
-The `hSI.objectiveResolution` is not cached in the ScanImage `.cfg` file. 
-
+The `hSI.objectiveResolution` is not cached in the ScanImage `.cfg` file.
