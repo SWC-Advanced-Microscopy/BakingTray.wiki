@@ -92,7 +92,7 @@ Then re-image and check.
 * Right-click on the channel window and copy data to the base workspace to feed to the measurement function
 
 After this process your slow axis microns per pixel will equal your fast axis microns per pixel. 
-
+There is also a procedure for [fine tuning the stitching accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Fine-tuning-positioning-accuracy).
 
 ### Setting up rectangular images
 The FOV along the fast (X) resonant axis is likely smaller than that along the slow (galvo) axis. 
