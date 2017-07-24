@@ -7,3 +7,5 @@ On the left is the stitching accuracy using the number of microns per pixel obta
 So that's a tiny difference: only 7 nm per pixel! In this case the images shown have been downsampled such that 1 pixel is 2.632 microns. 
 <a href="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/fineTuningStitchingExample_07_2017.png">
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/fineTuningStitchingExample_07_2017.png" /></a>
+
+Once you have the more accurate number for the microns per pixel, you could try running `Grid2MicsPerPixel` using a grid pitch that produces this number. For example, our grid will reliably produce 1.316 microns per pixel using a certain set of scan settings. However, we found stitching accuracy was better at 1.323. So we can instead do `Grid2MicsPerPixel(ImageData,'GridPitch',25.125)`, which produces a microns per pixel value of 1.322. From now on, using this tweaked value for the number of microns per pixel (e.g. when measuring for different objectives or image resolutions) should produce a slightly more accurate value. 
