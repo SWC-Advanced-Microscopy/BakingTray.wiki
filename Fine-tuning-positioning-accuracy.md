@@ -4,6 +4,6 @@ After conducting this procedure (and aligning the stages) you may still see erro
 
 The following image shows the effect of fine-tuning stitching accuracy. 
 On the left is the stitching accuracy using the number of microns per pixel obtained by measuring with a grid (1.316 microns per pixel) on the right is the with this number manually over-ridden to 1.323 microns per pixel.
-So that's a tiny difference: only 7 nm per pixel!
+So that's a tiny difference: only 7 nm per pixel! In this case the images shown have been downsampled such that 1 pixel is 2.632 microns. 
 <a href="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/fineTuningStitchingExample_07_2017.png">
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/fineTuningStitchingExample_07_2017.png" /></a>
