@@ -14,7 +14,7 @@ For square resonant images you do the following:
 * In CONFIGURATION check "Pix=Lin" and "Square Pix"
 * Copy the scan waveforms to an osciloscope with BNC cables and T-connectors
 * Image EM grid (a copper grid will emit visible light when excited at low power with a 2p laser at most wavelengths. e.g. 850 nm will work)
-* Orient your EM grid so that the grid axes run parallel to the imaging axes (it's OK to be a few degress out)
+* Orient your EM grid so that the grid axes run parallel to the imaging axes (it's OK to be a few degrees out)
 * Set zoom to 1
 * Choose 512 x 512 pixels
 
@@ -56,7 +56,7 @@ Finally, you can access the values directly (but in a harder to read format) fro
 ```
 
 Likely the reported image size will be different to that which you measured. 
-This is because you need to tell ScanImage how the number of optcal degrees relates to the number of microns at the sample. 
+This is because you need to tell ScanImage how the number of optical degrees relates to the number of microns at the sample. 
 This is achieved by setting the property `hSI.objectiveResolution` which is the number of microns per degree of scan angle.
 You can just do this at the command line and the value persists across sessions (no need to explicitly save it).
 So you just do:
@@ -93,7 +93,7 @@ This greatly speeds up tile scanning because three times fewer stage motions are
 
 To set up rectangular images that use the whole Y range:
 * First perform the steps for square images because you want the number of volts per degree to be equal for two scan axes. 
-* Now oncheck pix=line in the CONFIGURATION window. 
+* Now uncheck pix=line in the CONFIGURATION window. 
 * Set the slow scan multiplier to a number that's as large as possible. 
 On our setup this is 2.1V
 If you set this value to too large a number you'll get an error about the output buffer being empty.
@@ -107,13 +107,32 @@ You'll now have rectangular frames with a certain number of microns per pixel.
 You can go to "File > Save Configuration As" in ScanImage to allow you allow you to re-load this in the future. 
 E.g. you could call your file "rectangle_078.cfg" for 0.78 micron/pixel images. 
 
-Changing the number of microns per pixel is a bit annoying, unfortunately. 
-Try changing pixels per line with.
-You'll see that ScanImage also changes the scan multipliers. 
-You could avoid this by unchecking "Square Pix", but then you'd have to calcualte how many lines your frame needs. 
 
-My solution is the following:
-* Note the two scan multipliers and re-apply them after changing the image size. 
-* Then save a new configuration. You can now re-load it later. It's likely you'll only ever need three or four these, so no big deal. 
-* Also see `hBT.scanner.setImageSize` (a method of `SIBT`)
+### Important Gotchas
+* The `hSI.objectiveResolution` value varies slightly (but significantly) between different image resolutions. 
+* Some image resolutions produce square images for a given set of scan settings and others do not. Start at 512x512 pixels.
+
+What to do about these things?
+Repeat the above measurements for a range of image sizes and only work with image sizes that produce square pixels. 
+You can automatically apply these settings by doing the following:
+
+Make a `.csv` file that looks like this:
+```
+objective,pixelsperline,linesperframe,zoom,micronsperpixel,objres
+nikon16x,256,683,1,1.933,59.6
+nikon16x,300,800,1,1.322,58.75
+nikon16x,400,1067,1,1.005,59.6
+nikon16x,512,1365,1,0.785,59.55
+nikon16x,800,2133,1,0.502,59.55
+```
+
+And place it in the `SETTINGS` folder and call it `scanImageFrameSizes.csv`.
+All the above image sizes produce images that measure square with the EM grid measuring function. 
+For instance, on our rig the 500 pixels per line setting did not measure square. 
+So we do 512 pixels per line instead, as this did measure square. 
+BakingTray will find this file and add these resolutions to the Scanner menu in the main view window. 
+You can then select them and the settings will be applied. 
+The method that does this is `hBT.scanner.setImageSize` (a method of `SIBT`), should you want to apply this at the command line. 
+Alternatively, you can manually change settings in ScanImage. 
+The `hSI.objectiveResolution` is not cached in the ScanImage `.cfg` file. 
 
