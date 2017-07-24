@@ -1,3 +1,6 @@
 The procedure for using a grid to derive the number of microns per pixel is described [here](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-ScanImage). This is sufficient to get the system working pretty well. You will likely need to conduct this measurement for each image resolution that you plan on using. The number of microns per pixel can vary by about 1% between different image sizes.
 
 After conducting this procedure (and aligning the stages) you may still see errors in tile placement. These errors should be consistent and larger for larger tiles. One way of eliminating them is to tweak the number of microns per pixel in the recipe file and re-stitch with chessboard stitching. This way it's possible to get near-perfect stitching. Then tweak the objective resolution in ScanImage to reflect this new value. 
+
+
+<img srd="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/fineTuningStitchingExample_07_2017.png" />
