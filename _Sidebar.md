@@ -1,0 +1,30 @@
+Getting Started
+
+[Hardware requirements](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware)
+<br />
+[Starting for the first time](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-For-The-First-Time)
+<br />
+[Setting up ScanImage](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-ScanImage)
+ <br />
+[Settings Files](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files)
+
+Calibration procedures
+<br />
+[Calibrating the stages](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage)
+<br />
+[Fine-tuning positioning accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Fine-tuning-positioning-accuracy)
+
+
+Usage Instructions
+<br />
+[Setting up a sample](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-Up-A-Sample)
+
+Developers
+<br />
+[Developer notes](https://github.com/BaselLaserMouse/BakingTray/wiki/Developer-notes)
+<br />
+[Code overview](https://github.com/BaselLaserMouse/BakingTray/wiki/Code-organization)
+<br />
+[Motion control classes](https://github.com/BaselLaserMouse/BakingTray/wiki/Motion-Control-Classes)
+<br />
+[Contributing](https://github.com/BaselLaserMouse/BakingTray/wiki/Contributing-to-BakingTray)
