@@ -1,5 +1,7 @@
-BakingTray is a ScanImage wrapper that performs X/Y tile scanning with a 2-photon microscope. 
+BakingTray is a [ScanImage](https://vidriotechnologies.com/) wrapper that performs serial section 2-photon tomography (STP) within [MATLAB](http://www.mathworks.com/). 
 
+### Getting started
+See [Starting for the first time](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-For-The-First-Time).
 
 ### For Developers 
 [Contributions](https://github.com/BaselLaserMouse/BakingTray/wiki/Contributing-to-BakingTray) are welcome. 
