@@ -8,7 +8,9 @@ Getting Started
  <br />
 [Settings Files](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files)
 
-Calibration procedures
+Calibration
+<br />
+[Basic calibrating procedures](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures)
 <br />
 [Calibrating the stages](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage)
 <br />
