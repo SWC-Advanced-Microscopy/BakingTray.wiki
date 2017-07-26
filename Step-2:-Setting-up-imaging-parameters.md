@@ -2,12 +2,16 @@
 ### Now is a good time to turn on the laser
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/05_power_on_laser.jpg" />
 
+Hit the "Laser" button in the main view then press "Turn On" on the laser window. 
+After hitting this button the text switches to "Turn Off", as shown above.
+The power will increase slowly and eventually the modelock indicator will turn from red to green. 
+
 
 ### Select a directory to which data will be saved
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/06_select_save_directory.jpg" />
 
-Hit the "laser" button in the main view then press "Turn On" on the laser window. 
-After hitting this button the text switches to "Turn Off", as shown above.
+Hit the "Dir" button to select a directory where data will be saved. 
+Your current working directory in MATLAB will be unchanged. 
 
 
 ### Edit the recipe
