@@ -2,7 +2,7 @@
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartingBakingTray/01_start_scanimage.jpg" />
 
 Note we are loading a USR file with custom settings for our system.
-Once started, the USR file configures ScanImage to look like this:
+Once started, the USR file configures ScanImage to look like this (click for full-size version):
 
 <a href="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartingBakingTray/02_scanimage_after_starting.jpg">
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartingBakingTray/02_scanimage_after_starting_thumbnail.jpg" /></a>
