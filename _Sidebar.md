@@ -21,7 +21,7 @@ Usage Instructions
 <br />
 [Step 1: Starting BakingTray](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-1:-Starting-BakingTray)
 <br />
-[Step 2: Setting up imaging parameters](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-2:-Setting-up-imaging-parameters)
+[Step 2: Setting imaging parameters](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-2:-Setting-up-imaging-parameters)
 <br />
 [Setting up a sample](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-Up-A-Sample)
 
