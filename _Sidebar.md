@@ -23,7 +23,7 @@ Usage Instructions
 <br />
 [Step 2: Setting imaging parameters](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-2:-Setting-up-imaging-parameters)
 <br />
-[Step 3: Preparing the sample)](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-3:-Preparing-the-sample)
+[Step 3: Preparing the sample](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-3:-Preparing-the-sample)
 <br />
 [Setting up a sample](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-Up-A-Sample)
 
