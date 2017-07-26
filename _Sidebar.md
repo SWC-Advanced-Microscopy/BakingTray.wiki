@@ -25,6 +25,8 @@ Usage Instructions
 <br />
 [Step 3: Preparing the sample](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-3:-Preparing-the-sample)
 <br />
+[Step 4: Selecting the imaging area](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-4:-Selecting-the-imaging-area)
+<br />
 [Setting up a sample](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-Up-A-Sample)
 
 Developers
