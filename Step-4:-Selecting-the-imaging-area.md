@@ -28,7 +28,7 @@ If the depth varies by more than about 10 microns, cut again and re-measure.
 Usually the surface height stabilises within a 3 cuts.
 Sometimes it takes longer and rarely it alternates in a way that suggests the system is alternating between thick and thin sections. 
 If this happens, switch to cutting thicker sections.
-If this is not an option, try cutting a couple of slighly thicker sections then switch back to your intended section thickness. 
+If this is not an option, try cutting a couple of slightly thicker sections then switch back to your intended section thickness. 
 Once the sample surface is stable, move the objective down about 20 microns beneath the surface. 
 This will be your first imaging depth.
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/23_move_objective_about_20microns_down.jpg" />
