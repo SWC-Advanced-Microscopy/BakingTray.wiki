@@ -64,7 +64,7 @@ This happens because we're very close to the rostral end of the cerebellum and i
 The rest of brain won't look like this and neither would more caudal regions of the cerebellum. 
 More careful fixation might prevent this issue.
 
-### What is the sample is badly framed?
+### What if the sample is badly framed?
 Once the preview scan is complete, the text on the top left of the Acquisition View will report the stage coordinates as the mouse is moved over the preview image. 
 You can use these values directly to set a new front/left position. 
 Enter new values into the Preparation GUI edit boxes for the front/left position.
