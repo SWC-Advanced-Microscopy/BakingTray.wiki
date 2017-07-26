@@ -48,6 +48,7 @@ You might get a warning message at this point if you missed a setup step.
 A new window, the Acquisition View, will appear.
 Press the "Preview Scan" button on the right. 
 This will image the area you selected at low resolution using only one optical plane so you can check if the sample is well positioned.
+
 <a href="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/25_Press_start_then_hit_preview.jpg">
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/25_Press_start_then_hit_preview_thumb.jpg" />
 </a>
@@ -62,3 +63,10 @@ The lateral edges of the cerebellum are dark.
 This happens because we're very close to the rostral end of the cerebellum and it's poorly held in place by the agar. 
 The rest of brain won't look like this and neither would more caudal regions of the cerebellum. 
 More careful fixation might prevent this issue.
+
+### What is the sample is badly framed?
+Once the preview scan is complete, the text on the top left of the Acquisition View will report the stage coordinates as the mouse is moved over the preview image. 
+You can use these values directly to set a new front/left position. 
+Enter new values into the Preparation GUI edit boxes for the front/left position.
+If the area to be imaged needs to be a different size, you can use the tiles as a scale to guide you to choosing a new area to image. 
+You might need to close the Acquisition View to edit the recipe, where these values are entered. 
