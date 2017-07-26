@@ -38,18 +38,18 @@ The reasons for this will become clear in the next steps.
 ### Approach the imaging depth
 
 Likely you will need to slice away some agar or maybe part of you sample before you reach a location where you want to start imaging. e.g. we slice through most of the cerebellum before starting. 
-Here we ask the Prepare GUI to take 3 slices of 350 microns (0.35 mm) each by pressing the highlighed button. 
+Here we ask the Prepare GUI to take 3 slices of 350 microns (0.35 mm) each by pressing the highlighted button. 
 You can change how many slices it will take using the edit box and you can stop at any time with the "STOP SLICING" button. 
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/prepareSample/16_take_a_series_of_thick_slices.jpg" />
 
-We stil aren't through the cerebellum.
-We initially cut very slowly (0.25 mm/s) in case the first slice was accidently very thick. 
-So now we begin cutting a little faster: 0.35 mm/s. 
-Since this is the going to be the cutting speed used during acquisition, the speed text turns green:
+In this case we still aren't through the cerebellum.
+We initially cut very slowly (0.25 mm/s) in case the first slice was accidentally very thick: if you cut a very thick slice too quickly at the start the agar block can become unglued from the slide.  
+We now switch to cutting a little faster: 0.35 mm/s, which is cutting speed to be used during acquisition. 
+To highlight that the preparation cut speed is the same as the production speed, the text turns green:
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/prepareSample/17_gradually_approach_cutting_thickness_1.jpg" />
 
-Note we are also taking thinner slices. 
-We eventually want to take three slices at the same speed and thickness as that use during imaging (60 micron slices for this sample). 
-It is important to take three slices using the final parameters because otherwise the surface height with respect to the blade and objective will be too variable for reliable imaging. 
+In addition to the faster speed, we are also taking thinner slices. 
+We next move down to taking three slices using the final cutting parameters (not shown).
+It generally takes three slices at a given speed and thickness for consistent cutting to be achieved. 
