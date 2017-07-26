@@ -2,7 +2,9 @@ It's now time to find the surface of the sample and decide which area to image.
 
 ### Open the laser shutter
 
-The first job is to open the laser shutter:
+The first job is to open the laser shutter.
+Hit the "Open Shutter" button. 
+Once opened, the button text will switch to "Close Shutter" and Shutter Open indicator will turn from red to green. 
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/20_open_the_laser_shutter.jpg" />
 
@@ -50,8 +52,13 @@ This will image the area you selected at low resolution using only one optical p
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/25_Press_start_then_hit_preview_thumb.jpg" />
 </a>
         
-        
-  
- 
+### The completed preview scan
+The completed preview scan should look something like this:
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/26_completion_of_preview_scan.jpg" />
+
+Don't worry about the tile artifacts, those will be cleaned up. 
+The lateral edges of the cerebellum are dark. 
+This happens because we're very close to the rostral end of the cerebellum and it's poorly held in place by the agar. 
+The rest of brain won't look like this and neither would more caudal regions of the cerebellum. 
+More careful fixation might prevent this issue.
