@@ -7,7 +7,7 @@ Tile artifacts have been removed during image assembly by [StitchIt](https://git
 
 ### Where to go now
 
-* [Setting up the system](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-For-The-First-Time).
+* [Setting up the system](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-For-The-First-Time)
 * [Usage instructions](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-1:-Starting-BakingTray)
 
 ### For Developers 
