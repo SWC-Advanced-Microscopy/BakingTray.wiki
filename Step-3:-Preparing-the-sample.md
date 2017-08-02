@@ -1,6 +1,8 @@
 ### Insert the sample
 The sample is loaded into the microscope in a water bath. 
+Brains are best loaded bulb down and with the ventral side facing the blade.
 The blade is affixed to the blade holder (we use a new blade every 200 to 300 sections). 
+
 
 ### Open the prepare GUI
 
