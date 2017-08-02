@@ -58,7 +58,7 @@ The completed preview scan should look something like this:
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/26_completion_of_preview_scan.jpg" />
 
-Don't worry about the tile artifacts, those will be cleaned up. 
+Don't worry about the tile artifacts, [those will be cleaned up during final image assembly](https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ExampleBrainSliceCorrected.jpg) by [StitchIt](https://github.com/BaselLaserMouse/StitchIt). 
 The lateral edges of the cerebellum are dark. 
 This happens because we're very close to the rostral end of the cerebellum and it's poorly held in place by the agar. 
 The rest of brain won't look like this and neither would more caudal regions of the cerebellum. 
