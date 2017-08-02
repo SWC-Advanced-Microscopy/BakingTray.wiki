@@ -53,3 +53,6 @@ To highlight that the preparation cut speed is the same as the production speed,
 In addition to the faster speed, we are also taking thinner slices. 
 We next move down to taking three slices using the final cutting parameters (not shown).
 It generally takes three slices at a given speed and thickness for consistent cutting to be achieved. 
+
+### Next
+[Step 4: Selecting the imaging area](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-4:-Selecting-the-imaging-area)
