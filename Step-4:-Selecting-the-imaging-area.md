@@ -39,6 +39,7 @@ The rectangular area begins at the front/left coordinates defined in Prepare GUI
 If your sample is not a brain, roughly position the objective at this location and hit the "Set front/left" button.
 If your sample is a brain and you're imaging from cerebellum to the bulb, find the ventral midline (you may see the basilar artery if you're at the right point) and press "Set ventral midline".
 This will automatically set the front/left position.
+For this option to work, the ventral surface will need to need to be facing towards the right as you look at the sample standing in front of the microscope.
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/24_find_the_ventral_midline.jpg" />
 
