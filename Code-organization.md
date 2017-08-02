@@ -23,5 +23,6 @@ The components directory contains code used to drive hardware (`laser`, `motion`
 The `recipe` class handles creation, reading, and processing of sample-specific preferences.
 e.g. Things like the number of tiles, the sample name, the image resolution, etc.
 The `logger` component is used to build detailed log files of the actions undertaken during acquisition. 
+The detailed logs are stored in each section's directory.
 This is used for debugging in scenarios where an unattended acquisition stops seemingly random. 
 The `BakingTray` package contains the GUIs and other functions directly involved in acquisition. 
