@@ -1,5 +1,8 @@
 ### Confirming the beam intensity with z-depth
-To quickly check if how the images look at deeper depths, first confirm that the FAST Z CONTROLS window indicates the correct number of depths and spacing between depths then set the Power/Depth Adjust in POWER CONTROLS to "Default Exponential" and set the constant to around 250:
+To quickly check if how the images look at deeper depths, first confirm that the FAST Z CONTROLS window indicates the correct number of depths and spacing between depths.
+The first time you open the BakingTray Acquisition View the current Z stack parameters are copied to ScanImage.
+Now set Power/Depth Adjust in POWER CONTROLS. 
+If you haven't done this before, try "Default Exponential" and a constant of about around 250:
 
 <a href="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartBake/28_check_z-intensity_and_set_power_and_gain.jpg">
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartBake/28_check_z-intensity_and_set_power_and_gain_thumb.jpg" /></a>
@@ -8,6 +11,9 @@ Place the objecive over the middle of the sample then hit "Grab" in the main Sca
 You should see images of the sample at each depth and hopefully it will look similarly bright at each depth. 
 You can increase the ramp of the power with depth by making the depth constant smaller. 
 Once you have a good value, it can be reused for similar samples.
+Likely no single value will be perfect. 
+For example, in brains the signal is attenuated much faster with depth when imaging white matter compared to gray matter.
+
 
 ### Checking the bidirectional phase correction 
 We will scan bidirectionally for speed. 
