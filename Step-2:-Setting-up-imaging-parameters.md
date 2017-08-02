@@ -40,3 +40,13 @@ Instructions for setting up this menu item if it doesn't exist are [here](https:
 
 Once you have done this, you will see that the image size in ScanImage and Tile Size in BakingTray have updated:   
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/10_image_resolution_selected.jpg" />
+
+
+### The ScanImage CHANNELS window
+Select which channels are to be saved using the "Save" checkboxes. Select which channels are to be displayed on-screen during acquisition using the "Display" checkboxes. 
+You may display channels that will be not be acquired. 
+These settings can not be changed once acquisition commences. 
+Displaying too much data to screen slows down the acquisition. 
+To avoid slowing things down you should either display just one channel, or select multiple channels then in IMAGE CONTROLS set "Volume Display Style" to "Current" and "Display Z Selection" to 0. 
+You will still be able to see all the depths in the BakingTray acquisition preview/progress window.
+You can also use StitchIt to send images to the web for remote monitoring. 
