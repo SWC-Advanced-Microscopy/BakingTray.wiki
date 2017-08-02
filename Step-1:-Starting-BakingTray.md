@@ -17,3 +17,6 @@ Once started, the main BakingTray window appears along with some diagnosic text 
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartingBakingTray/04_BakingTray_started.jpg" />
 
+
+### Next
+[Step 2: Setting imaging parameters](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-2:-Setting-up-imaging-parameters)
