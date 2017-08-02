@@ -1,3 +1,5 @@
+[Home](https://github.com/BaselLaserMouse/BakingTray/wiki)
+
 Getting Started
 <br />
 [Hardware requirements](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware)
