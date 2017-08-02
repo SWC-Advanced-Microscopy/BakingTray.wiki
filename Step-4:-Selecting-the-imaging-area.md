@@ -72,3 +72,6 @@ If the area to be imaged needs to be a different size, you can use the tiles as 
 You might need to close the Acquisition View to edit the recipe, where these values are entered. 
 When the sample is framed to your satisfaction, you can move on. 
 Remember to take into account the changing size of the sample at later sections and also any tilt in the mounting of the sample that might cause it to appear to translate across the imaged field as cutting progresses.
+
+### Next
+[Step 5: Starting the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-5:-Starting-the-acquisition)
