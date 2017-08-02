@@ -50,3 +50,6 @@ Displaying too much data to screen slows down the acquisition.
 To avoid slowing things down you should either display just one channel, or select multiple channels then in IMAGE CONTROLS set "Volume Display Style" to "Current" and "Display Z Selection" to 0. 
 You will still be able to see all the depths in the BakingTray acquisition preview/progress window.
 You can also use StitchIt to send images to the web for remote monitoring. 
+
+### Next
+[Step 3: Preparing the sample](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-3:-Preparing-the-sample)
