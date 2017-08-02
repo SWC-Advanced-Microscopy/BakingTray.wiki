@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartBake/28_check_z-intensity_and_set_power_and_gain_thumb.jpg" />
