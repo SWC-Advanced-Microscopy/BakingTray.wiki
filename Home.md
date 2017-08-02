@@ -5,9 +5,11 @@ Tile artifacts have been removed during image assembly by [StitchIt](https://git
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ExampleBrainSliceCorrected.jpg" />
 
-### Getting started
-See [Starting for the first time](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-For-The-First-Time).
+### Where to go now
+
+* [Setting up the system](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-For-The-First-Time).
+* [Usage instructions](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-1:-Starting-BakingTray)
 
 ### For Developers 
 [Contributions](https://github.com/BaselLaserMouse/BakingTray/wiki/Contributing-to-BakingTray) are welcome. 
-Please read the [developer notes](https://github.com/BaselLaserMouse/BakingTray/wiki/Developer-notes) and [code organizatiob](https://github.com/BaselLaserMouse/BakingTray/wiki/Code-organization) pages. 
+Please read the [developer notes](https://github.com/BaselLaserMouse/BakingTray/wiki/Developer-notes) and [code organization](https://github.com/BaselLaserMouse/BakingTray/wiki/Code-organization) pages. 
