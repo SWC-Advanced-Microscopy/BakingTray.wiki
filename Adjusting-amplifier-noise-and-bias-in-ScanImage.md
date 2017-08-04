@@ -28,3 +28,6 @@ After a little messing around, we now have this (click for larger version showin
 <a href="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/noiseAndBias/after_offset_and_noise_adjust.jpg">
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/noiseAndBias/after_offset_and_noise_adjust_thumb.jpg" />
 </a>
+
+Channel 1 is a little noisier than the others and there are some funny streaks in Channel 2, but overall things are much better. 
+Remember: here we're looking at signals right at the low end of the digitizer's input range.
