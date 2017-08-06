@@ -16,4 +16,11 @@ Edit the BakingTray [settings files](https://github.com/BaselLaserMouse/BakingTr
 Pay particular attention to ensuring that the [stages can not be moved out of bounds](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-stages).
 
 ### Configuring ScanImage
+It is important that you [accurately calibrate](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage) the number of microns per pixel in ScanImage.
+BakingTray uses this number to figure out where to move the stages. 
+Also note the optional [fine-tuning](https://github.com/BaselLaserMouse/BakingTray/wiki/Fine-tuning-positioning-accuracy) procedure.
+Next steps:
 
+* [De-noise and check the bias on your amplifiers](https://github.com/BaselLaserMouse/BakingTray/wiki/Adjusting-amplifier-noise-and-bias-in-ScanImage) since BakingTray disables the ScanImage offset correction. 
+* [Adjust other settings in ScanImage](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-ScanImage)
+  
