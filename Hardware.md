@@ -32,4 +32,4 @@ We are using the following hardware in our Windows 7 acquisition machine:
 BakingTray was tested on 2016a and should work on later releases. 
 * Install [ScanImage](http://scanimage.vidriotechnologies.com/display/SIH/ScanImage+Home)
 * If using PI stages, install the PI drivers for the stages and follow the instructions for setting up the MATLAB PI interface.
-If you need to install the SDK in order to compile the PI drivers, [you may find this link useful](http://ch.mathworks.com/matlabcentral/answers/101105-how-do-i-install-microsoft-windows-sdk-7-1)
+If you need to install the SDK in order to compile the PI drivers, [you may find this link useful](http://ch.mathworks.com/matlabcentral/answers/101105-how-do-i-install-microsoft-windows-sdk-7-1).
