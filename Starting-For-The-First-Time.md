@@ -1,4 +1,4 @@
-
+* Add to your path: `code`, `resources`, and `components` plus its sub-directories. 
 * At the command line run `BakingTray`
 * You will be prompted to [edit the system settings file](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files).
 * The system will then create a file called `componentSettings.m`, which defines the properties of the hardware components the system is running with. Currently there is no "nice" way to edit this. BakingTray will fail to start at this point. You should go back, edit the `componentSettings` file and run `BakingTray` again. There are instructions in the file describing how it should be edited. 
