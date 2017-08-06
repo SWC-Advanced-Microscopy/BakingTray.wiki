@@ -1,6 +1,6 @@
 ### Before you start
 
-* You will need a functioning install of ScanImage 5. 
+* You will need a [suitable PC](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware) and a functioning install of ScanImage 5. 
 Testing has been done with the latest release of ScanImage 5.2 but BakingTray should also work with its premium equivalent and likely also with later versions.
 * Linear scanners will work, but a resonant scanner is recommended for speed and because the system is better tested in resonant mode. 
 Keep in mind that higher speed Cambridge resonant scanners have a smaller angular range and will produce images with more noticeable shot noise since the pixel dwell times are shorter. 
