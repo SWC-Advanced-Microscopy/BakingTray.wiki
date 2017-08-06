@@ -108,7 +108,7 @@ You can go to "File > Save Configuration As" in ScanImage to allow you allow you
 E.g. you could call your file "rectangle_078.cfg" for 0.78 micron/pixel images. 
 
 
-### Important Gotchas
+### Creating a calibration lookup table for different image sizes
 * The `hSI.objectiveResolution` value varies slightly (but significantly) between different image resolutions. 
 * Some image resolutions produce square images for a given set of scan settings and others do not. Start at 512x512 pixels.
 
