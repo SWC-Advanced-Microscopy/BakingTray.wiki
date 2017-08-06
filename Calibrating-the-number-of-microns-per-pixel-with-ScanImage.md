@@ -135,3 +135,6 @@ You can then select them and the settings will be applied.
 The method that does this is `hBT.scanner.setImageSize` (a method of `SIBT`), should you want to apply this at the command line. 
 Alternatively, you can manually change settings in ScanImage. 
 The `hSI.objectiveResolution` is not cached in the ScanImage `.cfg` file.
+
+### Fine adjustment
+You can perform a [fine tuning](https://github.com/BaselLaserMouse/BakingTray/wiki/Fine-tuning-positioning-accuracy) of the number of microns per pixel using the [StitchIt](https://github.com/BaselLaserMouse/StitchIt)  chess-board stitching feature.
