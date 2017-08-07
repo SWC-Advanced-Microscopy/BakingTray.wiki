@@ -30,6 +30,8 @@ Usage Instructions
 [Step 4: Selecting the imaging area](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-4:-Selecting-the-imaging-area)
 <br />
 [Step 5: Starting the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-5:-Starting-the-acquisition)
+<br />
+[Step 6: Concluding the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-6:-Concluding-or-re-starting-the-acquisition)
 
 Developers
 <br />
