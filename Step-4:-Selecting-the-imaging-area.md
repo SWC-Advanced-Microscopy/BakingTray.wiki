@@ -66,11 +66,15 @@ The rest of brain won't look like this and neither would more caudal regions of 
 More careful fixation might prevent this issue.
 
 ### What if the sample is badly framed?
-Once the preview scan is complete, the text on the top left of the Acquisition View will report the stage coordinates as the mouse is moved over the preview image. 
-You can use these values directly to set a new front/left position. 
-Enter new values into the Preparation GUI edit boxes for the front/left position.
-If the area to be imaged needs to be a different size, you can use the tiles as a scale to guide you to choosing a new area to image. 
-You might need to close the Acquisition View to edit the recipe, where these values are entered. 
+You likely now want to change the region of the sample being imaged. 
+The easiest way to do this is to use the box-draw button (the small `B` to the left of the Preview button). 
+Click this, drag a box around the sample then double-click and confirm on the dialog box. 
+You can zoom in and out with the `+` and `-` buttons. 
+In addition, once the preview scan is complete, the text on the top left of the Acquisition View will report the stage coordinates as the mouse is moved over the preview image. 
+You can use these values directly to set a new front/left position in the Prepare GUI edit boxes for the front/left position.
+If the area to be imaged needs to be a different size, you can also manually edit the area to image in the main view (use the tiles as a scale). 
+<img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/26b_drawBox.jpg" />
+ 
 When the sample is framed to your satisfaction, you can move on. 
 Remember to take into account the changing size of the sample at later sections and also any tilt in the mounting of the sample that might cause it to appear to translate across the imaged field as cutting progresses.
 
