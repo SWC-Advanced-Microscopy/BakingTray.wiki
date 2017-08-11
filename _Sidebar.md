@@ -19,7 +19,7 @@ Calibration
 [Fine-tuning positioning accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Fine-tuning-positioning-accuracy)
 
 
-Usage Instructions: setting up a sample
+Instructions: setting up a sample
 <br />
 [Step 1: Starting BakingTray](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-1:-Starting-BakingTray)
 <br />
