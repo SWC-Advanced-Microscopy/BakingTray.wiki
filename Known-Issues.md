@@ -7,3 +7,8 @@ BakingTray has (at least) the following known issues
 
 ### Detailed issues
 * `SIBT.applyScanSettings` applies only hand-picked settings. Not everything. 
+
+
+### Hardware
+
+* PROBLEM. Systems gets hung up during cutting. The V551 stages pick up the cutter through the bath and the controller thinks they have not stabilised. SOLUTION: Mount the cutter more solidly so it can't transmit vibration as easily. Change the settings on the stages so they are more tolerant to small errors. 
