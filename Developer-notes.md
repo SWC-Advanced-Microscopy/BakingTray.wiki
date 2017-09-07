@@ -1,3 +1,6 @@
+This page is currently in note-form and contains a variety of useful information. 
+This content will eventually be categorized more carefully. 
+
 ### Simulated mode
 You may run BakingTray on any machine with no acquisition hardware or even now ScanImage install by running:
 `BakingTray('dummyMode',true)` 
@@ -18,3 +21,11 @@ It's probably a good idea to benchmark a short acquisition if you're made change
 ### Caching dynamic values
 Things like the `NumTiles` and `TileStepSize` properties of the recipe are calculated on the fly. 
 So don't access these repeatedly in a time-critical loop. 
+
+### Running BakingTray with a dummy laser for testing
+Although it's possible to start BakingTray in "dummyMode" (see `help BakingTray`) for running without any hardware, you might want to run with just one hardware component missing. 
+Running with a simulated laser attached is useful, since it allows the acquisition to proceed with the physical laser switched off. Start BakingTray normally then do the following:
+```
+>> hBT.laser=dummyLaser;
+>> hBT.laser.parent=hBT;
+```
