@@ -5,7 +5,7 @@ The so-called "system settings" are those that describe parameters of the rig th
 This includes things like how fast the stages are supposed to move, the settling time of the PIFOC, and general features of the cutting cycle. 
 `BakingTray.settings.readSystemSettings` parses `systemSettings.yml` and creates it if does not already exist.
 You will be prompted to edit the file. 
-The settings of course can be changed at a leter time. 
+The settings of course can be changed at a later time. 
 Here is what each parameter means:
 
 * `SYSTEM.ID` - A string defining the unique name of your microscope. This will allow you to distinguish between different microscopes should you have multiple systems. 
