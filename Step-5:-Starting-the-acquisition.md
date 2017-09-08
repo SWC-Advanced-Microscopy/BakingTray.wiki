@@ -34,4 +34,4 @@ Once you're done with the above, hit "Bake" in the Acquisition View.
 You can now also pause the acquisition (which does not turn off the PMTs), stop it immediately or at the end of the current section. 
 
 ### Next
-[Step 6: Concluding the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-6:-Concluding-or-re-starting-the-acquisition)
+[Step 6: Concluding the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-6:-Concluding-or-restarting-the-acquisition)
