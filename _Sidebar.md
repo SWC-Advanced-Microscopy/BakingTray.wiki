@@ -31,7 +31,7 @@ Instructions: setting up a sample
 <br />
 [Step 5: Starting the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-5:-Starting-the-acquisition)
 <br />
-[Step 6: Concluding the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-6:-Concluding-or-re-starting-the-acquisition)
+[Step 6: Concluding the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-6:-Concluding-or-restarting-the-acquisition)
 
 Developers
 <br />
