@@ -20,6 +20,6 @@ Here is what each parameter means:
 ### Component Settings
 The `componentSettings.m` file defines how the hardware components of the rig are to be set up. 
 It is read by `BakingTray.settings.readComponentSettings` and created if it does not exist.
-Instructions for filling in this file are present in the comments. 
+Instructions for filling in this file are present in the comments of that file. 
 It's **vital** this file is filled in correctly to avoid damage to your system. 
 For instance, the motion limits of the stages are defined in this file and are used to make it impossible for out of bounds motions to be executed. 
