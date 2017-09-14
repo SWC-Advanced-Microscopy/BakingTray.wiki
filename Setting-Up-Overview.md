@@ -1,4 +1,4 @@
-### Before you start
+## Before you start
 
 * You will need a [suitable PC](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware) and a functioning install of ScanImage 5. 
 Testing has been done with the latest release of ScanImage 5.2 but BakingTray should also work with its premium equivalent and likely also with later versions.
@@ -11,21 +11,22 @@ You may use different hardware, as it straightforward to [write the control clas
 * If you wish to cut the sample after each tile-scan you will need to bolt a vibrotome next to the objective.
 The procedure for doing this with a Leica unit is described by [Economo et al](https://elifesciences.org/articles/10566). Also see [Ragan et al](http://www.nature.com/nmeth/journal/v9/n3/abs/nmeth.1854.html?foxtrotcallback=true) for details on sample preparation. 
 
-### Software installation
-* Follow the installation notes for [ScanImage](http://scanimage.vidriotechnologies.com/). 
-* Clone BakingTray and add to you path `code`, `code/resources`, `code/components`, and the sub-directories in `code/components`. You can use the function at `BakingTray/addBTtopath.m` to do this.
+## Software installation
+This proceeds in two steps: 1) Installation and set up of ScanImage. 2) Installation and set up of BakingTray. 
 
 
-### Configuring BakingTray
-Edit the BakingTray [settings files](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files) for your system. 
-Pay particular attention to ensuring that the [stages can not be moved out of bounds](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-stages).
-
-### Configuring ScanImage
-It is important that you [accurately calibrate](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage) the number of microns per pixel in ScanImage.
+### Installation and configuration of ScanImage
+* Install [ScanImage](http://scanimage.vidriotechnologies.com/). 
+* Follow the instructions in "[Setting up ScanImage](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-ScanImage)" to correctly configure the scan settings. 
+* It is important that you [accurately calibrate](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage) the number of microns per pixel in ScanImage.
 BakingTray uses this number to figure out where to move the stages. 
 Also note the optional [fine-tuning](https://github.com/BaselLaserMouse/BakingTray/wiki/Fine-tuning-positioning-accuracy) procedure.
-Next steps:
+* You should now [De-noise and check the bias on your amplifiers](https://github.com/BaselLaserMouse/BakingTray/wiki/Adjusting-amplifier-noise-and-bias-in-ScanImage) since BakingTray disables the ScanImage offset correction. 
 
-* [De-noise and check the bias on your amplifiers](https://github.com/BaselLaserMouse/BakingTray/wiki/Adjusting-amplifier-noise-and-bias-in-ScanImage) since BakingTray disables the ScanImage offset correction. 
-* [Adjust other settings in ScanImage](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-ScanImage)
-  
+ 
+### Install and set up BakingTray
+ * Clone BakingTray and add to you path `code`, `code/resources`, `code/components`, and the sub-directories in `code/components`. You can use the function at `BakingTray/addBTtopath.m` to do this.
+* Follow the instructions in "[Starting BakingTray for the First Time](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-BakingTray-For-The-First-Time)".
+* You will also want to familiarise yourself with the information on the [settings files](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files).
+Pay particular attention to ensuring that the [stages can not be moved out of bounds](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-stages).
+
