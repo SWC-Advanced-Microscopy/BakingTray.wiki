@@ -18,7 +18,7 @@ If this fails, check whether the RAID drivers are installed (look on motherboard
 2) [http://www.askvg.com/how-to-change-sata-hard-disk-mode-from-ide-to-ahci-raid-in-bios-after-installing-windows](http://www.askvg.com/how-to-change-sata-hard-disk-mode-from-ide-to-ahci-raid-in-bios-after-installing-windows)
 
 
-We are using the following hardware in our Windows 7 acquisition machine:
+We are using the following hardware in our Windows 7 acquisition machine to acquire images with resonant scanning:
 
 * i7-6700K @ 4 GHz, 16 GB DDR4-2133 MHz RAM, H170-Pro motherboard
 * Data acquired to: Adaptec RAID 6405E, 4x 6 TB WD Black RAID 0+1 (motherboard RAID should also work and is preferable). 
