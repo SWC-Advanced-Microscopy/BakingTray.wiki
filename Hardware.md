@@ -28,9 +28,13 @@ We are using the following hardware in our Windows 7 acquisition machine:
 * Oxford Semiconductor 4 port PCIe serial adaptor for PIFOC and motion control hardware (laser comms via motherboard serial port). 
 
 
-### Installation
-* Install [MATLAB](https://www.mathworks.com/products/matlab.html). 
-BakingTray was tested on 2016a and should work on later releases. 
-* Install [ScanImage](http://scanimage.vidriotechnologies.com/display/SIH/ScanImage+Home)
-* If using PI stages, install the PI drivers for the stages and follow the instructions for setting up the MATLAB PI interface.
-If you need to install the SDK in order to compile the PI drivers, [you may find this link useful](http://ch.mathworks.com/matlabcentral/answers/101105-how-do-i-install-microsoft-windows-sdk-7-1).
+### Scanning Hardware
+BakingTray works with any scanning hardware and acquisition cards supported by [ScanImage](http://scanimage.vidriotechnologies.com/display/SIH/ScanImage+Home) and has been tested with both linear and resonant scanning. 
+We recommend resonant scanning as it is much faster for high resolution images with only a modest increase in shot noise due to the shorter dwell time.
+We compensate for the shorter dwell time by increasing laser power and decreasing PMT gain. 
+Unlike linear scanning at fast line periods, the bidirectional "comb" artifact is virtually gone with resonant scanning. 
+In addition, we find ScanImage interacts better with BakingTray when running in resonant mode.
+
+### Motion hardware
+We work with PI stages and likely any stages from PI will be supported out of the box.
+BakingTray is modular, so it's easy to add classes to support stages from other manufacturers. 
