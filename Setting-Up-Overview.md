@@ -11,6 +11,12 @@ You may use different hardware, as it straightforward to [write the control clas
 * If you wish to cut the sample after each tile-scan you will need to bolt a vibrotome next to the objective.
 The procedure for doing this with a Leica unit is described by [Economo et al](https://elifesciences.org/articles/10566). Also see [Ragan et al](http://www.nature.com/nmeth/journal/v9/n3/abs/nmeth.1854.html?foxtrotcallback=true) for details on sample preparation. 
 
+## Installing Drivers
+* Install [MATLAB](https://www.mathworks.com/products/matlab.html). 
+BakingTray was tested on 2016a and should work on later releases. 
+* If using PI stages, install the PI drivers for the stages and follow the instructions for setting up the MATLAB PI interface.
+If you need to install the SDK in order to compile the PI drivers, [you may find this link useful](http://ch.mathworks.com/matlabcentral/answers/101105-how-do-i-install-microsoft-windows-sdk-7-1).
+
 ## Software installation
 This proceeds in two steps: 1) Installation and set up of ScanImage. 2) Installation and set up of BakingTray. 
 
