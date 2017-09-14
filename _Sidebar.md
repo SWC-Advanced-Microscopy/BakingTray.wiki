@@ -4,6 +4,8 @@ Getting Started
 <br />
 [Hardware requirements](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware)
 <br />
+[Setting up BakingTray](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-Up-BakingTray)
+<br />
 [Starting for the first time](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-For-The-First-Time)
 <br />
 [Setting up ScanImage](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-ScanImage)
