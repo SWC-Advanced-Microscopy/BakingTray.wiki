@@ -11,6 +11,11 @@ You may use different hardware, as it straightforward to [write the control clas
 * If you wish to cut the sample after each tile-scan you will need to bolt a vibrotome next to the objective.
 The procedure for doing this with a Leica unit is described by [Economo et al](https://elifesciences.org/articles/10566). Also see [Ragan et al](http://www.nature.com/nmeth/journal/v9/n3/abs/nmeth.1854.html?foxtrotcallback=true) for details on sample preparation. 
 
+### Software installation
+* Follow the installation notes for [ScanImage](http://scanimage.vidriotechnologies.com/). 
+* Clone BakingTray and add to you path `code`, `code/resources`, `code/components`, and the sub-directories in `code/components`. You can use the function at `BakingTray/addBTtopath.m` to do this.
+
+
 ### Configuring BakingTray
 Edit the BakingTray [settings files](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files) for your system. 
 Pay particular attention to ensuring that the [stages can not be moved out of bounds](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-stages).
