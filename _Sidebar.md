@@ -6,7 +6,7 @@ Getting Started
 <br />
 [Setting up: Overview](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-Up-Overview)
 <br />
-[Starting for the first time](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-For-The-First-Time)
+[Starting BakingTray](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-BakingTray-For-The-First-Time)
 <br />
 [Setting up ScanImage](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-ScanImage)
  <br />
