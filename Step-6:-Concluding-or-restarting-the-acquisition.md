@@ -5,11 +5,13 @@ After manually halting the acquisition, the PMTs are turned off but the laser **
 If you wish to turn off the laser, enter the laser GUI and press "Turn Off".
 
 ### Restarting a stopped acquisition
-It is possible to resume a stopped acquisition.  
-Resumption is still not well tested: close the acquisition view before proceeding. 
+It is possible to resume a stopped acquisition.
+Resumption is still not well tested and there are some minor bugs, but in general it works.
 Acquisition will resume from the section after the last completed section. 
 Resumption part-way through a section is not yet supported.
-To resume an acquisition, press the "Recipe" button in the main BakingTray window and load the recipe file in the acquisition you wish to resume. 
-You will be asked to confirm whether you wish  to resume the acquisition.
-Press "Yes" and check the parameters in the recipe and prepare GUI. 
-Then go to the Acquisition view and press "Bake".
+Perform the following steps to resume an acquisition:
+ 
+* Press the "Recipe" button in the main BakingTray window and load the recipe file in the acquisition directory you wish to resume. 
+* You will be asked to confirm whether you wish  to resume the acquisition.
+* Press "Yes" and check the parameters in the recipe and prepare GUI. 
+* Then go to the Acquisition view and press "Bake".
