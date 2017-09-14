@@ -4,7 +4,7 @@ Buy the fastest Intel-based computer you can.
 Prioritise CPU speed over number of cores, since ScanImage runs single threaded. 
 
 We acquire images to a local RAID array: four platter drives in RAID 1+0. 
-Unless you anticipate very large datasets, 2 TB or 4 TB drives should be sufficient.  
+Unless you anticipate very large datasets, 2 TB or 4 TB drives should be sufficient. 
 This should ideally be set up using the built-in motherboard RAID, to keep the slots free. 
 Consult your motherboard manual and set the on-board SATA ports to RAID mode if necessary *before* installing Windows. 
 Windows is stupid and fails to boot if you switch to RAID mode afterwards. 
