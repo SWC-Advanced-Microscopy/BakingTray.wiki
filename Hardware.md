@@ -35,6 +35,6 @@ We compensate for the shorter dwell time by increasing laser power and decreasin
 Unlike linear scanning at fast line periods, the bidirectional "comb" artifact is virtually gone with resonant scanning. 
 In addition, we find ScanImage interacts better with BakingTray when running in resonant mode.
 
-### Motion hardware
+### Motion Hardware
 We work with PI stages and likely any stages from PI will be supported out of the box.
 BakingTray is modular, so it's easy to add classes to support stages from other manufacturers. 
