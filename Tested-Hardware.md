@@ -15,4 +15,4 @@ BakingTray interacts with the laser to turn it off at the end of acquisition and
 The system is well tested with PI V-551 stages and C-891 controllers for X/Y motion. In principle other PI stages and controllers should also work with minimum additional work, but this hasn't been tested. The Newport EPS300 controller has been tested but the code has not been maintained since about 2016. Z motion has been tested with ThorLabs DRV014 actuators driven by a BSC201. This works reliably with some minor hiccups sometimes occurring when connecting to the controller. 
 
 ## Vibrotome
-Any vibrotome that can be activated using a TTL pulse will work. Control of the DC motor driving the vibrotome on the TissueCyte has been briefly tested.
+Any vibrotome that can be activated using a TTL pulse will work. Control of the DC motor driving the vibrotome on the TissueCyte has been tested briefly.
