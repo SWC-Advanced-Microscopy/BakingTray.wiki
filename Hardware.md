@@ -38,3 +38,6 @@ In addition, we find ScanImage interacts better with BakingTray when running in 
 ### Motion Hardware
 We work with PI stages and likely any stages from PI will be supported out of the box.
 BakingTray is modular, so it's easy to add classes to support stages from other manufacturers. 
+
+### More details
+For more details see the [Tested Hardware](https://github.com/BaselLaserMouse/BakingTray/wiki/Tested-Hardware) page. 
