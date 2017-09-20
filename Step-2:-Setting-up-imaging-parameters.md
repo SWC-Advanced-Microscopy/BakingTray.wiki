@@ -35,7 +35,7 @@ We will decide _where_ to image next, when we tell the system where the sample i
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/09_select_image_resolution.jpg" />
 
 The resolution of the acquisition determines the number of microns per pixel.
-You can change settings in ScanImage, but in order to maintain good calibration between the image size and the actual number of microns per pixel you should go via the Scanner menu in BakingTray. 
+You can change settings in ScanImage, but in order to maintain good calibration between the image size and the actual number of microns per pixel you should use the pop-up menu shown above. 
 Instructions for setting up this menu item if it doesn't exist are [here](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage).
 
 Once you have done this, you will see that the image size in ScanImage and Tile Size in BakingTray have updated:   
