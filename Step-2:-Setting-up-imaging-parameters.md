@@ -19,8 +19,6 @@ Your current working directory in MATLAB will be unchanged.
 
 The "recipe" describes the acquisition parameters, edit to your needs.
 Here we have changed:
-
-* The default sample ID (which is based on the current time and date) to the name of the sample.
 * The number of sections we will cut. Note how this changes the sampled "depth" to 7.2 mm. 
 This the number of sections multiplied by the thickness of each section. 
 * The number of optical planes within each section has been changed to 4. 
@@ -29,7 +27,7 @@ The separation bewtween these is listed in the text above the recipe: 15 microns
 * The area to be imaged is unchanged and this determines the number of tiles (as listed in the status text). 
 We will decide _where_ to image next, when we tell the system where the sample is located. 
 * We will be cutting 60 micron thick sections (0.06 mm) at a cutting speed of 0.35 mm/s and the blade will cut a linear distance of 18 mm. This should be enough for the blade to get through sample and proceed a little further over the other side so the cut section clears the sample block.
-
+* It's also suggested that you change the sample ID. Above the default value is shown. 
 
 ### Select the image resolution
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/09_select_image_resolution.jpg" />
