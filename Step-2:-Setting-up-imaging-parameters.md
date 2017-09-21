@@ -44,6 +44,8 @@ So if you set the tile size with the pop-up menu then subsequently modify it man
 The label text "Tile Size" will turn red when this happens as a warning, although you may proceed with the acquisition. 
 The label text will also turn red if the zoom setting in ScanImage is not 1, since then the microns per pixel value in the pop-up menu is no longer correct. 
 
+<img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/10a_res_mismatch.jpg" />
+
 
 ### The ScanImage CHANNELS window
 Select which channels are to be saved using the "Save" checkboxes. Select which channels are to be displayed on-screen during acquisition using the "Display" checkboxes. 
