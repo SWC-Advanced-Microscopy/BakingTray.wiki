@@ -39,8 +39,11 @@ Instructions for setting up this menu item if it doesn't exist are [here](https:
 Once you have done this, you will see that the image size in ScanImage and Tile Size in BakingTray have updated:   
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/10_image_resolution_selected.jpg" />
 
-Note: the tile size and image resolution shown in the above status text and in ScanImage are the values that will be used during acquisition. So if you set the tile size with the pop-up menu then subsequently modify it manually in ScanImage, the value in the pop-up menu is no longer relevant and will be ignored.
+Note: the tile size and image resolution shown in the above status text and in ScanImage are the values that will be used during acquisition. 
+So if you set the tile size with the pop-up menu then subsequently modify it manually in ScanImage, the value in the pop-up menu is no longer relevant and will be ignored.
 The label text "Tile Size" will turn red when this happens as a warning, although you may proceed with the acquisition. 
+The label text will also turn red if the zoom setting in ScanImage is not 1, since then the microns per pixel value in the pop-up menu is no longer correct. 
+
 
 ### The ScanImage CHANNELS window
 Select which channels are to be saved using the "Save" checkboxes. Select which channels are to be displayed on-screen during acquisition using the "Display" checkboxes. 
