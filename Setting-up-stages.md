@@ -1,1 +1,1 @@
-Ensure the stages can't produce out of bounds motions. 
+You should ensure the stages can't produce out of bounds motions. This can be achieved using the BakingTray settings file: since maximum and minimum positions can be defined here. With PI stages it's possible to define soft limits for the motions in PI Mikromove. For extra safety, set the limits in MikroMove then also set the limits in the BakingTray settings file. It's best to set slightly narrower limits in the BakingTray settings file so you will not get an out of bounds error from the stages. 
