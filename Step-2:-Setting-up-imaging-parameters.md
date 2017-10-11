@@ -20,7 +20,8 @@ Your current working directory in MATLAB will be unchanged.
 The "recipe" describes the acquisition parameters, edit to your needs.
 Here we have changed:
 * The number of sections we will cut. Note how this changes the sampled "depth" to 7.2 mm. 
-This the number of sections multiplied by the thickness of each section. 
+This is the number of sections multiplied by the thickness of each section.
+The number of allowed sections is automatically capped based upon the current remaining travel range of the z-stage.
 * The number of optical planes within each section has been changed to 4. 
 There will be 4 equally spaced optical planes imaged within each physical section. 
 The separation bewtween these is listed in the text above the recipe: 15 microns. 
