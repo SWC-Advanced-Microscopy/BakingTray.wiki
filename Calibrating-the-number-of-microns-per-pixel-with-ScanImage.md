@@ -5,7 +5,7 @@ If this number is wrong you will get stitching problems.
 You will need to perform these steps when you first set up your system and also if you ever have to replace a scanner, since different scanners have slightly different gains. 
 You may also need to repeat these steps for different versions of ScanImage. e.g. sometimes the scanner waveforms change slightly between releases. 
 
-There two procedures: one for "square" images, where the number of lines per frame and the number of pixels per line are the same. 
+There are two procedures: one for "square" images, where the number of lines per frame and the number of pixels per line are the same. 
 With square images it's pretty easy to just change the number pixels per line to change the resolution. 
 Non-square images are discussed at the end.  
 
