@@ -96,7 +96,7 @@ To set up rectangular images that use the whole Y range:
 * First perform the steps for square images because you want the number of volts per degree to be equal for two scan axes. 
 * Now uncheck pix=line in the CONFIGURATION window. 
 * Set the slow scan multiplier to a number that's as large as possible. 
-On our setup this is about 1.9 to 2.1V (it varies between ScanImage releases due to differences in the galvo waveform shape).
+On our setup this is about 1.9 to 2.1V (it may vary between ScanImage releases due to differences in the galvo waveform shape).
 If you set this value to too large a number you'll get an error about the output buffer being empty.
 * Press focus. Note that ScanImage automatically sets the number of lines so that the pixels remain square
 * Image th grid and measure. 
