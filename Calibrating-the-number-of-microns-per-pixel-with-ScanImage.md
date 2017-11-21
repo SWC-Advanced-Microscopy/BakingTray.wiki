@@ -96,7 +96,7 @@ To set up rectangular images that use the whole Y range:
 * First perform the steps for square images because you want the number of volts per degree to be equal for two scan axes. 
 * Now uncheck pix=line in the CONFIGURATION window. 
 * Set the slow scan multiplier to a number that's as large as possible. 
-On our setup this is 2.1V
+On our setup this is about 1.9 to 2.1V (it varies between ScanImage releases due to differences in the galvo waveform shape).
 If you set this value to too large a number you'll get an error about the output buffer being empty.
 * Press focus. Note that ScanImage automatically sets the number of lines so that the pixels remain square
 * Image th grid and measure. 
@@ -110,7 +110,7 @@ E.g. you could call your file "rectangle_078.cfg" for 0.78 micron/pixel images.
 
 
 ### Creating a calibration lookup table for different image sizes
-* The `hSI.objectiveResolution` value varies slightly (but significantly) between different image resolutions. 
+* The `hSI.objectiveResolution` va lue varies slightly (but significantly) between different image resolutions. 
 * Some image resolutions produce square images for a given set of scan settings and others do not. Start at 512x512 pixels.
 
 What to do about these things?
