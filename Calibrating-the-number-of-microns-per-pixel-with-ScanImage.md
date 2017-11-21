@@ -1,7 +1,7 @@
 
 ### Calibrating the number of microns per pixel
 BakingTray uses the number of microns per pixel reported by ScanImage to determine where to move the stages. 
-If this number is wrong you will get stitching problems and nobody wants stitching problems. 
+If this number is wrong you will get stitching problems. 
 You will need to perform these steps when you first set up your system and also if you ever have to replace a scanner, since different scanners have slightly different gains. 
 
 There two procedures: one for "square" images, where the number of lines per frame and the number of pixels per line are the same. 
