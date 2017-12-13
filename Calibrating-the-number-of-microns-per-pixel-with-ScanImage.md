@@ -140,7 +140,7 @@ The `hSI.objectiveResolution` is not cached in the ScanImage `.cfg` file.
 **NOTE**
 Ensure that the number of scan lines is an even number or you will get a an illumination artifact that looks like this if you have Z stacks and change the laser power with depth:
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/illumProblemOddLines.jpg" />
-
+What you are seeing is that the higher laser power for the optical plane below this one is happening one line earlier in each tile. 
 
 
 ### Fine adjustment
