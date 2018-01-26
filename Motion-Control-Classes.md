@@ -49,3 +49,12 @@ Say a single physical controller handles both the X an Y stages.
 We would attach it twice: `BT.xAxis` and `BT.yAxis`. 
 Each will have a different stage. 
 The author of the `linearcontroller` for this stage type is responsible for having the controller read which stage it's attached to and send the correct command out.
+
+
+## How motion control classes are "assembled" when BakingTray starts
+When you run `BakingTray` MATLAB creates an instance of the object `BT`. 
+This is what the line `hBT = BT(BTargs{:});` does in the the `BakingTray.m` file. 
+In the constructor of `BT` you will see `obj.componentSettings=BakingTray.settings.readComponentSettings;` where we extract the settings for the hardware. 
+This are read from the `componentSettings.m` file in the `SETTINGS` directory. 
+A little further down in the constructor you will see that the method `attachMotionAxes` is used to build control classes based on the provided settings.
+This is done via the `buidlMotionComponent` function in `code\components\motion`.
