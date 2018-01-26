@@ -58,3 +58,34 @@ In the constructor of `BT` you will see `obj.componentSettings=BakingTray.settin
 This are read from the `componentSettings.m` file in the `SETTINGS` directory. 
 A little further down in the constructor you will see that the method `attachMotionAxes` is used to build control classes based on the provided settings.
 This is done via the `buidlMotionComponent` function in `code\components\motion`.
+
+## Annotated example: connecting to a PI C-891 at the command line
+This example shows how to connect to a PI C-891 motion controller and associated stage at the command line without reference to other aspects of BakingTray described above. 
+This is essentially what is done in the `build_C891_stages` sub-function in `buildMotionComponent`.
+
+```
+>> STAGE = genericPIstage;
+>> STAGE.axisName='someName'; %Does not matter for this toy example
+>> PIC891 = C891(STAGE); %Create  control class
+>> controllerID.interface='usb'; %We will connect via USB...
+>> controllerID.ID= '116010269'; %Using the serial number of the C891
+```
+
+Now we are ready to communicate with the device and connect to it:
+
+```
+>> PIC891.connect(controllerID)
+Loading PI_MATLAB_Driver_GCS2 ...
+PI_MATLAB_Driver_GCS2 loaded successfully.
+Attempting to connect to C-891 with serial number 116010269
+```
+
+If you saw no errors, you can now do stuff like move the stage:
+```
+>> PIC891.absoluteMove(0)
+
+ans =
+
+     1
+```
+
