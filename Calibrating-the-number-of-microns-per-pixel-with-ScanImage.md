@@ -99,7 +99,7 @@ To set up rectangular images that use the whole Y range:
 On our setup this is about 1.9 to 2.1V (it may vary between ScanImage releases due to differences in the galvo waveform shape).
 If you set this value to too large a number you'll get an error about the output buffer being empty.
 * Press focus. Note that ScanImage automatically sets the number of lines so that the pixels remain square
-* Image th grid and measure. 
+* Image the grid and measure. 
 You may need to take a small Z stack if not all of the grid is visible over the whole image. 
 Alternatively manually average three or four depths at the command line with the right-click and export. 
 * You should get the same number of microns per pixel as before.
