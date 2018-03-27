@@ -11,6 +11,6 @@ This should return a positive value. `-1` indicates that the phase finding opera
 If it worked, the new value can be saved to non-volatile memory via the command `WPA 100`
 
 Once this is done, enable the servo and see if performance improves. 
-If not you could try setting a small positive D term to the position loop (e.g. 0.005) but be cautious of going too far as this may increase position noise. 
+If not you could try setting a small positive D term to the position PID loop (e.g. 0.005) but be cautious of going too far as this may increase position noise. 
 
 If you have simply knocked the stages and caused the servo to cut out, you can test for this by running the BakingTray command `hBT.getStageStatus`. If, say, the X axis is listed as disabled you can try enabling it with `hBT.xAxis.resetAxis`.
