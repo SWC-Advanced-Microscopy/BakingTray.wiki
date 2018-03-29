@@ -14,3 +14,12 @@ Once this is done, enable the servo and see if performance improves.
 If not you could try setting a small positive D term to the position PID loop (e.g. 0.005) but be cautious of going too far as this may increase position noise. 
 
 If you have simply knocked the stages and caused the servo to cut out, you can test for this by running the BakingTray command `hBT.getStageStatus`. If, say, the X axis is listed as disabled you can try enabling it with `hBT.xAxis.resetAxis`.
+
+
+
+# Laser control
+### The laser seems to connect but can't be turned on via the GUI. 
+As a workaround, try issuing `hBT.laser.turnOn` at the command line. 
+This may turn on the laser then allow it to be controlled via the GUI. 
+You could also try closing and re-opening the GUI.
+File an issue if you see behavior such as this. 
