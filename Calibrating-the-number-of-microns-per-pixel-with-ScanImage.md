@@ -5,35 +5,55 @@ If this number is wrong you will get stitching problems.
 You will need to perform these steps when you first set up your system and also if you ever have to replace a scanner, since different scanners have slightly different gains. 
 You may also need to repeat these steps for different versions of ScanImage. e.g. sometimes the scanner waveforms change slightly between releases. 
 
-There are two procedures: one for "square" images, where the number of lines per frame and the number of pixels per line are the same. 
+There are two related procedures: one for "square" images, where the number of lines per frame and the number of pixels per line are the same. 
 With square images it's pretty easy to just change the number pixels per line to change the resolution. 
 Non-square images are discussed at the end.  
 
+### Before you begin
+* Acquire bunch of copper EM grids. [1000 mesh (25 micron pitch)](https://www.2spi.com/item/2145c-xa/grids-cu-square/) or [2000 mesh (12.5 micron pitch)](https://www.2spi.com/item/2155c-xa/grids-cu-square/) both work well. 
+* Carefully place a grid on a glass slide using forceps under a binocular dissection scope. 
+* Align the square grid such that lines are parallel with the slide edges. This will be useful later on. 
+* Place a coverslip over the grid and seal the edges with nail varnish or superglue into place. 
+* The metal grid will emit visible light when excited with a 2p laser at most wavelengths. e.g. 850 nm will work well.
+* Install [measurePSF](https://github.com/raacampbell/measurePSF). 
+You will use the provided `Grid2MicsPerPixel` function to measure the exact number of microns per pixel along the rows and columns of your grid images. 
 
-For square resonant images you do the following:
 
-* In CONFIGURATION check "Pix=Lin" and "Square Pix"
+
+### Protocol for calibrating ScanImage with square images 
+* In the ScanImage CONFIGURATION window check "Pix=Lin" and "Square Pix"
 * Copy the scan waveforms to an osciloscope with BNC cables and T-connectors
-* Image EM grid (a copper grid will emit visible light when excited at low power with a 2p laser at most wavelengths. e.g. 850 nm will work)
-* Orient your EM grid so that the grid axes run parallel to the imaging axes (it's OK to be a few degrees out)
+* Place the grid slide under the objective and obtain an image. 
+* Orient the EM grid so that the grid axes run parallel to the imaging axes (it's OK to be a couple of degrees out).
 * Set zoom to 1
 * Choose 512 x 512 pixels
 
 The goal is to obtain the largest FOV possible with the same number of microns per pixel along each axis. 
 When you hit "Focus" you get an image and also you see the amplitude of the scan waveforms. 
-You want a square image of the grid with the resonant mirror control signal at its maximum (probably +5V)
-To achieve this:
+You want a square image of the grid with the resonant mirror control signal at its maximum (probably +5V). 
 
-* Run `hSI.hScan2D.plotFov2VoltageCurve` and try to generate a square-looking image by moving the control points up and down with buttons at the bottom right. 
+* Confirm the resonant control signal is at 5V
+* Confirm that the grid looks close to square by eye. 
+* If the grid does not look near-square then you should edit the number of volts per optical degree for the Y mirror (galvo) in the ScanImage machine data file. You'll need to save it then re-start 
+
+To measure the number of microns per pixel:
+* Correct the bidirectional scanning artifact.
+* Average on-screen about 10 or 20 frames to get a nice image. 
+* Right-click on the Channel's image and select the option to copy the current image to the base workspace as the variable `ImageData`.
+* Run `Grid2MicsPerPixel(ImageData)`. A new window will appear with the grid fitted and the number of microns per pixel in X and Y reported. 
+* It doesn't matter if not all grid lines are detected, the reported values are based on the median number of pixels between adjacent grid lines.   
+
+Once the grid looks roughly square:
+
+* Run `hSI.hScan2D.plotFov2VoltageCurve` and try to generate a square-looking image by adding and moving the control points up and down with buttons at the bottom right. Measure each time with `Grid2MicsPerPixel`. 
 * If you find you need a larger amplitude than the maximum resonant mirror control signal to generate a square-looking image then lower the FOV=1 point to, say, 4.5 then decrease the slow scan multiplier (MAIN CONTROLS) by a bit. Say, to 0.8. 
 The other multiplier will change to 0.8 also. 
+(Alternative: go back and tweak the Y galvo Volts per Optical Degree)
 * Play with these parameters until the grid looks square at a zoom of 1 and a maximum resonant mirror control signal.
 * Once this is done it should then be possible to zoom in and the grid remains square (or mostly square, you might need to add more control points on you graph). 
 For our purposes, however, we won't be zooming in. 
 We'll always want to be maximally zoomed out to allow the sample to be tiled with as few stage motions as possible. 
-E.g. with our setup, scan multipliers of 0.75 yields near-square images with a 12 kHz scanner.
 
-Once it looks approximately right, save the image and feed it to Grid2MicsPerPixel function in [measurePSF](https://github.com/raacampbell/measurePSF) to measure the exact number of microns per pixel along the rows and columns. 
 
 ScanImage now needs to be told how many microns correspond to one optical degree of scan angle. 
 You can see the current scan parameters in two ways.
@@ -64,26 +84,16 @@ So you just do:
 ```
 >> hSI.objectiveResolution = hBT.scanner.returnScanSettings.scannerMechanicalAnglePP_fast_axis / SIZE_OF_IMAGE_ALONG_COLS
 ```
-You may now notice a problem: what if the number of microns per pixel down the rows is not the same?
-There is only one number for linking scan angle to microns. 
-Chances are that the number of degrees per volt isn't completely accurate for your scanners. 
-The easiest way forward to change this scaling factor for the slow axis. 
 
-Let's say we have 0.781 microns per pixel along the fast axis and 0.735 microns per pixel along the slow axis. 
-This means that the slow axis is moving by less than we expect.
-To start with we will change the V/optical degree value by:
-```
-new_value  = orig_value * (0.781/0.735)
-```
-Then re-image and check. 
+Don't worry right now if ScanImage reports a slightly different value for the number of microns per pixel in X and Y. 
+We will deal with this at the end. 
 
 ### Hints:
 * Leave the resonant scanner on the whole time so that it settles down. 
 * Average 10 frames to improve SNR. 
 * Right-click on the channel window and copy data to the base workspace to feed to the measurement function
+* If the galvo waveform exceeds +/-10 V you will get a cryptic error about the output buffer being empty.
 
-After this process your slow axis microns per pixel will equal your fast axis microns per pixel. 
-There is also a procedure for [fine tuning the stitching accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Fine-tuning-positioning-accuracy).
 
 ### Setting up rectangular images
 The FOV along the fast (X) resonant axis is likely smaller than that along the slow (galvo) axis. 
@@ -110,14 +120,13 @@ E.g. you could call your file "rectangle_078.cfg" for 0.78 micron/pixel images.
 
 
 ### Creating a calibration lookup table for different image sizes
-* The `hSI.objectiveResolution` va lue varies slightly (but significantly) between different image resolutions. 
-* Some image resolutions produce square images for a given set of scan settings and others do not. Start at 512x512 pixels.
+You likely will not always want to use the same resolution for all your samples. 
+In this step you will create a calibration table that allows you to quickly choose the desired image resolution.
+Generating this table in advance is important because the `hSI.objectiveResolution` value seems to vary slightly (but significantly) between different image resolutions. 
+Furthermore, some image resolutions produce square images for a given set of scan settings and others do not. 
+So you want to choose good parameters that be easily re-loaded. 
 
-What to do about these things?
-Repeat the above measurements for a range of image sizes and only work with image sizes that produce square pixels. 
-You can automatically apply these settings by doing the following:
-
-Make a `.csv` file that looks like this:
+The goal is to end up with a `.csv` file that looks like this:
 ```
 objective,pixelsperline,linesperframe,zoom,micronsperpixel,fastMult,slowMult,objres
 nikon16x,256,683,1,1.933,0.75,2.0,59.6
@@ -127,15 +136,46 @@ nikon16x,512,1365,1,0.785,0.75,2.0,59.55
 nikon16x,800,2134,1,0.502,0.75,2.0,59.55
 ```
 
-And place it in the `SETTINGS` folder and call it `scanImageFrameSizes.csv`.
-All the above image sizes produce images that measure square with the EM grid measuring function. 
-For instance, on our rig the 500 pixels per line setting did not measure square. 
-So we do 512 pixels per line instead, as this did measure square. 
-BakingTray will find this file and add these resolutions to the Scanner menu in the main view window. 
+The above is for rectangular frames. 
+For square frames the lines per frame and pixels per frame will be identical.
+Likely your fast multiplier will be close to 1 if you carefully set the Y galvo volts per optical degree. 
+You will place the above file in the `SETTINGS` folder and call it `scanImageFrameSizes.csv`.
+
+To populate the file, do the following:
+
+* Set the resolution using parameters you already know generate a square image. 
+* Image the grid and read off the number of microns per pixel. 
+* If the image isn't quite square try a similar resolution until square image is returned. 
+For instance, on our rig the 500 pixels per line setting did not quite measure square but 512 pixels per line does. You could also tweak the scan angle multipliers if needed.
+* The number lines per frame *must be an even number* or you will get weird illumination artifacts if you do Z stacks.  
+* Enter the image size, scan angle multipliers, and number of microns per pixel into the `csv` file. 
+* Then use the `SIBT` class to return the number of microns per pixel ScanImage thinks you have. 
+* Tweak `hSI.objectiveResolution` until the correct value is returned. 
+* Enter this value in the final column of the `.csv` file. 
+* Repeats for other desired image resolutions.
+
+
+BakingTray will find your file when it starts and add these resolutions to the recipe section in the main view window. 
 You can then select them and the settings will be applied. 
 The method that does this is `hBT.scanner.setImageSize` (a method of `SIBT`), should you want to apply this at the command line. 
-Alternatively, you can manually change settings in ScanImage. 
 The `hSI.objectiveResolution` is not cached in the ScanImage `.cfg` file.
+
+
+### In case you aren't clear on what to do if images aren't quite square at a particular resolution
+
+There is only one number for linking scan angle to microns so you need both axes to have the same value.
+There are two options for dealing with this.
+One way is to change the scaling factor for the slow axis. 
+
+Let's say we have 0.781 microns per pixel along the fast axis and 0.735 microns per pixel along the slow axis. 
+This means that the slow axis is moving by less than we expect.
+To start with we will change the V/optical degree value by:
+```
+new_value  = orig_value * (0.781/0.735)
+```
+Then re-image and check. 
+After this process your slow axis microns per pixel will equal your fast axis microns per pixel. 
+
 
 **NOTE**
 Ensure that the number of scan lines is an even number or you will get a an illumination artifact that looks like this if you have Z stacks and change the laser power with depth:
