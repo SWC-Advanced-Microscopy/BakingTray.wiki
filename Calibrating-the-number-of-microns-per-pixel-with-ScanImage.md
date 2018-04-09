@@ -13,7 +13,7 @@ Non-square images are discussed at the end.
 * Acquire bunch of copper EM grids. [1000 mesh (25 micron pitch)](https://www.2spi.com/item/2145c-xa/grids-cu-square/) or [2000 mesh (12.5 micron pitch)](https://www.2spi.com/item/2155c-xa/grids-cu-square/) both work well. 
 * Carefully place a grid on a glass slide using forceps under a binocular dissection scope. 
 * Align the square grid such that lines are parallel with the slide edges. This will be useful later on. 
-* Place a coverslip over the grid and seal the edges with nail varnish or superglue into place. 
+* Place a coverslip over the grid and seal the edges with nail varnish such that water can't get in.
 * The metal grid will emit visible light when excited with a 2p laser at most wavelengths. e.g. 850 nm will work well.
 * Install [measurePSF](https://github.com/raacampbell/measurePSF). 
 You will use the provided `Grid2MicsPerPixel` function to measure the exact number of microns per pixel along the rows and columns of your grid images. 
