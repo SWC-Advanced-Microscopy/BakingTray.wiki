@@ -23,3 +23,4 @@ As a workaround, try issuing `hBT.laser.turnOn` at the command line.
 This may turn on the laser then allow it to be controlled via the GUI. 
 You could also try closing and re-opening the GUI.
 File an issue if you see behavior such as this. 
+For more info [see here](https://github.com/BaselLaserMouse/BakingTray/wiki/Controlling-the-laser)
