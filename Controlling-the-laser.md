@@ -7,7 +7,7 @@ Sometimes initial connection to the laser fails.
 If this happens try the following. 
 Firstly, attempt to open the laser shutter because sometimes the laser is in fact connected:
 `hBT.laser.openShutter`
-If that fails (it returns `0`) then you will need to try disconnecting and reconnecting to the laser:
+If that fails (it returns `0`) then you will need to try disconnecting and reconnecting to the laser with `hBT.renewLaserConnection`. You can also try this manually:
 
 ```
 delete(hBT.laser)
