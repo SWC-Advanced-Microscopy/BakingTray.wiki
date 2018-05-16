@@ -1,5 +1,5 @@
 ### Confirming the beam intensity with z-depth
-To quickly check if how the images look at deeper depths, first confirm that the FAST Z CONTROLS window indicates the correct number of depths and spacing between depths.
+To quickly check how the images look at deeper depths, first confirm that the FAST Z CONTROLS window indicates the correct number of depths and spacing between depths.
 The first time you open the BakingTray Acquisition View the current Z stack parameters are copied to ScanImage.
 Now set Power/Depth Adjust in POWER CONTROLS. 
 If you haven't done this before, try "Default Exponential" and a constant of about around 250:
