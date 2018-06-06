@@ -15,6 +15,30 @@ If not you could try setting a small positive D term to the position PID loop (e
 
 If you have simply knocked the stages and caused the servo to cut out, you can test for this by running the BakingTray command `hBT.getStageStatus`. If, say, the X axis is listed as disabled you can try enabling it with `hBT.xAxis.resetAxis`.
 
+# Scanning
+
+### Is BakingTray scanning software?
+No it's not. 
+BakingTray uses external scanning or image acquisition software to obtain images. 
+Currently only [ScanImage](http://vidriotechnologies.com) is supported. 
+BakingTray interacts with ScanImage indirectly via the [SIBT class](https://github.com/BaselLaserMouse/BakingTray/tree/master/code/components/scanning/%40SIBT).
+
+### Is a custom version of ScanImage needed?
+BakingTray interacts with ScanImage via the [ScanImage API](http://scanimage.vidriotechnologies.com/display/API/Introduction+to+the+ScanImage+API) and requires no modification (see [also here](https://github.com/tenss/ScanImageAPI_Examples)).
+
+
+### How does BakingTray use ScanImage?
+BakingTray coordinates a tile scan over a sample by triggering ScanImage to acquire a small z stack at each tile X/Y position.
+The X and Y stages are moved by BakingTray and are not connected to ScanImage.
+The Z stack is performed using a [PIFOC](https://www.physikinstrumente.com/en/products/nanopositioning-piezo-flexure-stages/pifoc-objective-pinano-sample-scanners-for-microscopy/p-725-pifoc-long-travel-objective-scanner-200375/) controlled by ScanImage .
+BakingTray interacts with ScanImage to do the following:
+
+1) Set the parameters for a fast z-stack
+2) Set the number of reps of this stack
+3) Set up the imaging parameters such as image size, number of microns per optical degree, etc.
+
+The tile scan itself is performed using a [callback function](https://github.com/BaselLaserMouse/BakingTray/blob/master/code/components/scanning/%40SIBT/tileAcqDone.m) in the 
+[SIBT class](https://github.com/BaselLaserMouse/BakingTray/tree/master/code/components/scanning/%40SIBT) that runs after z stack finishes at a single X/Y position. 
 
 
 # Laser control
