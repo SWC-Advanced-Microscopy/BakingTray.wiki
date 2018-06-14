@@ -80,10 +80,7 @@ Likely the reported image size will be different to that which you measured.
 This is because you need to tell ScanImage how the number of optical degrees relates to the number of microns at the sample. 
 This is achieved by setting the property `hSI.objectiveResolution` which is the number of microns per degree of scan angle.
 You can just do this at the command line and the value persists across sessions (no need to explicitly save it).
-So you just do:
-```
->> hSI.objectiveResolution = hBT.scanner.returnScanSettings.scannerMechanicalAnglePP_fast_axis / SIZE_OF_IMAGE_ALONG_COLS
-```
+
 
 Don't worry right now if ScanImage reports a slightly different value for the number of microns per pixel in X and Y. 
 We will deal with this at the end. 
