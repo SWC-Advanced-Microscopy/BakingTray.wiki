@@ -123,20 +123,30 @@ Generating this table in advance is important because the `hSI.objectiveResoluti
 Furthermore, some image resolutions produce square images for a given set of scan settings and others do not. 
 So you want to choose good parameters that be easily re-loaded. 
 
-The goal is to end up with a `.csv` file that looks like this:
+The goal is to end up with a `.yml` file that looks like this:
 ```
-objective,pixelsperline,linesperframe,zoom,micronsperpixel,fastMult,slowMult,objres
-nikon16x,256,683,1,1.933,0.75,2.0,59.6
-nikon16x,300,800,1,1.322,0.75,2.0,58.75
-nikon16x,400,1068,1,1.005,0.75,2.0,59.6
-nikon16x,512,1365,1,0.785,0.75,2.0,59.55
-nikon16x,800,2134,1,0.502,0.75,2.0,59.55
+setA:
+  objective: nikon16x
+  pixelsPerLine: 512
+  linesPerFrame: 512
+  zoomFactor: 1.0
+  nominalMicronsPerPixel: 2.5
+  fastMult: 1
+  slowMult: 1
+  objRes: 54.7
+setB:
+  objective: nikon16x
+  pixelsPerLine: 750
+  linesPerFrame: 750
+  zoomFactor: 1.0
+  nominalMicronsPerPixel: 1.667
+  fastMult: 1
+  slowMult: 1
+  objRes: 53.44
 ```
 
-The above is for rectangular frames. 
-For square frames the lines per frame and pixels per frame will be identical.
-Likely your fast multiplier will be close to 1 if you carefully set the Y galvo volts per optical degree. 
-You will place the above file in the `SETTINGS` folder and call it `scanImageFrameSizes.csv`.
+The above is for square frames. 
+You should place the above file in the `SETTINGS` folder and call it `frameSizes.yml`.
 
 To populate the file, do the following:
 
@@ -148,8 +158,8 @@ For instance, on our rig the 500 pixels per line setting did not quite measure s
 * Enter the image size, scan angle multipliers, and number of microns per pixel into the `csv` file. 
 * Then use the `SIBT` class to return the number of microns per pixel ScanImage thinks you have. 
 * Tweak `hSI.objectiveResolution` until the correct value is returned. 
-* Enter this value in the final column of the `.csv` file. 
-* Repeats for other desired image resolutions.
+* Enter this value in the `objRes` field of the `.yml` file. 
+* Repeat for other desired image resolutions.
 
 
 BakingTray will find your file when it starts and add these resolutions to the recipe section in the main view window. 
