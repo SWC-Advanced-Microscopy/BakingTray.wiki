@@ -9,7 +9,7 @@ These instructions explain how to create tweaked microns per pixel values and co
 
 It assumed that you have already:
 * [Calibrated the number of microns per pixel](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage).
-* [Aligned the scanners and stages correctly](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures)
+* [Aligned the scanners and stages correctly](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures) and you should already know if imaging a grid results in non-square grid lines.
 
 You will need to install StitchIt before proceeding.
 
