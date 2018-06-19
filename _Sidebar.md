@@ -12,7 +12,7 @@ Getting Started
 <br />
 [Settings Files](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files)
 <br />
-[Achieving-high-stitching-accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Achieving-high-stitching-accuracy)
+[Achieving high stitching accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Achieving-high-stitching-accuracy)
 
 Calibration
 <br />
