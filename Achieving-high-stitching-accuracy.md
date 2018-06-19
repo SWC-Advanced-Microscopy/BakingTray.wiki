@@ -64,3 +64,26 @@ stitchSection([1,1],2,'chessboard',1,'overwrite',1)
 ```
 
 Visualise and look at the overlap regions. 
+If you see too much overlap you need to increase the number of microns per pixel. 
+Too little overlap means you need to decrease it. 
+The settings you need to change are:
+
+```
+StitchingParameters: 
+  VoxelSize: {X: 1.2212, Y: 1.221}
+```
+
+Play with one at a time to see which affects which axis. 
+
+If you continue to see offsets  that seem like sideways offsets then you can add an affine term. 
+e.g. these parameters will add some distortion along the columns and perform a skew along one axis. 
+```
+StitchingParameters:
+  VoxelSize: {X: 1.654, Y: 1.615}
+  lensDistort: {rows: 0.0, cols: 0.03}
+  affineMat:
+  - [1.0, -0.011, 0.0]
+  - [0.0, 1.0, 0.0]
+  - [0.0, 0.0, 1.0]
+```
+Save the recipe and re-stitch after each attempt.
