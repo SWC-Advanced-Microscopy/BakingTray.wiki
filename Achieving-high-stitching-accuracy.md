@@ -21,6 +21,7 @@ This grid has a pitch of 25 microns, a hole width of 19 microns, and a bar width
 Place the grid on a slide and seal with a coverslip and nail varnish. 
 Image the grid at low power: the copper will auto-fluoresce under a 2-photon laser. 
 Align the grid with the image axes. 
+Use a higher image resolution (1 micron per pixel should do). 
 This will make easiest to see any barrel or pincushion distortion. 
 Inspect the image. 
 If you see noticeable distortion then do the following:
@@ -31,3 +32,20 @@ e.g. see what `imagesc(stitchit.tools.lensdistort(ImageData,0.2))` looks like.
 You will need to experiment and see the function help: note that `k` can be vector. 
 
 Once you have settings that look reasonable to the eye, note down the values. 
+
+Modify the scan settings file so it contains these numbers under a field called `lensDistort` e.g.
+
+```
+ setB:
+  objective: nikon16x
+  pixelsPerLine: 750
+  linesPerFrame: 750
+  zoomFactor: 1.0
+  nominalMicronsPerPixel: 1.667
+  fastMult: 1
+  slowMult: 1
+  objRes: 53.44
+  lensDistort: {rows: 0, cols: 0.03}
+```
+
+You will likely need to repeat the measurements for different zoom values but not for different image resolutions. 
