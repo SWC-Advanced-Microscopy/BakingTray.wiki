@@ -1,0 +1,1 @@
+# Achieving high stitching accuracy
