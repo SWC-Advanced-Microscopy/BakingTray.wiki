@@ -9,11 +9,12 @@ Getting Started
 [Starting BakingTray](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-BakingTray-For-The-First-Time)
 <br />
 [Setting up ScanImage](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-ScanImage)
- <br />
+<br />
 [Settings Files](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files)
-[Achieving-high-stitching-accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Achieving-high-stitching-accuracy
-Calibration)
+<br />
+[Achieving-high-stitching-accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Achieving-high-stitching-accuracy)
 
+Calibration
 <br />
 [Basic calibrating procedures](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures)
 <br />
