@@ -64,8 +64,8 @@ stitchSection([1,1],2,'chessboard',1,'overwrite',1)
 ```
 
 Visualise and look at the overlap regions. 
-If you see too much overlap you need to increase the number of microns per pixel. 
-Too little overlap means you need to decrease it. 
+If you see too much overlap you need to decrease the number of microns per pixel. 
+Too little overlap means you need to increase it. 
 The settings you need to change are:
 
 ```
