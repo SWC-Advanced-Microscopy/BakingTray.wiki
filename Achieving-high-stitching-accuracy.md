@@ -49,3 +49,18 @@ Modify the scan settings file so it contains these numbers under a field called 
 ```
 
 You will likely need to repeat the measurements for different zoom values but not for different image resolutions. 
+
+### Tweaking the number of microns per pixel
+Acquire a small tile of scan of a sample with structure. 
+Agar with dissolved fluorescent marker pen will do. 
+You can acquire just one small 9 by 9 grid with one section and one optical plane. 
+Make sure you uncheck the boxes to turn off the laser and to slice. 
+The laser box you will have to uncheck ***after*** the acquisition starts. 
+Use imaging settings where you have entered a `lensDistort` value in the `yml` if needed. 
+Once the acquisition is done you can verify that indeed you can see the `lensDistort` value in the recipe yml file.
+Stitch the data with chessboard stitching. e.g.
+```
+stitchSection([1,1],2,'chessboard',1,'overwrite',1)
+```
+
+Visualise and look at the overlap regions. 
