@@ -8,7 +8,7 @@ The [PXIe-6124](http://www.ni.com/en-gb/shop/select/pxi-multifunction-io-module?
 * Resonant scanning is known to work with an [NI PXIe-7961R](http://www.ni.com/en-gb/shop/select/pxi-fpga-module-for-flexrio?modelId=123752) and both the 2-channel [NI 5732](http://www.ni.com/en-gb/shop/select/digitizer-adapter-module-for-flexrio?modelId=125551) and the 4-channel
 [NI 5734](http://www.ni.com/en-gb/shop/select/digitizer-adapter-module-for-flexrio?modelId=125553) digitizers.
 * Both 12 kHz and 8 kHz [resonant scanners](http://www.cambridgetechnology.com/products/components-specialty-products#resonant-scanners) will work. 8 kHz are recommended because of the larger field of view and slightly better image quality. The larger FOV means fewer stage motions and so imaging times do not increase compared with the 12 kHz.
-* Of course PIFOCs (we use a P-725.4CDA) and Pockels cells both work. 
+* Of course PIFOCs (we use a [P-725.4CDA](https://www.physikinstrumente.co.uk/en/products/nanopositioning-piezo-flexure-stages/pifoc-objective-pinano-sample-scanners-for-microscopy/p-725-pifoc-long-travel-objective-scanner-200375/)) and [Pockels cells](https://www.conoptics.com/modulation-systems) both work. 
 * We use an [NI USB-6343](http://www.ni.com/en-gb/support/model.usb-6343.html) to control the PMT gains. This works but we see the following bug: there is a rare chance that, when BakingTray is open, switching off the PMTs causes MATLAB to crash. We work around this by disabling PMT auto-on and having BakingTray issue the PMT off command at the conclusion of acquisition. We experience no problems or acquisition failures when working like this. 
 
 ## Lasers
