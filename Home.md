@@ -9,7 +9,7 @@ Tile illumination artifacts have been removed during image assembly by [StitchIt
 
 * [Setting up the system](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-Up-BakingTray)
 * [Usage instructions](https://github.com/BaselLaserMouse/BakingTray/wiki/System-Usage-Instructions)
-* [Tested hardware](See [tested hardware](https://github.com/BaselLaserMouse/BakingTray/wiki/Tested-Hardware)
+* [tested hardware](https://github.com/BaselLaserMouse/BakingTray/wiki/Tested-Hardware)
 
 ### For Developers 
 [Contributions](https://github.com/BaselLaserMouse/BakingTray/wiki/Contributing-to-BakingTray) are welcome. 
