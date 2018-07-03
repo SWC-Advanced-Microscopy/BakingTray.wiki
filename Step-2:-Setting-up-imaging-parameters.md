@@ -40,6 +40,10 @@ Instructions for setting up this menu item if it doesn't exist are [here](https:
 Once you have done this, you will see that the image size in ScanImage and Tile Size in BakingTray have updated:   
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/10_image_resolution_selected.jpg" />
 
+If using a resonant scanner, you may want to now enable the checkbox to keep the scanner on all the time. 
+This may reduce drift in bidirectional phase delay. 
+Doing it now gives the scanner a chance to warm up and settle down. 
+
 Note: the tile size and image resolution shown in the above status text and in ScanImage are the values that will be used during acquisition. 
 So if you set the tile size with the pop-up menu then subsequently modify it manually in ScanImage, the value in the pop-up menu is no longer relevant and will be ignored.
 The label text "Tile Size" will turn red when this happens as a warning, although you may proceed with the acquisition. 
