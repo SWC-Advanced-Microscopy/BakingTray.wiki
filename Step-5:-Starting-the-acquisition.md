@@ -30,7 +30,6 @@ So either don't use very fast values, or switch to resonant scanning, or apply a
 * Is the bidi phase correction good?
 * Did you select the desired channel to display (displaying more than one slows acquisition)
 * Did you set the laser power and the ramping of power with depth?
-* Is the flyback blanking as you need it to be?
 * PMTs on, not set to "Auto On", correct gain for your sample
 
 ### Start!
