@@ -47,7 +47,6 @@ For this option to work, the ventral surface will need to need to be facing towa
 
 ### Confirming the area to image
 Press the green "Start" button in the main BakingTray window. 
-You might get a warning message at this point if you missed a setup step. 
 A new window, the Acquisition View, will appear.
 Press the "Preview Scan" button on the right (Until [this bug](https://github.com/BaselLaserMouse/BakingTray/issues/62) is fixed, wait until the scanning starts before changing any GUI values in ScanImage).
 This will image the area you selected at low resolution using only one optical plane so you can check if the sample is well positioned.
@@ -55,7 +54,10 @@ This will image the area you selected at low resolution using only one optical p
 <a href="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/25_Press_start_then_hit_preview.jpg">
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/25_Press_start_then_hit_preview_thumb.jpg" />
 </a>
-        
+
+**NOTE:** After the preview scan the resonant scanner (if present) will remain on (if it wasn't already on). 
+This is to allow it to achieve a steady temperature and may reduce drift in the bidirectional phase delay. 
+
 ### The completed preview scan
 The completed preview scan should look something like this:
 
