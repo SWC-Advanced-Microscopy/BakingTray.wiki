@@ -10,7 +10,8 @@ The power will increase slowly and eventually the modelock indicator will turn f
 ### Select a directory to which data will be saved
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/06_select_save_directory.jpg" />
 
-Hit the "Dir" button to select a directory where data will be saved. 
+Hit the "Dir" button to select a directory where data will be saved.
+**Do not use spaces in the directory name.** 
 Your current working directory in MATLAB will be unchanged. 
 
 
