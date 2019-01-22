@@ -16,6 +16,8 @@ The procedure for doing this with a Leica unit is described by [Economo et al](h
 BakingTray was tested on 2016a and should work on later releases. 
 * If using PI stages, install the PI drivers for the stages and follow the instructions for setting up the MATLAB PI interface.
 If you need to install the SDK in order to compile the PI drivers, [you may find this link useful](http://ch.mathworks.com/matlabcentral/answers/101105-how-do-i-install-microsoft-windows-sdk-7-1).
+The PI MATLAB code will need to be in your path. 
+It should be located at `C:\Users\Public\PI\PI_MATLAB_Driver_GCS2` once installed. 
 
 ## Software installation
 This proceeds in two steps: 1) Installation and set up of ScanImage. 2) Installation and set up of BakingTray. 
