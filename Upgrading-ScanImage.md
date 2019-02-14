@@ -18,3 +18,11 @@ I assume you are keeping these in your ScanImage directories.
 * Close ScanImage and re-open it, selecting a `.usr` file to load at startup if applicable. 
 ScanImage should now parse the config files without errors
 
+## Copy the resonant/galvo calibration curve
+If you are using a resonant scanner you likely have used the `hSI.hScan2D.plotFov2VoltageCurve` tool to ensure you are getting square images.
+This information will not have been ported over by the above steps. 
+To port it over, do the following:
+* Close ScanImage
+* Copy the `ConfigData\YourScannerName_ResScanner_classData.mat` file from the old install to the new install.
+* Re-start scanimage. There should be no errors, if there are please file a BakingTray support issue.
+* Run `hSI.hScan2D.plotFov2VoltageCurve` and you should see your hold voltage curve. 
