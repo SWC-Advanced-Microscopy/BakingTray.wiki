@@ -44,7 +44,7 @@ Once you have done this, you will see that the image size in ScanImage and Tile 
 Note: the tile size and image resolution shown in the above status text and in ScanImage are the values that will be used during acquisition. 
 So if you set the tile size with the pop-up menu then subsequently modify it manually in ScanImage, the value in the pop-up menu is no longer relevant and will be ignored.
 The label text "Tile Size" will turn red when this happens as a warning, although you may proceed with the acquisition. 
-The label text will also turn red if the zoom setting in ScanImage is not 1, since then the microns per pixel value in the pop-up menu is no longer correct. 
+The label text will also turn red if the zoom setting in ScanImage is changed, since then the microns per pixel value in the pop-up menu is no longer correct. 
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/10a_res_mismatch.jpg" />
 
