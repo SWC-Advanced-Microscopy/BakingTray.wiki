@@ -1,4 +1,5 @@
-This wiki provides the usage instructions for BakingTray, a [ScanImage](https://vidriotechnologies.com/) wrapper that performs serial section 2-photon tomography (STP) within [MATLAB](http://www.mathworks.com/). 
+# BakingTray Serial Section Extension For ScanImage
+BakingTray is a [ScanImage](https://vidriotechnologies.com/) wrapper that performs serial section 2-photon acquisition within [MATLAB](http://www.mathworks.com/). 
 The following is an example image obtained with the software. 
 The image is obtained using tile-scanning with a 12 kHz resonant scanner. 
 Tile illumination artifacts have been removed during image assembly by [StitchIt](https://github.com/BaselLaserMouse/StitchIt).
