@@ -40,7 +40,7 @@ step, check enable, set up your typical number of optical sections and distance 
 Suggested pixels per line: between 500 and 1024. 
 At larger numbers (will depend on your PC), you will get faster performance if you also disable viewing of chan1 
 7) Set the pixel bin factor and sampling rate to get a line period of around 750 to 900 microseconds. 
-You can go as low as 650, but that's not recomended. 
+You can go as low as 650 with some scanners, but that's not recommended. 
 The image quality will get better above 800 microseconds, since the bidi scan artefacts are largely gone here. 
 8) Now hit loop.
 
@@ -48,7 +48,7 @@ It then reports reasonable acquisition times:
 e.g. 
 For 11x15 tiles of 5x10 microns in 220 physical sections
 
-Our setup yeilds the following times:
+Our setup yields the following times:
 * 41 hours - 892 microsecond scan lines, 0.98 mics/pix, 2.0 MHz
 * 33 hours - 716 microsecond scan lines, 0.98 mics/pix, 2.5 MHz
 * 33 hours - 716 microsecond scan lines, 0.98 mics/pix, 2.5 MHz (NO CHAN 1 DISPLAY)
@@ -59,7 +59,7 @@ Our setup yeilds the following times:
 Now repeat but with 3x10 microns and 370 physical sections
 * 35 hours - 716 microsecond scan lines, 0.98 mics/pix, 2.5 MHz
 
-The above are different for resonant scanning, which uses an FPGA. 
+The above numbers will of course be faster for resonant scanning, which uses an FPGA. 
 
 ### Other settings
 * ScanImage has the ability to blank the laser turn-arounds. This is mainly used to avoid photo-damage *in vivo* when using resonant scanners (and to a lesser extent linear scanners). We don't care much about bleaching and photo-damage, since our tissue is dead and we image each frame only once. On the other hand, the blanking can lead to ringing in the amplifier for samples with high autofluoresence or where this bright signal near the tile edges. Disable flyback blanking in ScanImage to minimise these artifacts. 
