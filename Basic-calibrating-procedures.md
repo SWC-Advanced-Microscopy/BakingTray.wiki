@@ -10,7 +10,7 @@ In order to place the tiles accurately and produce a good quality stitched image
 * The blade must be parallel to the Y stage such that the surface of the sample remains the same distance from the objective as it is translated in Y. Adjust the blade angle to achieve this. This adjustment may need to be repeated periodically depending on your vibrotome. 
 
 The above alignments should be made in the order listed above. 
-Once done, **ensure that no out of bounds motions are possible **by setting the min/max position values for each axis. 
+Once done, **ensure that no out of bounds motions are possible** by setting the min/max position values for each axis. 
 This is important for ensuring the hardware can't be damaged. 
 
 
