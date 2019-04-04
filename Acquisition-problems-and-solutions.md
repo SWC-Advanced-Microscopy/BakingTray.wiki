@@ -9,10 +9,10 @@ In the above image, the blade is cutting ventral to dorsal.
 The blade is deeper on the right of the sample than the left. 
 The image looks a little dimmer on the right because the imaging plane is partly out of the brain. 
 
-#### Full solution for trained users
+#### Temporary fix
+Start the first plane deeper into the sample to avoid the problem area. 
+
+#### Full solution for super-users
 Correct the blade angle by doing a roll adjustment.
 i.e. _don't_ alter the pitch of the balde (it's angle of attack into the tissue). 
 The blade angle can be corrected by imaging a fluorecent block of agar (dope it with marker pen fluid) and tweak the angle until two points about 15 mm apart are within 10 microns of each other after cutting. 
-
-#### Temporary fix
-Start the first plane deeper into the sample to avoid the problem area. 
