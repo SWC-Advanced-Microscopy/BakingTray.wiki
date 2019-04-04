@@ -55,5 +55,9 @@ In addition to the faster speed, we are also taking thinner slices.
 We next move down to taking three slices using the final cutting parameters (not shown).
 It generally takes three slices at a given speed and thickness for consistent cutting to be achieved. 
 
+If the vibratome is working correctly _the slices should all come away looking the same_.
+If some (e.g. every other slice) is mangled, then something isn't right with the cutting. 
+You may need to cut more slowly or cut thicker. 
+
 ### Next
 [Step 4: Selecting the imaging area](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-4:-Selecting-the-imaging-area)
