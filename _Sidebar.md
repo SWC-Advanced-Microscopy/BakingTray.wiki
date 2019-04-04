@@ -37,7 +37,8 @@ User Instructions: setting up a sample
 <br />
 [Step 6: Concluding the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-6:-Concluding-or-restarting-the-acquisition)
 
-User Instructions: advanced issues
+Further User Instructions
+<br />
 [Problems & Solutions](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Acquisition-problems-and-solutions)
 
 For Developers
