@@ -1,6 +1,6 @@
 [Home](https://github.com/BaselLaserMouse/BakingTray/wiki)
 
-Getting Started
+Installation: Getting Started
 <br />
 [Hardware requirements](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware)
 <br />
@@ -14,7 +14,7 @@ Getting Started
 <br />
 [Achieving high stitching accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Achieving-high-stitching-accuracy)
 
-Calibration
+Installation: Calibration
 <br />
 [Basic calibrating procedures](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures)
 <br />
@@ -23,7 +23,7 @@ Calibration
 [Fine-tuning positioning accuracy](https://github.com/BaselLaserMouse/BakingTray/wiki/Fine-tuning-positioning-accuracy)
 
 
-Instructions: setting up a sample
+User Instructions: setting up a sample
 <br />
 [Step 1: Starting BakingTray](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-1:-Starting-BakingTray)
 <br />
@@ -37,7 +37,10 @@ Instructions: setting up a sample
 <br />
 [Step 6: Concluding the acquisition](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-6:-Concluding-or-restarting-the-acquisition)
 
-Developers
+User Instructions: advanced issues
+[Problems & Solutions](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Acquisition-problems-and-solutions)
+
+For Developers
 <br />
 [Developer notes](https://github.com/BaselLaserMouse/BakingTray/wiki/Developer-notes)
 <br />
