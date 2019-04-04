@@ -1,7 +1,8 @@
-### Funny gradient across sample
-You see thia odd gradient in your images and the gradient is worse in upper optical planes. 
+## Funny gradient across sample
+You see this odd gradient in your images and the gradient is worse in upper optical planes. 
 It may be disappear completely in deeper optical planes. 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/problemsAndSolutions/tiltedBlade.jpg" />
+#### What is happening
 The issue stems from the blade not being flat with respect to the Y stage.
 The Y stage is that which moves the sample along the direction parallel to the blade. 
 In the above image, the blade is cutting ventral to dorsal. 
