@@ -55,7 +55,7 @@ The author of the `linearcontroller` for this stage type is responsible for havi
 When you run `BakingTray` MATLAB creates an instance of the object `BT`. 
 This is what the line `hBT = BT(BTargs{:});` does in the the `BakingTray.m` file. 
 In the constructor of `BT` you will see `obj.componentSettings=BakingTray.settings.readComponentSettings;` where we extract the settings for the hardware. 
-This are read from the `componentSettings.m` file in the `SETTINGS` directory. 
+This are read from the `componentSettings.m` file in the `SETTINGS` directory (For more information on this file [see here](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/The-Settings-File)). 
 A little further down in the constructor you will see that the method `attachMotionAxes` is used to build control classes based on the provided settings.
 This is done via the `buidlMotionComponent` function in `code\components\motion`.
 
