@@ -46,7 +46,9 @@ You can change how many slices it will take using the edit box and you can stop 
 
 In this case we still aren't through the cerebellum.
 We initially cut very slowly (0.25 mm/s) in case the first slice was accidentally very thick: if you cut a very thick slice too quickly at the start the agar block can become unglued from the slide.  
-We now switch to cutting a little faster: 0.35 mm/s, which is cutting speed to be used during acquisition. 
+We now switch to cutting a little faster: 0.35 mm/s, which is cutting speed to be used during this acquisition. 
+Speeds of up to about 0.50 mm/s will work. 
+You can experiment. 
 To highlight that the preparation cut speed is the same as the production speed, the text turns green:
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/prepareSample/17_gradually_approach_cutting_thickness_1.jpg" />
