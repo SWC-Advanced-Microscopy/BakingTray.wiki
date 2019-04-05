@@ -1,10 +1,10 @@
 ## Before you start
 
 * You will need a [suitable PC](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware) and a functioning install of ScanImage 5. 
-Testing has been done with the latest release of ScanImage 5.2 but BakingTray should also work with its premium equivalent and likely also with later versions.
+Testing has been done with the latest release of ScanImage 5.5 but BakingTray should also work with its premium equivalent and likely also with later versions.
 * Linear scanners will work, but a resonant scanner is recommended for speed and because the system is better tested in resonant mode. 
 Keep in mind that higher speed Cambridge resonant scanners have a smaller angular range and will produce images with more noticeable shot noise since the pixel dwell times are shorter. 
-Nonetheless, a 12 kHz scanner works well with bright signals. 
+An 8 kHz scanner is recommended.
 * You will need a 3-axis stage built from [supported motion hardware](https://github.com/BaselLaserMouse/BakingTray/tree/master/code/components/motion).
 You may use different hardware, as it straightforward to [write the control classes](https://github.com/BaselLaserMouse/BakingTray/wiki/Motion-Control-Classes), but [V-508](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-508-pimag-precision-linear-stage-1200210/) or [V-551](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-551-pimag-precision-linear-stage-1200204/) stages from PI are strongly recommended.
 * The stages should be [aligned with the imaging plane](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures).
