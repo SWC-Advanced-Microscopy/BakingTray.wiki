@@ -30,12 +30,13 @@ BakingTray failed to create an instance of BT. Quitting.
 
 ### Editing the settings file
 * The component settings file describes the hardware BakingTray will use. 
-* Navigate to the `SETTINGS` sub-directory and open the `componentSettings.m` file in an editor. You will need to [edit this system settings file](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files) for your hardware.
+* Navigate to the `SETTINGS` sub-directory and open the `componentSettings.m` file in an editor. You will need to [edit this settings file](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files) for your hardware.
 * Edit the file and re-run `BakingTray`. There are instructions in the file describing how it should be edited. 
 * You will find functions such as `buildMotionComponent` helpful if debugging why hardware does not connect, as the function contains the code for building instances of motion control objects. 
 
 ### Editing the system settings file
-* The system settings file describes the system as a whole
+* The system settings file describes the system as a whole.
+* Information on editing the file is [described here](https://github.com/BaselLaserMouse/BakingTray/wiki/The-Settings-Files).
 
 ### The default recipe
 * Also in the settings directory is a file called `default_recipe.yml`. The recipe files define the properties of an acquisition. When you start BakingTray, `default_recipe.yml` is read. You may edit this file so BakingTray starts with different defaults. You may create multiple such files and manually load one after BakingTray starts. e.g. different recipes for different organ types. 
