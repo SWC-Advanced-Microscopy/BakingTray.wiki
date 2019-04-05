@@ -33,7 +33,7 @@ When filling in the component settings file, keep the following in mind:
 
 For instance, you may find that your X stage moves from "0" to "100" mm with zero on the left. 
 This means the middle of the motion range is 50 mm, not 0 mm, and positive values are to the left not to the right. 
-Thus, the motion commands going to this device will need to be modified to maintain consistency. 
+Thus, the motion commands going to this device will need to be modified. 
 The easiest way of doing this is to create a stage class specific to this stage and use the `transformInputDistance` and `transformOutputDistance` properties to effect the conversion. 
 These properties can also be used to change units. Examples:
 * The `haydon43K4U` class which converts between stepper motor steps and mm. 
