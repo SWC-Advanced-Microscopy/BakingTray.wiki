@@ -21,5 +21,19 @@ Here is what each parameter means:
 The `componentSettings.m` file defines how the hardware components of the rig are to be set up. 
 It is read by `BakingTray.settings.readComponentSettings` and created if it does not exist.
 Instructions for filling in this file are present in the comments of that file. 
-It's **vital** this file is filled in correctly to avoid damage to your system. 
+It's **vital** this file is filled in correctly to avoid damage to your system, particularly for the [motion components](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Motion-Control-Classes). 
 For instance, the motion limits of the stages are defined in this file and are used to make it impossible for out of bounds motions to be executed. 
+
+You should first run your stages using the manufacturer's software to familiarise yourself with them. 
+When filling in the component settings file, keep the following in mind:
+* The X stage moves left/right as you look at the rig and positive is to the right. Middle of the travel range is 0.
+* The Y stage moves front/back as you look at the rig and positive is away from you. Middle of the travel range is 0.
+* The Z stage pushes up the sample and positive is up. Fully lowered is 0. 
+* All motion commands need to be in mm. 
+
+For instance, you may find that your X stage moves from "0" to "100" mm with zero on the left. 
+This means the middle of the motion range is 50 mm, not 0 mm, and positive values are to the left not to the right. 
+Thus, the motion commands going to this device will need to be modified to maintain consistency. 
+The easiest way of doing this is to create a stage class specific to this stage and use the `transformInputDistance` and `transformOutputDistance` properties to effect the conversion. 
+These properties can also be used to change units. Examples:
+* The `haydon43K4U` class which converts between stepper motor steps and mm. 
