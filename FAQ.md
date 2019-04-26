@@ -40,6 +40,11 @@ BakingTray interacts with ScanImage to do the following:
 The tile scan itself is performed using a [callback function](https://github.com/BaselLaserMouse/BakingTray/blob/master/code/components/scanning/%40SIBT/tileAcqDone.m) in the 
 [SIBT class](https://github.com/BaselLaserMouse/BakingTray/tree/master/code/components/scanning/%40SIBT) that runs after z stack finishes at a single X/Y position. 
 
+# Acquisition
+### I notice substantial variability in section acquisition time in the acqLog file
+Usually this is due to the stages taking variable amounts of time to settle.
+The solution is likely to tweak the PID loop so that the stages settle more reliably. 
+
 
 # Laser control
 ### The laser seems to connect but can't be turned on via the GUI. 
