@@ -156,9 +156,12 @@ To populate the file, do the following:
 For instance, on our rig the 500 pixels per line setting did not quite measure square but 512 pixels per line does. You could also tweak the scan angle multipliers if needed.
 * The number lines per frame *must be an even number* or you will get weird illumination artifacts if you do Z stacks.  
 * Enter the image size, scan angle multipliers, and number of microns per pixel into the `csv` file. 
-* Then use the `SIBT` class to return the number of microns per pixel ScanImage thinks you have: `hBT.scanner.returnScanSettings` 
-* Tweak `hSI.objectiveResolution` at the command line until the correct value is returned by the above line. 
-* Enter this value in the `objRes` field of the `.yml` file. 
+
+You now need to ensure ScanImage returns the correct number of microns per pixel for each of these settings. 
+This step is a little awkward, but it's not hard:
+* Use the `SIBT` class to return the number of microns per pixel ScanImage thinks you have: `hBT.scanner.returnScanSettings`. Read the `micronsPerPixel_cols` field. 
+* Tweak `hSI.objectiveResolution` at the command line and re-run above until the nominal number of microns per pixel for this setting matches the value returned by `micronsPerPixel_cols`. 
+* Enter the `hSI.objectiveResolution` value in the `objRes` field of the `.yml` file. 
 * Repeat for other desired image resolutions.
 
 
