@@ -29,9 +29,11 @@ So for a fixed image resolution, larger fields of view will be more prone to mis
 To reduce errors arising from the number of microns per pixel being slightly off, you can tweak this value in the sample's recipe file. 
 Acquire one section of a small area (e.g. 5x5 tiles) where there are a lot of features. 
 Ensure [StitchIt](https://github.com/SainsburyWellcomeCentre/StitchIt) is installed and stitch the data with the "chessboard" feature: (e.g. `stitchSection([1,1],3,'Chessboard',true)`) and visualise in Icy or Fiji.
-Look at the tile overlap regions. Can they be improved? Likely yes. 
+Look at the tile overlap regions. 
 
-The values you can modify are the `X` and `Y` values on the line that looks like: `VoxelSize: {X: 1.322, Y: 1.322, Z: 10.0}`. 
+Can they be improved? Likely yes. 
+To do this, go into the recipe file and modify the `X` and `Y` values on the line that looks like: `VoxelSize: {X: 1.322, Y: 1.322, Z: 10.0}`. 
+Then re-stitch.
 If you have no other sources of error, it's possible to get near-perfect stitching this way. 
 You can then go back and tweak the objective resolution in ScanImage to reflect this new value so you don't need to tweak it each time. 
 
