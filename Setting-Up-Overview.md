@@ -9,7 +9,7 @@ An 8 kHz scanner is recommended.
 You may use different hardware, as it straightforward to [write the control classes](https://github.com/BaselLaserMouse/BakingTray/wiki/Motion-Control-Classes), but [V-508](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-508-pimag-precision-linear-stage-1200210/) or [V-551](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-551-pimag-precision-linear-stage-1200204/) stages from PI are strongly recommended.
 * The stages should be [aligned with the imaging plane](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures).
 * If you wish to cut the sample after each tile-scan you will need to bolt a vibrotome next to the objective.
-The procedure for doing this with a Leica unit is described by [Economo et al](https://elifesciences.org/articles/10566). Also see [Ragan et al](http://www.nature.com/nmeth/journal/v9/n3/abs/nmeth.1854.html?foxtrotcallback=true) for details on sample preparation. 
+The procedure for doing this with a Leica unit is described by [Economo et al](https://elifesciences.org/articles/10566). 
 
 ## Installing Drivers
 * Install [MATLAB](https://www.mathworks.com/products/matlab.html). 
