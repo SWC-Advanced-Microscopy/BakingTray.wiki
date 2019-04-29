@@ -36,6 +36,8 @@ To do this, go into the recipe file and modify the `X` and `Y` values on the lin
 Change one at a time to see the effect.
 Then re-stitch.
 If you have no other sources of error, it's possible to get near-perfect stitching this way. 
+Once happy, you can go back to the `frameSizes.yml` file and update it. 
+BakingTray can be made to re-read this file using `hBT.scanner.readFrameSizeSettings`.
 You can then go back and tweak the objective resolution in ScanImage to reflect this new value so you don't need to tweak it each time. 
 
 The following image shows the effect of fine-tuning stitching accuracy. 
