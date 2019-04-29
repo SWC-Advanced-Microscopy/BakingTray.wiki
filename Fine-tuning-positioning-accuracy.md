@@ -12,7 +12,7 @@ These errors should be due to the following sources:
 * Stage positioning errors. 
 
 The last error is will be random but with high quality PI stages that are running properly it will be _very_ small. 
-So small, in fact, that we stitch using the theoretical stage positions and lose no accuracy compared to using the real stage positions. 
+So small, in fact, that for most situations we stitch using the theoretical stage positions and lose no accuracy compared to using the real stage positions. 
 
 Tile position errors should therefore be due to remaining factors, should be constant across the sample. 
 Furthermore, these errors will be more apparent for larger tiles. 
@@ -27,9 +27,12 @@ So for a fixed image resolution, larger fields of view will be more prone to mis
 
 ### Minimising the above issues
 To reduce errors arising from the number of microns per pixel being slightly off, you can tweak this value in the sample's recipe file. 
+Acquire one section of a small area (e.g. 5x5 tiles) where there are a lot of features. 
+Ensure [StitchIt](https://github.com/SainsburyWellcomeCentre/StitchIt) is installed and stitch the data with the "chessboard" feature: (e.g. `stitchSection([1,1],3,'Chessboard',true)`) and visualise in Icy or Fiji.
+Look at the tile overlap regions. Can they be improved? Likely yes. 
+
 The values you can modify are the `X` and `Y` values on the line that looks like: `VoxelSize: {X: 1.322, Y: 1.322, Z: 10.0}`. 
-You should first perform a chessboard stitch, check the image, then modify those values and re-stitch. 
-If you have no other errors, it's possible to get near-perfect stitching this way. 
+If you have no other sources of error, it's possible to get near-perfect stitching this way. 
 You can then go back and tweak the objective resolution in ScanImage to reflect this new value so you don't need to tweak it each time. 
 
 The following image shows the effect of fine-tuning stitching accuracy. 
