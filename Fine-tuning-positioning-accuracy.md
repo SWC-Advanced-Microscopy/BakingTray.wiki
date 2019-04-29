@@ -50,8 +50,26 @@ So that's a tiny difference: only 7 nm per pixel! In this case the images shown 
 Once you have the more accurate number for the microns per pixel, you could try running `Grid2MicsPerPixel` using a grid pitch that produces this number. For example, our grid will reliably produce 1.316 microns per pixel using a certain set of scan settings. However, we found stitching accuracy was better at 1.323. So we can instead do `Grid2MicsPerPixel(ImageData,'GridPitch',25.125)`, which produces a microns per pixel value of 1.322. From now on, using this tweaked value for the number of microns per pixel (e.g. when measuring for different objectives or image resolutions) should produce a slightly more accurate value.
 
 ### Handling other sources of error
-If the above does not work, then probably there is a rotation issue at play. 
-You could try repeating the stage/scanner rotation alignment. 
-If that's already as good as it gets, [you could try rotating the tiles as they are loaded by StitchIt](https://github.com/BaselLaserMouse/StitchIt/issues/110) to see if this resolves the problem. 
+If the above does not work, then probably there is a rotation issue at play or possibly barrel/pincushion distortion. 
+Both of these can be handled. 
+StitchIt includes a function called [lensdistort](https://github.com/raacampbell/lensdistort) which will deal with different sorts of distortion along the two axes if needed. 
+The best way to assess this is to image an EM grid and see how much correction is needed. 
+You can use the above tool directly on the image.
+Then enter the distortion parameters into the `lensDistort` section of `frameSizes.yml`.
+In addition to this, affine transformations are supported and this includes the option of correcting rotation. 
+Do this by editing `affineMat` in the recipe file (for testing) then copy parameters to `frameSizes.yml`.
+i.e. No transformation would be:
+```
+1 0 0
+0 1 0
+0 0 1
+```
+And you can rotate tiles by doing:
+```
+1 0.15 0
+0  1   0
+0  0   1
+```
+It's just a normal affine matrix. Google for more. 
 
 
