@@ -38,6 +38,7 @@ Then re-stitch.
 If you have no other sources of error, it's possible to get near-perfect stitching this way. 
 Once happy, you can go back to the `frameSizes.yml` file and update it. 
 BakingTray can be made to re-read this file using `hBT.scanner.readFrameSizeSettings`.
+You can confirm this worked by looking in `hBT.scanner.frameSizeSettings(x).stitchingVoxelSize`
 You can then go back and tweak the objective resolution in ScanImage to reflect this new value so you don't need to tweak it each time. 
 
 The following image shows the effect of fine-tuning stitching accuracy. 
