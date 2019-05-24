@@ -46,7 +46,7 @@ Usually this is due to the stages taking variable amounts of time to settle.
 The solution is likely to tweak the PID loop so that the stages settle more reliably. 
 
 ### Should I blank the scanner flyback?
-If you blank the scanner flyback with amplifiers you can get rid of amplifier ringing which would otherwise create slightly annoying bright/dim alternating lines. However, with a resonant scanner this also causes the non-imaged parts of the tile to be bleached and can create stitching artifacts later.
+If you blank the scanner flyback with amplifiers you can get rid of amplifier ringing which would otherwise create slightly annoying bright/dim alternating lines in the raw data. However, with a resonant scanner this also causes the non-imaged parts of the tile to be bleached and can create stitching artifacts later. Further, the ringing should be canceled out with the average image correction. 
 
 # Laser control
 ### The laser seems to connect but can't be turned on via the GUI. 
