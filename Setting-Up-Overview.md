@@ -2,7 +2,7 @@
 
 * You will need a [suitable PC](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware) and a functioning install of ScanImage 5. 
 Testing has been done with the latest release of ScanImage 5.5 but BakingTray should also work with its premium equivalent and likely also with later versions.
-* Linear scanners will work, but a resonant scanner is recommended for speed and because the system is better tested in resonant mode. 
+* Linear scanners will work, but a resonant scanner is recommended for speed and because the system is better tested in resonant mode (although galvos via an FPGA should work equally well). 
 Keep in mind that higher speed Cambridge resonant scanners have a smaller angular range and will produce images with more noticeable shot noise since the pixel dwell times are shorter. 
 An 8 kHz scanner is recommended.
 * You will need a 3-axis stage built from [supported motion hardware](https://github.com/BaselLaserMouse/BakingTray/tree/master/code/components/motion).
