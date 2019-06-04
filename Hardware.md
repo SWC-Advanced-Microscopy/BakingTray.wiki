@@ -20,7 +20,9 @@ If this fails, check whether the RAID drivers are installed (look on motherboard
 
 2) [http://www.askvg.com/how-to-change-sata-hard-disk-mode-from-ide-to-ahci-raid-in-bios-after-installing-windows](http://www.askvg.com/how-to-change-sata-hard-disk-mode-from-ide-to-ahci-raid-in-bios-after-installing-windows)
 
-http://scanimage.vidriotechnologies.com/display/SIH/ScanImage+Home
+
+## Data acquisition devices
+See the [ScanImage docs](http://scanimage.vidriotechnologies.com/display/SIH/ScanImage+Home) to figure out what data acquisition devices you need.
 
 
 
