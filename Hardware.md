@@ -20,15 +20,8 @@ If this fails, check whether the RAID drivers are installed (look on motherboard
 
 2) [http://www.askvg.com/how-to-change-sata-hard-disk-mode-from-ide-to-ahci-raid-in-bios-after-installing-windows](http://www.askvg.com/how-to-change-sata-hard-disk-mode-from-ide-to-ahci-raid-in-bios-after-installing-windows)
 
+http://scanimage.vidriotechnologies.com/display/SIH/ScanImage+Home
 
-We are using the following hardware in our Windows 7 acquisition machine to acquire images with resonant scanning:
-
-* i7-6700K @ 4 GHz, 16 GB DDR4-2133 MHz RAM, H170-Pro motherboard
-* Data acquired to: Adaptec RAID 6405E, 4x WD Black RAID 0+1 (motherboard RAID should also work and is preferable). 
-* Image acquisition, Pockels control, PIFOC control: NI PXIe-1073, PXIe-6124 with NI 5734, 3x PXIe-6341
-* PMT control: NI USB-6343 (overkill, but it was the easiest option)
-* NVIDIA GeForce GT 730 to drive a pair of DELL U2715H monitors. Otherwise the on-board graphics are fine. 
-* Oxford Semiconductor 4 port PCIe serial adaptor for PIFOC and motion control hardware (laser comms via motherboard serial port). 
 
 
 ## Scanning Hardware
@@ -47,7 +40,26 @@ BakingTray is modular, so it's easy to [add classes to support stages from other
 ### The stage
 You will need a functioning 3-axis stage.
 For the X/Y plane, a [V-508](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-508-pimag-precision-linear-stage-1200210/) or [V-551](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-551-pimag-precision-linear-stage-1200204/) stages from PI are strongly recommended.
-For the Z jack 
+The DRV014 from ThorLabs will work as a Z-jack with the BSC201 controller. 
+However, the API for the BSC201 is pretty buggy so you might want to look for a better solution. 
+
+## Vibratome
+You can use any vibratome. 
+The vibratome can be gated either [via TTL](https://github.com/SainsburyWellcomeCentre/BakingTray/blob/master/code/components/cutting/JaneliaLeicaController.m) or with a [FaulhaberMCDC](https://github.com/SainsburyWellcomeCentre/BakingTray/blob/master/code/components/cutting/FaulhaberMCDC.m) serial-based DC motor controller.
+
+## Fast Z focusing
+You will likely want to image multiple optical planes for each physical section. 
+To do this you will want a [PIFOC](http://www.pifoc.com/) or some other way of rapidly moving the focal plane. 
+Whatever you choose, it must be controllable with an analog input. 
+You will need an NI 6321 or 6341 to control the fast Z device with ScanImage.
+
+## Modulating laser power
+If you wish to modulate laser power with depth or blank the beam turn-arounds you will need a suitably fast modulator. 
+A [Conoptics](https://www.conoptics.com/) Pockels cell is suitable. 
+The device must be controllable via an analog input.
+ThorLab's [LCVR](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=6179) controllers are *not* suitable.
+If you want to use an LCVR you will need to build your own amplifier.
+You will need an *additional* NI 6321 or 6341 to control the beam intensity.
 
 
 ### More details
