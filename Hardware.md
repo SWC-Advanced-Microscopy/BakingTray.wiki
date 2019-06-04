@@ -1,3 +1,6 @@
+This page describes the hardware you ought to have to run BakingTray using ScanImage.
+
+
 ## Computer
 
 Buy the fastest Intel-based computer you can. 
@@ -28,16 +31,24 @@ We are using the following hardware in our Windows 7 acquisition machine to acqu
 * Oxford Semiconductor 4 port PCIe serial adaptor for PIFOC and motion control hardware (laser comms via motherboard serial port). 
 
 
-### Scanning Hardware
+## Scanning Hardware
 BakingTray works with any scanning hardware and acquisition cards supported by [ScanImage](http://scanimage.vidriotechnologies.com/display/SIH/ScanImage+Home) and has been tested with both linear and resonant scanning. 
-We recommend resonant scanning as it is much faster for high resolution images with only a modest increase in shot noise due to the shorter dwell time.
-We compensate for the shorter dwell time by increasing laser power and decreasing PMT gain. 
+We recommend resonant scanning as it is much faster for high resolution images even though there is an increase in shot noise due to the shorter dwell time.
+You can compensate for the shorter dwell time by increasing laser power and decreasing PMT gain.
+Averaging frames is also possible.
 Unlike linear scanning at fast line periods, the bidirectional "comb" artifact is virtually gone with resonant scanning. 
 In addition, we find ScanImage interacts better with BakingTray when running in resonant mode.
+An 8 kHz scanner is recommended.
 
-### Motion Hardware
-We work with PI stages and likely any stages from PI will be supported out of the box.
-BakingTray is modular, so it's easy to add classes to support stages from other manufacturers. 
+## Motion Hardware
+PI stages are recommended and likely any stages from PI will be [supported out of the box](https://github.com/BaselLaserMouse/BakingTray/tree/master/code/components/motion).
+BakingTray is modular, so it's easy to [add classes to support stages from other manufacturers](https://github.com/BaselLaserMouse/BakingTray/wiki/Motion-Control-Classes).
+
+### The stage
+You will need a functioning 3-axis stage.
+For the X/Y plane, a [V-508](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-508-pimag-precision-linear-stage-1200210/) or [V-551](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-551-pimag-precision-linear-stage-1200204/) stages from PI are strongly recommended.
+For the Z jack 
+
 
 ### More details
 For more details see the [Tested Hardware](https://github.com/BaselLaserMouse/BakingTray/wiki/Tested-Hardware) page. 
