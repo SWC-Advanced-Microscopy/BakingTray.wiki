@@ -1,4 +1,7 @@
 Once you have the hardware assembled and connected to the PC it is time to check that it functions correctly. 
+You should work through the following and ensure that you can communicate with each piece of hardware. 
+Make a note of which classes you need to use and any communication details, such as COM port numbers. 
+
 
 ## Laser
 BakingTray communicates with the laser in order to stop acquisition should it drop out of modelock.
