@@ -17,7 +17,7 @@ Additionally, we can confirm that the system has been tested with the following:
 
 * Galvo/galvo mode has been tested extensively using [NI PCI-6110](http://www.ni.com/en-gb/shop/select/multifunction-io-device?modelId=122555) and [NI PCI-6115](http://www.ni.com/en-gb/shop/select/multifunction-io-device?modelId=122566) acquisition cards. 
 However, PXIe devices are recommended as they're easier to manage in a chassis. 
-The [PXIe-6124](http://www.ni.com/en-gb/shop/select/pxi-multifunction-io-module?modelId=123694) has also been tested (summer 2017) but not all sampling rates supported by the card were available in ScanImage. There were other minor problems too. Contact Vidrio: this may now be fixed. 
+The [PXIe-6124](http://www.ni.com/en-gb/shop/select/pxi-multifunction-io-module?modelId=123694) has also been tested but higher sample speeds don't work on all motherboards.
 * Resonant scanning is known to work with an [NI PXIe-7961R](http://www.ni.com/en-gb/shop/select/pxi-fpga-module-for-flexrio?modelId=123752) and both the 2-channel [NI 5732](http://www.ni.com/en-gb/shop/select/digitizer-adapter-module-for-flexrio?modelId=125551) and the 4-channel
 [NI 5734](http://www.ni.com/en-gb/shop/select/digitizer-adapter-module-for-flexrio?modelId=125553) digitizers.
 * Both 12 kHz and 8 kHz [resonant scanners](http://www.cambridgetechnology.com/products/components-specialty-products#resonant-scanners) will work. 8 kHz are recommended because of the larger field of view and slightly better image quality. The larger FOV means fewer stage motions and so imaging times do not increase compared with the 12 kHz.
