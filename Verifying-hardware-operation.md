@@ -24,6 +24,12 @@ First clear the stage and ensure that it can hit nothing.
 * Issue small motion commands
 
 ### Ensuring limit switches work and repeatability is good
+The TC1000 has two limit switches on the Z-Drive.
+They are located to to the rear of the stage and look like yellow push-buttons. 
+The sensors work using induction and so don't touch any moving parts. 
+When the stage passes these locations the motor controller automatically stops the motor. 
+We will be using the lower limit switch as a reference point so we need to ensure it's reliable.
+Cautiously lower the stage until it reaches the lower limit switch: you should find eventually the stage will fail to move down any further. 
 
 ### Calibrating
 If necessary you will need to calibrate the Z-stage
