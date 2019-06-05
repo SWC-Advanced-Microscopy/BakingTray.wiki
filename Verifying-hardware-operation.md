@@ -5,6 +5,57 @@ Before proceeding, clone the `master` branch of BakingTray and add its code dire
 It is best to do this with a `setup.m` file containing the line of this sort: `addpath(genpath('C:\MATLAB\BakingTray\code'))` 
 This way you are robust to the possible changes of the directory structure in the future. 
 The `pathtool` GUI will also work if you prefer.
+Once this is done, you should work through the following and ensure that you can communicate with each piece of hardware. 
+Make a note of which classes you need to use and any communication details, such as COM port numbers. 
+
+## Laser
+BakingTray communicates with the laser in order to stop acquisition should it drop out of modelock.
+Available laser control classes are in the [components/laser](https://github.com/SainsburyWellcomeCentre/BakingTray/tree/master/code/components/laser) directory.
+Let us say you have a Chameleon laser and it is connected to your motherboard serial port, COM1. 
+The following sample session confirms we can connect to the laser and demonstrates some features of the laser control class.
+```
+>> c=chameleon('COM1');
+
+Setting up Chameleon laser communication on serial port COM1
+Connected to Chameleon laser on serial port COM1
+
+>> [~,status]=c.isReady
+status =
+    'Laser not powered on'
+% So let's turn on the laser with the key switch...
+
+% Test if laser shutter is open (0 means it's closed, 1 means it's open)
+>> c.isShutterOpen
+ans =
+     0
+>> c.openShutter; % So open the shutter
+>> c.isShutterOpen
+ans =
+     1
+% Yep, shutter is now open
+
+% Let's read and change the wavelength
+>> c.readWavelength
+ans =
+   920
+
+>> c.setWavelength(940);
+>> c.readWavelength
+Failed to read wavelength from Chameleon. Likely laser is tuning.
+ans =
+   NaN
+
+% Wait 5 seconds...
+>> c.readWavelength
+ans =
+   940
+% Nice
+
+% Close communications with the laser
+>> delete(c)
+Disconnecting from Chameleon laser
+Closing serial communications with Chameleon laser
+```
 
 ## Vibratome
 Most vibratomes consist of a DC motor that turns a cam which produces lateral motion of an assembly that in turns holds the blade. 
