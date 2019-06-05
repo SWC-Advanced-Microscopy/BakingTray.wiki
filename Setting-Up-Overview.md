@@ -27,7 +27,7 @@ This proceeds in two steps: 1) Installation and set up of ScanImage. 2) Installa
 * It is important that you [accurately calibrate](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage) the number of microns per pixel in ScanImage.
 BakingTray uses this number to figure out where to move the stages. 
 Also note the optional [fine-tuning](https://github.com/BaselLaserMouse/BakingTray/wiki/Fine-tuning-positioning-accuracy) procedure.
-* You should now [De-noise and check the bias on your amplifiers](https://github.com/BaselLaserMouse/BakingTray/wiki/Adjusting-amplifier-noise-and-bias-in-ScanImage) since BakingTray disables the ScanImage offset correction. 
+* You should now [check the noise on your amplifiers](https://github.com/BaselLaserMouse/BakingTray/wiki/Adjusting-amplifier-noise-and-bias-in-ScanImage). 
 
  
 ### Set up BakingTray
