@@ -115,11 +115,12 @@ tStage =
                axisName: []
                  minPos: []
                  maxPos: []
-% That creates an instance of the class. This instance needs to be populated with reasonable settings:
+% That creates an instance of the class. This instance needs to be 
+% populated with reasonable settings:
 >> tStage.minPos=0;
 >> tStage.maxPos=40;
 >> tStage.axisName='zAxis';
->> tStage.controllerUnitsInMM=1.5305E-4; % Just accept this number for now, we'll derive it later
+>> tStage.controllerUnitsInMM=1.5305E-4; % We'll show how to derive this later
 
 % The control class for the Z-jack is an AMS_SIN11. Let's make an instance of that and
 % attach it to the stage we just made:
