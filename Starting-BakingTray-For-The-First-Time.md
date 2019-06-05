@@ -1,3 +1,5 @@
+Unless you are experienced at setting up BakingTray you should run through [the detailed hardware checks](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Verifying-hardware-operation) before proceeding with the instructions on this page.
+ 
 ### Making default settings files
 * Add to your path: `code`, `resources`, and `components` plus its sub-directories. 
 * At the command line run `BakingTray`
