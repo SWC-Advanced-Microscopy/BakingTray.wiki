@@ -1,3 +1,3 @@
 <p align="center">
-<a href="http://mouse.vision">mouse.vision</a>
+<a href="http://slicer.mouse.vision">slicer.mouse.vision</a>
 </p>
