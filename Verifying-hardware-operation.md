@@ -99,7 +99,7 @@ Remove the objective, the water bath, and the blade holder.
 The [motion control classes page](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Motion-Control-Classes) describes how BakingTray handles motion control hardware. 
 Briefly, each physical motion axis consists of a linear stage and a controller for that stage. 
 BakingTray represents these as separate software entities: a class that inherits `linearstage` represents the stage and a class that inherits `linearcontroller` represents the stage controller. 
-To connect to the TC1000 Z-jack from the command line we would do:
+To connect to the TC1000 Z-jack from the command line we first need to build the stage class then attach it to the controller:
 
 ```
 % Make an instance of the Haydon 43k4U linear stage class
@@ -121,12 +121,35 @@ tStage =
 >> tStage.maxPos=40;
 >> tStage.axisName='zAxis';
 >> tStage.controllerUnitsInMM=1.5305E-4; % We'll show how to derive this later
+```
 
-% The control class for the Z-jack is an AMS_SIN11. Let's make an instance of 
+Now it's time to make an instance of the controller.
+```
+% The controller class for this Z-jack is an AMS_SIN11. Let's make an instance of 
 % that and attach it to the stage we just made:
 >> A = AMS_SIN11(tStage);
->>
 
+% The following command will connect to the device and then immediately start 
+% a downward reference motion until it reaches the lower limit switch. This will
+% be considered the zero position. Locations upward from this are positive. 
+% YOUR SYSTEM MUST HAVE FUNCTIONAL LIMIT SWITCHES FOR THE REFERENCING MOVE TO WORK
+>> A.connect('COM8');
+Device returned:
+ K= 5/ 3,I= 2001/ 1,V= 10014/ 1,E= 100,,1/10thn=A
+Homing axis on AMS_SIN11..
+
+% Indeed it considers itself to be at 0 mm
+>> A.axisPosition
+ans =
+     0
+
+>> A.absoluteMove(10); %move up 10 mm
+>> A.axisPosition
+ans =
+   10.0000
+
+>> delete(A);
+Closing connection to AMS_SIN11 controller
 ```
 
 
