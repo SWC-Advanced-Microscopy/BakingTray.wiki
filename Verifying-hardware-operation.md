@@ -224,3 +224,5 @@ The X/Y sample stages translate the sample during a tile scan and drive the samp
 ## PIFOC
 The PIFOC will be controlled by ScanImage but now is a good time to get to know it and ensure it's behaving well. 
 Mount the objective you will be using into the PIFOC and start ScanImage.
+Run the [actuator tuning](http://scanimage.vidriotechnologies.com/display/SI2019/Using+the+Actuator+Tuning+Window) and set up reasonable parameters for, say, 5 depths spaced 10 μm apart. 
+Save these in the settings file as normal. 
