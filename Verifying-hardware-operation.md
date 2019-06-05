@@ -1,13 +1,5 @@
 Once you have the hardware assembled and connected to the PC it is time to check that it functions correctly. 
 
-## Installing BakingTray
-Before proceeding, clone the `master` branch of BakingTray and add its code directory and all sub-directories to the MATLAB path. 
-It is best to do this with a `setup.m` file containing the line of this sort: `addpath(genpath('C:\MATLAB\BakingTray\code'))` 
-This way you are robust to the possible changes of the directory structure in the future. 
-The `pathtool` GUI will also work if you prefer.
-Once this is done, you should work through the following and ensure that you can communicate with each piece of hardware. 
-Make a note of which classes you need to use and any communication details, such as COM port numbers. 
-
 ## Laser
 BakingTray communicates with the laser in order to stop acquisition should it drop out of modelock.
 Available laser control classes are in the [components/laser](https://github.com/SainsburyWellcomeCentre/BakingTray/tree/master/code/components/laser) directory.
