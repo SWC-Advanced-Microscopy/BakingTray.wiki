@@ -42,6 +42,8 @@ BakingTray is modular, so it's easy to [add classes to support stages from other
 ### The stage
 You will need a functioning 3-axis stage.
 For the X/Y plane, a [V-508](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-508-pimag-precision-linear-stage-1200210/) or [V-551](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-551-pimag-precision-linear-stage-1200204/) stages from PI are strongly recommended.
+Other PI stages with suitable travel range will also work. 
+Stages by other vendors will require a little coding to set them up. 
 The DRV014 from ThorLabs will work as a Z-jack with the BSC201 controller. 
 However, the API for the BSC201 is pretty buggy so you might want to look for a better solution. 
 
