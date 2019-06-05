@@ -87,16 +87,47 @@ Closing connection to Faulhaber MCDC motor controller
 
 
 ## The Z-jack
-The X/Y/Z sample translation stage is pushed up and down by what we will refer to as a Z-Jack.
+The X/Y/Z sample translation stage is pushed up and down by what we will refer to as a Z-jack, to distinguish it from any stage that might be driving the objective.
 You will now ensure that you can connect to the motor controller and issue motion commands. 
-Some motor controllers (such as that on the TC1000) are not calibrated and so you will also need to measure how many motor pulses there are per mm. 
-For this you will need a [Mitoyo measuring gauge sold by ThorLabs](https://www.thorlabs.de/thorproduct.cfm?partnumber=DGM05) and an [arm of some sort](https://fisso.com/en/fisso-products/fisso-produkte/) to clamp it to. 
-You can clamp to the thicker portion with a 9.5 mm diameter right below the main body (see the ThorLabs CAD PDF from the link above).
+Some motor controllers (such as that on the TC1000) are calibrated stepper motor drivers and so you will also need to measure how many motor pulses there are per mm. 
+Since this is the more complicated scenario, this is what will be demonstrated here. 
 
-### Basic connection
-First clear the stage and ensure that it can hit nothing.
-* Connect
-* Issue small motion commands
+
+### Connecting to the device
+Before proceeding with this step ensure the area surrounding the stage is clear of obstructions. 
+Remove the objective, the water bath, and the blade holder. 
+The [motion control classes page](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Motion-Control-Classes) describes how BakingTray handles motion control hardware. 
+Briefly, each physical motion axis consists of a linear stage and a controller for that stage. 
+BakingTray represents these as separate software entities: a class that inherits `linearstage` represents the stage and a class that inherits `linearcontroller` represents the stage controller. 
+To connect to the TC1000 Z-jack from the command line we would do:
+
+```
+% Make an instance of the Haydon 43k4U linear stage class
+>> tStage=haydon43K4U
+tStage = 
+  haydon43K4U with properties:
+
+          positionUnits: 'mm'
+                 axisID: ''
+         invertDistance: 1
+         positionOffset: 0
+    controllerUnitsInMM: 1
+               axisName: []
+                 minPos: []
+                 maxPos: []
+% That creates an instance of the class. This instance needs to be populated with reasonable settings:
+>> tStage.minPos=0;
+>> tStage.maxPos=40;
+>> tStage.axisName='zAxis';
+>> tStage.controllerUnitsInMM=1.5305E-4; % Just accept this number for now, we'll derive it later
+
+% The control class for the Z-jack is an AMS_SIN11. Let's make an instance of that and
+% attach it to the stage we just made:
+>> A = AMS_SIN11(tStage);
+>>
+
+```
+
 
 ### Ensuring limit switches work and repeatability is good
 The TC1000 has two limit switches on the Z-Drive.
@@ -107,8 +138,8 @@ We will be using the lower limit switch as a reference point so we need to ensur
 Cautiously lower the stage until it reaches the lower limit switch: you should find eventually the stage will fail to move down any further. 
 
 ### Calibrating
-If necessary you will need to calibrate the Z-stage
-
+For this you will need a [Mitoyo measuring gauge sold by ThorLabs](https://www.thorlabs.de/thorproduct.cfm?partnumber=DGM05) and an [arm of some sort](https://fisso.com/en/fisso-products/fisso-produkte/) to clamp it to. 
+You can clamp to the thicker portion with a 9.5 mm diameter right below the main body (see the ThorLabs CAD PDF from the link above).
 
 ## X/Y Stages
 The X/Y sample stages translate the sample during a tile scan and drive the sample into the blade during cutting. 
