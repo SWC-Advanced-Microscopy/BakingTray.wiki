@@ -28,13 +28,13 @@ status =
 >> c.isShutterOpen
 ans =
      0
->> c.openShutter; % So open the shutter
+>> c.openShutter; % Let's open the shutter
 >> c.isShutterOpen
 ans =
      1
 % Yep, shutter is now open
 
-% Let's read and change the wavelength
+% Let's read and then change the wavelength
 >> c.readWavelength
 ans =
    920
@@ -60,6 +60,30 @@ Closing serial communications with Chameleon laser
 ## Vibratome
 Most vibratomes consist of a DC motor that turns a cam which produces lateral motion of an assembly that in turns holds the blade. 
 You will now ensure you can set the vibratome to run at a desired speed and also stop the vibratome. 
+Attache the blade holder to the vibratome as you would for normal operation.
+You should try a range of speeds and choose the fastest speed that doesn't cause nasty resonances (you'll hear them). 
+The following sample session demonstrates this with the Faulhaber MCDC motor controller, with which we interface via a serial connection.
+```
+>> f=FaulhaberMCDC('COM2');
+Setting up Faulhaber MCDC3006 DC motor controller.
+Motor max speed: 60 revs per second.
+
+%Let's start a gentle vibration
+>> f.startVibrate(7); % You should now see a modest vibration of the blade
+>> f.stopVibrate;  % And we stop it
+
+% Try a range of speeds and stop once it becomes more noisy
+>> f.startVibrate(10); % quiet
+>> f.startVibrate(11); % quiet
+>> f.startVibrate(12); % still quiet
+>> f.startVibrate(13); % Getting loud
+>> f.startVibrate(12); % <--- This is the setting we'll use 
+>> f.stopVibrate;
+
+% Terminate the session
+>> delete(f)
+Closing connection to Faulhaber MCDC motor controller
+```
 
 
 ## The Z-jack
