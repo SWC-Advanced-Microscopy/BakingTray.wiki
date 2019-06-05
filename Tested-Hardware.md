@@ -25,7 +25,7 @@ The [PXIe-6124](http://www.ni.com/en-gb/shop/select/pxi-multifunction-io-module?
 * We use an [NI USB-6343](http://www.ni.com/en-gb/support/model.usb-6343.html) to control the PMT gains. This works but we see the following bug: there is a rare chance that, when BakingTray is open, switching off the PMTs causes MATLAB to crash. We work around this by disabling PMT auto-on and having BakingTray issue the PMT off command at the conclusion of acquisition. We experience no problems or acquisition failures when working like this. 
 
 ## Lasers
-BakingTray interacts with the laser to turn it off at the end of acquisition and stop acquisition if the laser fails to modelock. The system has been well tested with MaiTai lasers. There is a control class for Chameleon lasers, but this hasn't been well tested as of October 2017. 
+BakingTray interacts with the laser to turn it off at the end of acquisition and stop acquisition if the laser fails to modelock. The system has been well tested with MaiTai lasers. There is a also control class for Chameleon lasers, which has been less well tested but should work. 
 
 ## Motion control hardware
 * X/Y stage control tested with [PI V-551](https://www.physikinstrumente.co.uk/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-551-pimag-precision-linear-stage-1200204/#description) (C-891 controller), [PI V-508](https://www.physikinstrumente.co.uk/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-508-pimag-precision-linear-stage-1200210/) (C-891 controller), the Newport EPS300 controller has been tested but the code has not been maintained since about 2016.
