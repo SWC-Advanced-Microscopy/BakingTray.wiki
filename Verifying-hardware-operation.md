@@ -122,8 +122,8 @@ tStage =
 >> tStage.axisName='zAxis';
 >> tStage.controllerUnitsInMM=1.5305E-4; % We'll show how to derive this later
 
-% The control class for the Z-jack is an AMS_SIN11. Let's make an instance of that and
-% attach it to the stage we just made:
+% The control class for the Z-jack is an AMS_SIN11. Let's make an instance of 
+% that and attach it to the stage we just made:
 >> A = AMS_SIN11(tStage);
 >>
 
