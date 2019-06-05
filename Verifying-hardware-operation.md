@@ -148,10 +148,25 @@ ans =
 ans =
    10.0000
 
->> delete(A);
-Closing connection to AMS_SIN11 controller
+% Do not disconnect yet from the device.
 ```
 
+
+### Calibrating
+The stepper motor controller instructs the motor how many steps to take, it doesn't know anything about the number of mm the actuator has travelled.
+The conversion factor of mm to steps was defined above as: 
+```
+tStage.controllerUnitsInMM=1.5305E-4;
+```
+This value is correct for our hardware but you should derive it again here. 
+For this you will need a [Mitoyo measuring gauge sold by ThorLabs](https://www.thorlabs.de/thorproduct.cfm?partnumber=DGM05) and an [arm of some sort](https://fisso.com/en/fisso-products/fisso-produkte/) to clamp it to. 
+You can clamp to the thicker portion with a 9.5 mm diameter right below the main body (see the ThorLabs CAD PDF from the link above).
+```
+>> A.absoluteMove(10);
+>> A.attachedStage.controllerUnitsInMM=1; % scaling factor is now one to one
+>> A.attachedStage.maxPos=1E6; % Otherwise the controller will refuse to move the axis
+```
+Now set to the measuring gauge and make a note of the reading
 
 ### Ensuring limit switches work and repeatability is good
 The TC1000 has two limit switches on the Z-Drive.
@@ -160,10 +175,6 @@ The sensors work using induction and so don't touch any moving parts.
 When the stage passes these locations the motor controller automatically stops the motor. 
 We will be using the lower limit switch as a reference point so we need to ensure it's reliable.
 Cautiously lower the stage until it reaches the lower limit switch: you should find eventually the stage will fail to move down any further. 
-
-### Calibrating
-For this you will need a [Mitoyo measuring gauge sold by ThorLabs](https://www.thorlabs.de/thorproduct.cfm?partnumber=DGM05) and an [arm of some sort](https://fisso.com/en/fisso-products/fisso-produkte/) to clamp it to. 
-You can clamp to the thicker portion with a 9.5 mm diameter right below the main body (see the ThorLabs CAD PDF from the link above).
 
 ## X/Y Stages
 The X/Y sample stages translate the sample during a tile scan and drive the sample into the blade during cutting. 
