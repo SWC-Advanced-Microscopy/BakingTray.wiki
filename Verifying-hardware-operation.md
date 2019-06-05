@@ -181,12 +181,13 @@ ans =
    1.5310e-04
 ```
 That's very close to the value of 1.5305E-4 which we had measured previously. 
-Enter this back into the stage and return the max pos to a safe value
+Enter your value as shown below and return the max pos to a safe value
 ```
->> A.attachedStage.controllerUnitsInMM=1.310E-4;
+>> A.attachedStage.controllerUnitsInMM=1.310E-4; %Your value here
 >> A.attachedStage.maxPos=40;
 >> A.absoluteMove(10); % Get everything back as before
 ```
+Your Z-jack should now be calibrated. 
 
 ### Ensure repeatability is good
 Confirm that the stage moves as expected by taking a few 1 mm steps and reading the value of the gauge:
