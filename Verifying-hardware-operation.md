@@ -199,7 +199,16 @@ Confirm that the stage moves as expected by taking a few 1 mm steps and reading 
 >> A.relativeMove(-1);
 ```
 Ignore a value obtained right after a change of direction.
-
+To confirm that the referencing is repeatable do:
+```
+>> A.absoluteMove(10); % Place the gauge in the middle of its range and note the reading
+>> A.referenceStage;
+Homing axis on AMS_SIN11.................
+>> A.absoluteMove(10); % Note the reading
+```
+Repeat the above two or three times. 
+The readings at the start and end should match pretty closely. 
+If the readings are about 100 microns out, that is likely OK.
 
 
 ## X/Y Stages
