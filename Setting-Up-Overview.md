@@ -4,9 +4,8 @@
 * Ensure the hardware is [functioning correctly](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Verifying-hardware-operation).
 * Ensure that you are able to acquire images with ScanImage. 
 Testing has been done with the latest release of ScanImage 5.5 but BakingTray should also work with its premium equivalent and likely also with later versions.
-* The three-axis stage should be [aligned with the imaging plane](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures).
-* If you wish to cut the sample after each tile-scan you will need to bolt a vibrotome next to the objective.
-The procedure for doing this with a Leica unit is described by [Economo et al](https://elifesciences.org/articles/10566). 
+* The three-axis stage should be [aligned with the imaging plane](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures). 
+
 
 ## Installing Drivers
 * Install [MATLAB](https://www.mathworks.com/products/matlab.html). 
