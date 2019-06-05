@@ -8,10 +8,10 @@ Tile illumination artifacts have been removed during image assembly by [StitchIt
 
 ### For Users
 
-* [Setting up the system](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-Up-Overview)
-* [Usage instructions](https://github.com/BaselLaserMouse/BakingTray/wiki/System-Usage-Instructions)
-* [Tested hardware](https://github.com/BaselLaserMouse/BakingTray/wiki/Tested-Hardware)
+* [Setting up the system](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Setting-Up-Overview)
+* [Usage instructions](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/System-Usage-Instructions)
+* [Tested hardware](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Tested-Hardware)
 
 ### For Developers 
-[Contributions](https://github.com/BaselLaserMouse/BakingTray/wiki/Contributing-to-BakingTray) are welcome. 
-Please read the [developer notes](https://github.com/BaselLaserMouse/BakingTray/wiki/Developer-notes) and [code organization](https://github.com/BaselLaserMouse/BakingTray/wiki/Code-organization) pages. 
+[Contributions](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Contributing-to-BakingTray) are welcome. 
+Please read the [developer notes](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Developer-notes) and [code organization](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Code-organization) pages. 
