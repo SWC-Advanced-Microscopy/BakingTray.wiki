@@ -6,6 +6,7 @@ Installation: Getting Started
 <br />
 [Setting up: Overview](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-Up-Overview)
 <br />
+[Verifying hardware operation](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Verifying-hardware-operation)
 [Starting BakingTray](https://github.com/BaselLaserMouse/BakingTray/wiki/Starting-BakingTray-For-The-First-Time)
 <br />
 [Setting up ScanImage](https://github.com/BaselLaserMouse/BakingTray/wiki/Setting-up-ScanImage)
