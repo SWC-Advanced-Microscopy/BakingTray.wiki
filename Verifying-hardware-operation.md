@@ -214,7 +214,7 @@ If the readings are about 100 microns out, that is likely OK.
 
 ## X/Y Stages
 The X/Y sample stages translate the sample during a tile scan and drive the sample into the blade during cutting. 
-
+Detailed instructions for setting up [the PI stages](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/PI-Stage-Setup). 
 
 
 ## PIFOC
