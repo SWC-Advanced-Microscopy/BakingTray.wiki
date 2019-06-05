@@ -1,0 +1,1 @@
+Once you have the hardware assembled and connected to the PC it is time to check that it functions correctly. 
