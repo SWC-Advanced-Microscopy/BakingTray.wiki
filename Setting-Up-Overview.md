@@ -1,7 +1,7 @@
 ## Before you start
 
 * Ensure that you have [the required hardware](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware).
-* Ensure the hardware is [functioning correctlt](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Verifying-hardware-operation).
+* Ensure the hardware is [functioning correctly](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Verifying-hardware-operation).
 * Ensure that you are able to acquire images with ScanImage. 
 Testing has been done with the latest release of ScanImage 5.5 but BakingTray should also work with its premium equivalent and likely also with later versions.
 * The three-axis stage should be [aligned with the imaging plane](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures).
