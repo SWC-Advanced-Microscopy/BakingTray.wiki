@@ -15,7 +15,7 @@ The `pathtool` GUI will also work if you prefer.
 ## Setting up the hardware
 * Ensure the hardware is [functioning correctly](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Verifying-hardware-operation).
 * The three-axis stage should be [aligned with the imaging plane](https://github.com/BaselLaserMouse/BakingTray/wiki/Basic-calibrating-procedures). 
-* The PID loops on the X and Y stages should be tweaked.
+* [The PID loops on the X and Y stages should be tweaked](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/PI-Stage-Setup).
 
 
 ## Software installation
