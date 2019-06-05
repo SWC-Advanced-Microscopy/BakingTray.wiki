@@ -80,6 +80,8 @@ Motor max speed: 60 revs per second.
 Closing connection to Faulhaber MCDC motor controller
 ```
 
+BakingTray can also run devices such as the Leica VT1200 (the unit used by [Economo et al](https://elifesciences.org/articles/10566)) by gating its operation with a TTL pulse via the [JaneliaLeicaContoller](https://github.com/SainsburyWellcomeCentre/BakingTray/blob/master/code/components/cutting/JaneliaLeicaController.m) class. 
+
 
 ## The Z-jack
 The X/Y/Z sample translation stage is pushed up and down by what we will refer to as a Z-jack, to distinguish it from any stage that might be driving the objective.
