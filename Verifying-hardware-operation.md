@@ -162,19 +162,45 @@ This value is correct for our hardware but you should derive it again here.
 For this you will need a [Mitoyo measuring gauge sold by ThorLabs](https://www.thorlabs.de/thorproduct.cfm?partnumber=DGM05) and an [arm of some sort](https://fisso.com/en/fisso-products/fisso-produkte/) to clamp it to. 
 You can clamp to the thicker portion with a 9.5 mm diameter right below the main body (see the ThorLabs CAD PDF from the link above).
 ```
->> A.absoluteMove(10);
+>> A.absoluteMove(15);
+>> A.absoluteMove(10); % We will move down next. This gets rid of backlash
 >> A.attachedStage.controllerUnitsInMM=1; % scaling factor is now one to one
 >> A.attachedStage.maxPos=1E6; % Otherwise the controller will refuse to move the axis
 ```
-Now set to the measuring gauge and make a note of the reading
+Now set to the measuring gauge and make a note of the reading.
+Move the stage down by 10,000 steps:
+```
+A.relativeMove(-10000);
+```
+Take a note of the reading again. 
+The calibration value is the difference between those readings divided by 10,000. 
+In our case:
 
-### Ensuring limit switches work and repeatability is good
-The TC1000 has two limit switches on the Z-Drive.
-They are located to to the rear of the stage and look like yellow push-buttons. 
-The sensors work using induction and so don't touch any moving parts. 
-When the stage passes these locations the motor controller automatically stops the motor. 
-We will be using the lower limit switch as a reference point so we need to ensure it's reliable.
-Cautiously lower the stage until it reaches the lower limit switch: you should find eventually the stage will fail to move down any further. 
+```
+>> (3.218-1.687)/10000
+ans =
+   1.5310e-04
+```
+That's very close to the value of 1.5305E-4 which we had measured previously. 
+Enter this back into the stage and return the max pos to a safe value
+```
+>> A.attachedStage.controllerUnitsInMM=1.310E-4;
+>> A.attachedStage.maxPos=40;
+>> A.absoluteMove(10); % Get everything back as before
+```
+
+### Ensure repeatability is good
+Confirm that the stage moves as expected by taking a few 1 mm steps and reading the value of the gauge:
+```
+>> A.relativeMove(-1);
+>> A.relativeMove(-1);
+>> A.relativeMove(-1);
+>> A.relativeMove(-1);
+>> A.relativeMove(-1);
+```
+Ignore a value obtained right after a change of direction.
+
+
 
 ## X/Y Stages
 The X/Y sample stages translate the sample during a tile scan and drive the sample into the blade during cutting. 
