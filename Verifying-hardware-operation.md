@@ -162,7 +162,9 @@ This value is correct for our hardware but you should derive it again here.
 For this you will need a [Mitoyo measuring gauge sold by ThorLabs](https://www.thorlabs.de/thorproduct.cfm?partnumber=DGM05) and an [arm of some sort](https://fisso.com/en/fisso-products/fisso-produkte/) to clamp it to. 
 You can clamp to the thicker portion with a 9.5 mm diameter right below the main body (see the ThorLabs CAD PDF from the link above).
 The arm holding the gauge can be strong, so take care not to damage the gauge by driving the stage into it. 
+
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/settingUp/GaugeStage.jpg" width=350px />
+
 ```
 >> A.absoluteMove(15);
 >> A.absoluteMove(10); % We will move down next. This gets rid of backlash
