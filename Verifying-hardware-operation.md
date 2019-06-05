@@ -161,6 +161,7 @@ tStage.controllerUnitsInMM=1.5305E-4;
 This value is correct for our hardware but you should derive it again here. 
 For this you will need a [Mitoyo measuring gauge sold by ThorLabs](https://www.thorlabs.de/thorproduct.cfm?partnumber=DGM05) and an [arm of some sort](https://fisso.com/en/fisso-products/fisso-produkte/) to clamp it to. 
 You can clamp to the thicker portion with a 9.5 mm diameter right below the main body (see the ThorLabs CAD PDF from the link above).
+The arm holding the gauge can be strong, so take care not to damage the gauge by driving the stage into it. 
 ```
 >> A.absoluteMove(15);
 >> A.absoluteMove(10); % We will move down next. This gets rid of backlash
@@ -199,12 +200,13 @@ Confirm that the stage moves as expected by taking a few 1 mm steps and reading 
 >> A.relativeMove(-1);
 ```
 Ignore a value obtained right after a change of direction.
-To confirm that the referencing is repeatable do:
+To confirm that the referencing is repeatable you should move to an absolute position (10 mm in the following example), place the gauge at that point and take a reading, then reference the stage and move back there.  
+
 ```
->> A.absoluteMove(10); % Place the gauge in the middle of its range and note the reading
+>> A.absoluteMove(10); % Note reading on gauge
 >> A.referenceStage;
 Homing axis on AMS_SIN11.................
->> A.absoluteMove(10); % Note the reading
+>> A.absoluteMove(10); % Note the reading again
 ```
 Repeat the above two or three times. 
 The readings at the start and end should match pretty closely. 
