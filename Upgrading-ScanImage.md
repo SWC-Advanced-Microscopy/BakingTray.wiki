@@ -25,4 +25,4 @@ To port it over, do the following:
 * Close ScanImage
 * Copy the `ConfigData\YourScannerName_ResScanner_classData.mat` file from the old install to the new install.
 * Re-start scanimage. There should be no errors, if there are please file a BakingTray support issue.
-* Run `hSI.hScan2D.plotFov2VoltageCurve` and you should see your hold voltage curve. 
+* Run `hSI.hScan2D.plotFov2VoltageCurve` and you should see your old voltage curve. 
