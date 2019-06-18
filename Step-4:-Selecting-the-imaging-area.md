@@ -33,6 +33,7 @@ If this happens, switch to cutting thicker sections.
 If this is not an option, try cutting a couple of slightly thicker sections then switch back to your intended section thickness. 
 Once the sample surface is stable, move the objective down to about 20 to 35 microns beneath the surface. 
 This will be your first imaging depth.
+
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/23_move_objective_about_20microns_down.jpg" />
 
 ### Choosing an imaging area
