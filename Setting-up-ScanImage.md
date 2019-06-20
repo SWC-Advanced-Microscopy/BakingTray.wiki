@@ -23,6 +23,8 @@ BakingTray will automatically enable Fast Z when it starts scanning and will use
 
 ## Choosing scan settings for linear scanners
 
+The purpose of this section is to describe how to get a feeling for how long it will take to acquire data with linear scanners and what the images will look like. 
+Before proceeding with this step you should [calibrate the number of microns per pixel](https://github.com/BaselLaserMouse/BakingTray/wiki/Calibrating-the-number-of-microns-per-pixel-with-ScanImage).
 Linear scanners are slow and driving them too hard has trade-offs with image quality. 
 Here is how to determining scan settings and approximate imaging times:
 
