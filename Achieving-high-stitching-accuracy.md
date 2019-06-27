@@ -33,7 +33,9 @@ You will need to experiment and see the function help: note that `k` can be vect
 
 Once you have settings that look reasonable to the eye, note down the values. 
 
-Modify the scan settings file so it contains these numbers under a field called `lensDistort` e.g.
+Modify the scan settings file so it contains these numbers under a field called `lensDistort`. 
+You will also want to add the fields `affineMat` and `stitchingVoxelSize` to handle shear and to get exact numbers for the stitching accuracy. 
+**File an issue if you need help with this now. Docs to come.**
 
 ```
  setB:
@@ -46,6 +48,12 @@ Modify the scan settings file so it contains these numbers under a field called 
   slowMult: 1
   objRes: 53.44
   lensDistort: {rows: 0, cols: 0.03}
+  lensDistort: {rows: 0, cols: 0.03}
+  affineMat: 
+    - [1, -0.014,   0]
+    - [0.0,    1,   0]
+    - [0,      0,   1]
+  stitchingVoxelSize: {X: 0.673, Y: 0.658}
 ```
 
 You will likely need to repeat the measurements for different zoom values but not for different image resolutions. 
