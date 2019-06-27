@@ -145,6 +145,22 @@ setB:
   objRes: 53.44
 ```
 
+If you have linear scanners (galvo/galvo) then you will have two extra fields: the sample rate and pixel bin factor. 
+Your settings will therefore look like:
+```
+setA:
+  objective: nikon16x
+  pixelsPerLine: 512
+  linesPerFrame: 512
+  zoomFactor: 1.0
+  nominalMicronsPerPixel: 2.5
+  fastMult: 1
+  slowMult: 1
+  objRes: 54.7
+  pixBin: 2
+  sampRate: 2500000
+```
+
 The above is for square frames. 
 You should place the above file in the `SETTINGS` folder and call it `frameSizes.yml`.
 
