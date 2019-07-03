@@ -48,7 +48,6 @@ You will also want to add the fields `affineMat` and `stitchingVoxelSize` to han
   slowMult: 1
   objRes: 53.44
   lensDistort: {rows: 0, cols: 0.03}
-  lensDistort: {rows: 0, cols: 0.03}
   affineMat: 
     - [1, -0.014,   0]
     - [0.0,    1,   0]
