@@ -94,3 +94,10 @@ StitchingParameters:
   - [0.0, 0.0, 1.0]
 ```
 Save the recipe and re-stitch after each attempt.
+
+This affine matrix is equivalent to doing `imrotate` by -0.75 degrees:
+```
+  - [0.9999, -0.0131, 0.0]
+  - [0.0131, 0.9999,  0.0]
+  - [0.0,      0.0,   1.0]
+```
