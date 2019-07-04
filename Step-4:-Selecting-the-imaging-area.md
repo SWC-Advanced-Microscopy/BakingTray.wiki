@@ -9,7 +9,7 @@ Once opened, the button text will switch to "Close Shutter" and Shutter Open ind
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/20_open_the_laser_shutter.jpg" />
 
 ### Finding the sample surface
-
+Prepare the rig for imaging: turn off the lights **then** turn on the PMTs, etc. 
 Move the sample so the objective is over the middle of it and hit "Focus" in ScanImage.
 In this case the objective is on a motorized stage and can be controlled using both a hand-pad and ScanImage.
 The easiest way of finding the sample surface is place the objective a little too close to the sample and move it away whilst imaging. 
