@@ -15,7 +15,8 @@ In this case the objective is on a motorized stage and can be controlled using b
 The easiest way of finding the sample surface is place the objective a little too close to the sample and move it away whilst imaging. 
 The following image shows the very top of the sample surface.
 The image looks noisy as we are using a relatively low laser power and imaging with a 12 kHz scanner. 
-The image quality will be improved later. 
+You should use a lower power at this stage, as you'll be dwelling at a single FOV for a while and don't want to burn the sample. 
+The image quality will be improved later by turning up the laser power. 
 
 <a href="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/21_find_sample_surface_and_zero.jpg">
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/21_find_sample_surface_and_zero_thumb.jpg" />
