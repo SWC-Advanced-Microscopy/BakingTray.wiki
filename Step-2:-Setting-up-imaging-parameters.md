@@ -30,6 +30,7 @@ The separation bewtween these is listed in the text above the recipe: 15 microns
 We will decide _where_ to image next, when we tell the system where the sample is located. 
 * We will be cutting 60 micron thick sections (0.06 mm) at a cutting speed of 0.35 mm/s and the blade will cut a linear distance of 18 mm. This should be enough for the blade to get through sample and proceed a little further over the other side so the cut section clears the sample block.
 * It's also suggested that you change the sample ID. Above the default value is shown. 
+* Note that it is possible to [image multiple brains at once](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Imaging-multiple-brains-at-once).
 
 ### Select the image resolution
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/09_select_image_resolution.jpg" />
