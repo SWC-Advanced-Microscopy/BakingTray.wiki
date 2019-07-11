@@ -15,3 +15,4 @@ At the end of the acquisition you will use the [sampleSplitter]( https://github.
 ### Tips
 * It is most efficient to image either two or four brains as these configurations leave the least empty space between the samples. 
 * If imaging four brains, you may want to cut laterally rather than ventral to dorsal.
+* Ensure you make a record of which brain is which for when you split them up later on. It's easy to get confused, so take your time and make notes or take photos as you go. 
