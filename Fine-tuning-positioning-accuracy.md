@@ -32,7 +32,8 @@ Ensure [StitchIt](https://github.com/SainsburyWellcomeCentre/StitchIt) is instal
 Look at the tile overlap regions. 
 
 Can they be improved? Likely yes. 
-To do this, go into the recipe file and modify the `X` and `Y` values on the line that looks like: `VoxelSize: {X: 1.322, Y: 1.322, Z: 10.0}`. 
+To do this, go into the recipe file and modify the `X` and `Y` values on the line that looks like: `VoxelSize: {X: 1.322, Y: 1.322}`.
+This is the line just after `StitchingParameters`. 
 Change one at a time to see the effect.
 Then re-stitch.
 If you have no other sources of error, it's possible to get near-perfect stitching this way. 
