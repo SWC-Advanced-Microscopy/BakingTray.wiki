@@ -101,3 +101,13 @@ This affine matrix is equivalent to doing `imrotate` by -0.75 degrees:
   - [0.0131, 0.9999,  0.0]
   - [0.0,      0.0,   1.0]
 ```
+This is because:
+```
+>> cos(deg2rad(-0.75))
+ans =
+    0.9999
+
+>> sin(deg2rad(-0.75))   
+ans =
+   -0.0131
+```
