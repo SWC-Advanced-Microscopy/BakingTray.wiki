@@ -1,4 +1,6 @@
 ### Start MATLAB and ScanImage
+
+To start scanimage type `scanimage`
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartingBakingTray/01_start_scanimage.jpg" />
 
 Note we are loading a USR file with custom settings for our system.
