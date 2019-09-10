@@ -48,7 +48,7 @@ For this option to work, the ventral surface will need to need to be facing towa
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/ObtainingAPreviewImage/24_find_the_ventral_midline.jpg" />
 
 ### Confirming the area to image
-Press the green "Start" button in the main BakingTray window. 
+Press the green "Start" button (*Preview* in newer versions) in the main BakingTray window. 
 A new window, the Acquisition View, will appear.
 Press the "Preview Scan" button on the right (Until [this bug](https://github.com/BaselLaserMouse/BakingTray/issues/62) is fixed, wait until the scanning starts before changing any GUI values in ScanImage).
 This will image the area you selected at low resolution using only one optical plane so you can check if the sample is well positioned.
