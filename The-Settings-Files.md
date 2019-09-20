@@ -37,3 +37,9 @@ Thus, the motion commands going to this device will need to be modified.
 The easiest way of doing this is to create a stage class specific to this stage and use the `transformInputDistance` and `transformOutputDistance` properties to effect the conversion. 
 These properties can also be used to change units. Examples:
 * The `haydon43K4U` class which converts between stepper motor steps and mm. 
+
+### Startup File
+If present, a file named `SETTINGS\startup_bt.m` will run automatically once BakingTray has started. 
+This is done by `BakingTray.m`
+You may put whatever code you want to execute into this file.
+It is not sanity checked!
