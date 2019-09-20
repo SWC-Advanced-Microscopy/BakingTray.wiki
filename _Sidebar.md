@@ -40,6 +40,8 @@ User Instructions: setting up a sample
 
 Further User Instructions
 <br />
+[FAQ](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/FAQ)
+<br />
 [Problems & Solutions](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Acquisition-problems-and-solutions)
 
 For Developers
