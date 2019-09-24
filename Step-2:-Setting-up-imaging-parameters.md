@@ -42,18 +42,26 @@ Instructions for setting up this menu item if it doesn't exist are [here](https:
 Once you have done this, you will see that the image size in ScanImage and Tile Size in BakingTray have updated:   
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/10_image_resolution_selected.jpg" />
 
-Note: the tile size and image resolution shown in the above status text and in ScanImage are the values that will be used during acquisition. 
-So if you set the tile size with the pop-up menu then subsequently modify it manually in ScanImage, the value in the pop-up menu is no longer relevant and will be ignored.
+---
+### Advanced usage: non-standard image resolutions
+The tile size and image resolution shown in the above status text and in ScanImage are the values that will be used during acquisition. 
+If you set the tile size with the pop-up menu then subsequently modify it manually in ScanImage, the value in the pop-up menu is no longer relevant and will be ignored.
 The label text "Tile Size" will turn red when this happens as a warning, although you may proceed with the acquisition. 
 The label text will also turn red if the zoom setting in ScanImage is changed, since then the microns per pixel value in the pop-up menu is no longer correct. 
 
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/10a_res_mismatch.jpg" />
 
+BakingTray will honour the values you have chosen but you may well need to tweak stitching parameters _post-hoc_ to get nice stitching. 
+It is, therefore, not recommended you over-ride the built-in pixel size options
+
+---
 
 ### The ScanImage CHANNELS window
-Select which channels are to be saved using the "Save" checkboxes. Select which channels are to be displayed on-screen during acquisition using the "Display" checkboxes. 
+Select which channels are to be saved using the "Save" checkboxes in the [ScanImage Channels window](http://scanimage.vidriotechnologies.com/display/SI2019/Channels). 
+Select which channels are to be displayed on-screen during acquisition using the "Display" checkboxes. 
 These settings can not be changed once acquisition commences. 
-Displaying too much data to screen slows down the acquisition. 
+If you selected multiple channels to display, all but one will be disabled after the first section is complete once the acquisition begins. 
+This is done for performance reasons. 
 
 ### Next
 [Step 3: Preparing the sample](https://github.com/BaselLaserMouse/BakingTray/wiki/Step-3:-Preparing-the-sample)
