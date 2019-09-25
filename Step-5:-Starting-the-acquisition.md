@@ -29,12 +29,12 @@ If you haven't done this before, try "Default Exponential" and a constant of abo
 <a href="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartBake/28_check_z-intensity_and_set_power_and_gain.jpg">
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartBake/28_check_z-intensity_and_set_power_and_gain_thumb.jpg" /></a>
 
-Place the objective over the middle of the sample then hit "Grab" in the main ScanImage window. 
+Place the objective over a region containing mostly grey matter then hit "Grab" in the main ScanImage window. 
 You should see images of the sample at each depth and hopefully it will look similarly bright at each depth. 
 You can increase the ramp of the power with depth by making the depth constant smaller. 
 Once you have a good value, it can be reused for similar samples.
-Likely no single value will be perfect. 
-For example, in brains the signal is attenuated much faster with depth when imaging white matter compared to gray matter.
+Likely no single value will be perfect throughout the sample. 
+For example, in brains the signal is attenuated much faster with depth when imaging white matter compared to grey matter.
 
 
 ### Checklist
