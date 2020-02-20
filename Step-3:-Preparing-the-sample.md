@@ -32,9 +32,11 @@ Hit the "Slice" button to take one section.
 The system will start cutting and the button will say "Slicing", as shown above. 
 You may stop the procedure at any time by pressing "STOP SLICING". 
 The slice is taken using the parameters highlighted in yellow.
-The block will be moved upwards by the thickness value in the _Prepare GUI_ (not the main GUI) and cut at the speed listed in the Prepare GUI. 
-It will cut for the distance listed in the main GUI. 
-The reasons for this will become clear in the next steps. 
+The block will be moved upwards by the thickness value in the _Prepare GUI_ (not the main GUI) and cut at the speed listed in the Prepare GUI (The reasons for this will become clear in the next steps).
+It will cut for the distance listed in the main GUI (Cut Size). 
+Ensure that the blade proceeds 2 or 3 mm beyond the edge of the agar block.
+This helps the slices come away cleanly and float away from the objective. 
+ 
 
 ### Approach the imaging depth
 
