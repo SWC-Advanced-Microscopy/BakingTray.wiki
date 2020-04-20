@@ -12,3 +12,8 @@ We can attach "previewStacks" (see: https://github.com/raacampbell/autofinder) b
 ```
 hBT.scanner.attachPreviewStack
 ```
+
+You can acquire a tile at the current position by:
+```
+hBT.scanner.acquireTile
+```
