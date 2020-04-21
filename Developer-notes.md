@@ -29,3 +29,8 @@ Running with a simulated laser attached is useful, since it allows the acquisiti
 >> hBT.laser=dummyLaser;
 >> hBT.laser.parent=hBT;
 ```
+
+### How BakingTray access data from ScanImage to build the preview 
+The callback function `SIBT/tileAcqDone` is run by ScanImage each time a tile position has been acquired. 
+This happens because the `SIBT` constructor adds a listener to the ScanImage object at `hSI.hUserFunctions.acqDone`, one of the hooks for the ScanImage User-Functions.
+The `tileAcqDone` callback captures the last acquired images, downsamples them, and places them in `hBT.downSampledTileBuffer`, where other methods easily have access to the data. 
