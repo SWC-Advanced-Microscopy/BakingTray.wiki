@@ -15,7 +15,7 @@ hBT.scanner.attachPreviewStack(pStack) % Attach it to the scanner
 ```
 
 For details on the preview stack format see: https://github.com/raacampbell/autofinder
-
+Everything below is tested with stacks downsampled to 20 µm per pixel.
 
 ## Interacting with the dummy scanner
 The main window has a "Scanner" menu. 
@@ -55,3 +55,14 @@ hBT.xAxis.logMessageThreshFile=7;
 hBT.zAxis.logMessageThreshScreen=7;  
 hBT.zAxis.logMessageThreshFile=7;   
 ```
+
+## Stitching simulated data
+The easiest way is to name you simulated rig something like "TEST" then make a `stitchitConf_TEST.ini` file.
+In that file under `[tile]` set:
+```
+doDrop=0
+tileRotate=2
+tileFlipLR=0
+```
+
+You should now get acceptable stitching. 
