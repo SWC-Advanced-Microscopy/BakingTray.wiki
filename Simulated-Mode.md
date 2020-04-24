@@ -1,7 +1,7 @@
 BakingTray has a simulated or "dummy" mode which allows it to run on any OS with no hardware connected. 
 Not all features are supported. 
 The simulated mode was initially used only to assist in basic GUI development. 
-More recently (April 2020) it was extended to allow preview and baking by loading correctly formatted and downsampled past data.
+More recently (April 2020 on `dev`) it was extended to allow preview and baking by loading correctly formatted and downsampled past data.
 There are some restrictions still: it's only been tested with one optical plane and channel.
 Nonetheless, quite a lot is possible and simulated mode can easily be extended to encompass more features.
 
