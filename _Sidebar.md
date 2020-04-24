@@ -53,3 +53,5 @@ For Developers
 [Motion control classes](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Motion-Control-Classes)
 <br />
 [Contributing](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Contributing-to-BakingTray)
+<br />
+[Simulated mode](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Simulated-Mode)
