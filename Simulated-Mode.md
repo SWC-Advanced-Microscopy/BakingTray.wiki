@@ -23,8 +23,35 @@ Go there and select "Open dummy scanner": a new window opens.
 Here you can select "Scanner > Acquire Tile" to see the current physical section (top) and the current tile (bottom). 
 The position of the virtual stage in the stack is indicated by the red cross. 
 
-You can open the Prepare GUI (at the command line: `hBTview.previewSample`), edit the stage position and acquire a new tile.
+You can open the Prepare GUI (at the command line: `hBTview.startPrepareGUI`), edit the stage position and acquire a new tile.
 You can select "Scanner > Start Focus" to pan around the sample with the on-screen arrows or WASD whilst seeing the current tile update. 
 When you are finished you can "Scanner > Stop Focus". 
 
+## Preview and Bake
+Use the GUI to set a path to save the data to or at the command line do: `hBT.sampleSavePath='~/Desktop/TEMP';` or similar.
+Open the prepare GUI (at the command line": `hBTview.startPreviewSampleGUI`). 
+Press "Preview Scan" and you will see the the image appear tile-wise whilst the dummyScanner window updates. 
+For more advanced testing, you might want the GUI to update faster. 
+In this case you can disable updates of the dummyScanner window: `hBT.disabledAxisReadyCheckDuringAcq=true;`
+You can also control how many tiles must be acquired before the preview window updates.
+For example compare `hBTview.view_acquire.updatePreviewEveryNTiles=2;` to `hBTview.view_acquire.updatePreviewEveryNTiles=20;`
 
+Bake also works. 
+You can slightly speed up longer acquisitions by setting the following:
+```
+hBT.disabledAxisReadyCheckDuringAcq=true; % Skips some methods we don't care about
+
+% Reduce the number of screen updates for speed reasons
+hBT.scanner.displayAcquiredImages=false;
+hBTview.view_acquire.updatePreviewEveryNTiles=50;
+
+%Reduce the number of log messages
+hBT.logMessageThreshScreen=6;
+hBT.logMessageThreshFile=6;
+hBT.yAxis.logMessageThreshScreen=7;
+hBT.yAxis.logMessageThreshFile=7;
+hBT.xAxis.logMessageThreshScreen=7;
+hBT.xAxis.logMessageThreshFile=7;
+hBT.zAxis.logMessageThreshScreen=7;  
+hBT.zAxis.logMessageThreshFile=7;   
+```
