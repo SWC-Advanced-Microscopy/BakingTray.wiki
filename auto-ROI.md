@@ -2,6 +2,7 @@ This feature is under development.
 Everything below is subject to change. 
 
 ### Example
+Load a stake, take a preview image, find the threshold, calculate and display the bounding boxes. 
 ```
 hBT.scanner.attachPreviewStack(pStack);
 hBT.takeRapidPreview
