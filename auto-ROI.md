@@ -1,0 +1,49 @@
+This feature is under development. 
+Everything below is subject to change. 
+
+### Example
+```
+hBT.scanner.attachPreviewStack(pStack);
+hBT.takeRapidPreview
+hBT.getThreshold
+hBTview.view_acquire.overlayLastBoundingBoxes
+```
+
+In the API we find:
+```
+>> hBT.autoROI
+
+ans = 
+
+  struct with fields:
+
+    previewImages: [1x1 struct]
+            stats: [1x1 struct]
+
+>> hBT.autoROI.previewImages
+
+ans = 
+
+  struct with fields:
+
+               imStack: [962x570 double]
+                recipe: [1x1 recipe]
+    voxelSizeInMicrons: 20
+     tileSizeInMicrons: 966.6333
+              nSamples: []
+               fullFOV: 1
+
+>> hBT.autoROI.stats           
+
+ans = 
+
+  struct with fields:
+
+        origPixelSize: 20
+    rescaledPixelSize: 50
+             nSamples: []
+             settings: [1x1 struct]
+             roiStats: [1x1 struct]
+
+>> 
+```
