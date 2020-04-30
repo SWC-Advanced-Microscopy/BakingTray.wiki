@@ -2,14 +2,12 @@ This feature is under development.
 Everything below is subject to change. 
 
 ### Example
-Load a stake, take a preview image, find the threshold, calculate and display the bounding boxes. 
+Load a preview stack, "take" a preview image, find the threshold, calculate and display the bounding boxes. 
 ```
 hBT.scanner.attachPreviewStack(pStack);
-hBT.takeRapidPreview
+% press "Preview Scan" in the GUI
 hBT.getThreshold
-hBTview.view_acquire.overlayLastBoundingBoxes
 ```
-
 In the API we find:
 ```
 >> hBT.autoROI
@@ -47,4 +45,12 @@ ans =
              roiStats: [1x1 struct]
 
 >> 
+```
+
+You can now overlay the bounding boxes with `hBTview.view_acquire.overlayLastBoundingBoxes`. 
+You can even overlay the tile pattern:
+
+```
+z=hBT.recipe.tilePattern(false,false,hBT.autoROI.stats.roiStats.BoundingBoxDetails);
+hBTview.view_acquire.overlayTileGridOnImage(z)
 ```
