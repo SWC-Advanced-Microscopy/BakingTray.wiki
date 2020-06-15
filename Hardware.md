@@ -41,6 +41,10 @@ However, the exact specs will depend on what you are trying to image.
 We've run these rigs with both Spectraphysics and Coherent *lasers* and don't have a strong preference.
 If you don't have a relay between the scanners and your Pockels cell doesn't introduce too much GDD (they vary by crystal composition) then a pulse compressor isn't critical.
 
+The system can run with multiple lasers simultaneously, since this is supported by ScanImage. 
+However, BakingTray currently only monitors the modelock state of one laser. 
+There is no facility currently for re-imaging sections at a different wavelength or with a different laser.
+
 
 ## Motion Hardware
 PI stages are recommended and likely any stages from PI will be [supported out of the box](https://github.com/BaselLaserMouse/BakingTray/tree/master/code/components/motion).
