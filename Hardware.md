@@ -54,6 +54,7 @@ Better yet, a [PRO190SV-035 or PRO190SV-050](https://www.aerotech.co.uk/product-
 ## Vibratome
 You can use any vibratome. 
 The vibratome can be gated either [via TTL](https://github.com/SainsburyWellcomeCentre/BakingTray/blob/master/code/components/cutting/JaneliaLeicaController.m) or with a [FaulhaberMCDC](https://github.com/SainsburyWellcomeCentre/BakingTray/blob/master/code/components/cutting/FaulhaberMCDC.m) serial-based DC motor controller.
+A nice option is a Leica VT-1000 vibratome head and blade, which can be purchased as spare parts from the manufacturer.
 
 ## Fast Z focusing
 You will likely want to image multiple optical planes for each physical section. 
