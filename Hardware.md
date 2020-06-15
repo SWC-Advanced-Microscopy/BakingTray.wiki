@@ -56,6 +56,7 @@ For the X/Y plane, a [V-508](https://www.physikinstrumente.com/en/products/linea
 The larger, more heavy-duty, V-551 stages are better.
 Other PI stages with suitable travel range will also work. 
 Stages by other vendors will require a little coding to set them up. 
+You want the stages to be *fast* because the system spends a lot of time moving. 
 The vertical stage (Z-jack) is a little more tricky. 
 A DRV014 from ThorLabs will work as a Z-jack with the BSC201 controller, but this is hard to mount and the API for the BSC201 is pretty annoying to work with. 
 A better option is likely to buy a lift stage from Aerotech. 
