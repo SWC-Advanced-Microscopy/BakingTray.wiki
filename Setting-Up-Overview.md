@@ -2,7 +2,7 @@
 You should first ensure you have [the required hardware](https://github.com/BaselLaserMouse/BakingTray/wiki/Hardware) and that there is nothing obstructing you from acquiring data with ScanImage. 
 
 ## Setting up the PC
-* Install a recent version of [MATLAB](https://www.mathworks.com/products/matlab.html). 
+* Install a recent version of [MATLAB](https://www.mathworks.com/products/matlab.html). BakingTray has been tested recently on releases between R2017a and R2019b. We have noticed rare random hard-crashes of MATLAB in later releases (for sure in R2019a and R2019b). These were traced to 3D acceleration and occurred on both Win 7 and Win 10. Updating Nvidia drivers did not help but starting MATLAB in software OpenGL mode did get rid of the problem. 
 * If using PI stages, install the PI drivers for the stages and follow the instructions for setting up the MATLAB PI interface.
 If you need to install the SDK in order to compile the PI drivers, [you may find this link useful](http://ch.mathworks.com/matlabcentral/answers/101105-how-do-i-install-microsoft-windows-sdk-7-1).
 The PI MATLAB code will need to be in your path. 
