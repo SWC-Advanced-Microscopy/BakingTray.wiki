@@ -49,7 +49,7 @@ The vertical stage (Z-jack) is a little more tricky.
 A DRV014 from ThorLabs will work as a Z-jack with the BSC201 controller, but this is hard to mount and the API for the BSC201 is pretty annoying to work with. 
 A better option is likely to buy a lift stage from Aerotech. 
 An AVS-100 with 25 mm of travel will work.
-Better yet, a [PRO190SV-035 or PRO190SV-050](https://www.aerotech.co.uk/product-catalog/stages/lift-and-z-axis-stages/pro-sv.aspx?p=%2fproduct-catalog%2fstages%2flift-and-z-axis-stages.aspx)
+Better yet, a [PRO190SV-035 or PRO190SV-050](https://www.aerotech.co.uk/product-catalog/stages/lift-and-z-axis-stages/pro-sv.aspx?p=%2fproduct-catalog%2fstages%2flift-and-z-axis-stages.aspx).
 
 ## Vibratome
 You can use any vibratome. 
