@@ -42,10 +42,14 @@ BakingTray is modular, so it's easy to [add classes to support stages from other
 ### The stage
 You will need a functioning 3-axis stage.
 For the X/Y plane, a [V-508](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-508-pimag-precision-linear-stage-1200210/) or [V-551](https://www.physikinstrumente.com/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-551-pimag-precision-linear-stage-1200204/) stages from PI are strongly recommended.
+The larger, more heavy-duty, V-551 stages are better.
 Other PI stages with suitable travel range will also work. 
 Stages by other vendors will require a little coding to set them up. 
-The DRV014 from ThorLabs will work as a Z-jack with the BSC201 controller. 
-However, the API for the BSC201 is pretty buggy so you might want to look for a better solution. 
+The vertical stage (Z-jack) is a little more tricky. 
+A DRV014 from ThorLabs will work as a Z-jack with the BSC201 controller, but this is hard to mount and the API for the BSC201 is pretty annoying to work with. 
+A better option is likely to buy a lift stage from Aerotech. 
+An AVS-100 with 25 mm of travel will work.
+Better yet, a [PRO190SV-035 or PRO190SV-050](https://www.aerotech.co.uk/product-catalog/stages/lift-and-z-axis-stages/pro-sv.aspx?p=%2fproduct-catalog%2fstages%2flift-and-z-axis-stages.aspx)
 
 ## Vibratome
 You can use any vibratome. 
