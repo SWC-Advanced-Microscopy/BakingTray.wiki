@@ -25,13 +25,17 @@ The [PXIe-6124](http://www.ni.com/en-gb/shop/select/pxi-multifunction-io-module?
 * We use an [NI USB-6343](http://www.ni.com/en-gb/support/model.usb-6343.html) to control the PMT gains. This works but we see the following bug: there is a rare chance that, when BakingTray is open, switching off the PMTs causes MATLAB to crash. We work around this by disabling PMT auto-on and having BakingTray issue the PMT off command at the conclusion of acquisition. We experience no problems or acquisition failures when working like this. 
 
 ## Lasers
-BakingTray interacts with the laser to turn it off at the end of acquisition and stop acquisition if the laser fails to modelock. The system has been well tested with MaiTai lasers. There is a also control class for Chameleon lasers, which has been less well tested but should work. 
+BakingTray interacts with the laser to turn it off at the end of acquisition and stop acquisition if the laser fails to modelock. The system has been well tested with MaiTai and Chameleon lasers.
 
 ## Motion control hardware
 * X/Y stage control tested with [PI V-551](https://www.physikinstrumente.co.uk/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-551-pimag-precision-linear-stage-1200204/#description) (C-891 controller), [PI V-508](https://www.physikinstrumente.co.uk/en/products/linear-stages-and-actuators/stages-with-linear-motors-friction-free-magnetic-direct-drive/v-508-pimag-precision-linear-stage-1200210/) (C-891 controller), the Newport EPS300 controller has been tested but the code has not been maintained since about 2016.
 * Z stage control tested with ThorLabs DRV014 actuators (BSC201 controller), which works reliably with some minor hiccups sometimes occurring when connecting to the controller. 
 However,  in general ThorLabs motion controllers are *not* recommended as the Kinesis interface does not work in MATLAB (even though it's advertised as doing so), leaving only the APT interface which is buggy and annoying. 
-Also tested and working is the [PI L-310.20SD](https://www.physikinstrumente.co.uk/en/products/linear-stages/vertical-stages-with-stepper-dc-brushless-dc-bldc-motors/l-310-precision-z-stage-1202003/) driven by a C-663 controller. Note the load restriction on the L-310.
+Also tested and working is the [PI L-310.20SD](https://www.physikinstrumente.co.uk/en/products/linear-stages/vertical-stages-with-stepper-dc-brushless-dc-bldc-motors/l-310-precision-z-stage-1202003/) driven by a C-663 controller. 
+Note the load restriction on the L-310.
+With minimal addition work BakingTray will be able to control the beefy vertical stages from Aerotech. 
+An AVS-100 with 25 mm of travel will work. Better yet, a [PRO190SV-035 or PRO190SV-050](https://www.aerotech.co.uk/product-catalog/stages/lift-and-z-axis-stages/pro-sv.aspx?p=%2fproduct-catalog%2fstages%2flift-and-z-axis-stages.aspx).
+The Aerotech stages are probably the best option at present. 
 
 ## Vibratome
 Any vibrotome that can be activated using a TTL pulse will work. Control of the DC motor driving the vibrotome on the TissueCyte has been tested briefly but we prefer the Leica VT1000.
