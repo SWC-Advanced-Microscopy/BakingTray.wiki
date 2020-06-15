@@ -38,7 +38,7 @@ You ideally want a microscope with large FOV (>1 mm) that is flat and undistorte
 However, the exact specs will depend on what you are trying to image. 
 
 ## Lasers
-We've run these rigs with both Spectraphysics and Coherent *lasers* and don't have a strong preference.
+We've run these rigs with both Spectraphysics and Coherent lasers and don't have a strong preference.
 If you don't have a relay between the scanners and your Pockels cell doesn't introduce too much GDD (they vary by crystal composition) then a pulse compressor isn't critical.
 
 The system can run with multiple lasers simultaneously, since this is supported by ScanImage. 
