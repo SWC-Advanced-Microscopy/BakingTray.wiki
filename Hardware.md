@@ -28,7 +28,7 @@ See the [ScanImage docs](http://scanimage.vidriotechnologies.com/display/SIH/Sca
 
 ## Scanning Hardware
 BakingTray works with any scanning hardware and acquisition cards supported by [ScanImage](http://scanimage.vidriotechnologies.com/display/SIH/ScanImage+Home) and has been tested with both linear and resonant scanning. 
-We recommend resonant scanning as it is much faster for high resolution images even though there is an increase in shot noise due to the shorter dwell time.
+We recommend *resonant scanning* as it is much faster for high resolution images even though there is an increase in shot noise due to the shorter dwell time.
 You can compensate for the shorter dwell time by increasing laser power and decreasing PMT gain.
 Averaging frames is also possible.
 Unlike linear scanning at fast line periods, the bidirectional "comb" artifact is virtually gone with resonant scanning. 
@@ -36,6 +36,10 @@ In addition, we find ScanImage interacts better with BakingTray when running in 
 An 8 kHz scanner is recommended.
 You ideally want a microscope with large FOV (>1 mm) that is flat and undistorted.
 However, the exact specs will depend on what you are trying to image. 
+
+## Lasers
+We've run these rigs with both Spectraphysics and Coherent *lasers* and don't have a strong preference.
+If you don't have a relay between the scanners and your Pockels cell doesn't introduce too much GDD (they vary by crystal composition) then a pulse compressor isn't critical.
 
 
 ## Motion Hardware
