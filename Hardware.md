@@ -34,6 +34,9 @@ Averaging frames is also possible.
 Unlike linear scanning at fast line periods, the bidirectional "comb" artifact is virtually gone with resonant scanning. 
 In addition, we find ScanImage interacts better with BakingTray when running in resonant mode.
 An 8 kHz scanner is recommended.
+You ideally want a microscope with large FOV (>1 mm) that is flat and undistorted.
+However, the exact specs will depend on what you are trying to image. 
+
 
 ## Motion Hardware
 PI stages are recommended and likely any stages from PI will be [supported out of the box](https://github.com/BaselLaserMouse/BakingTray/tree/master/code/components/motion).
