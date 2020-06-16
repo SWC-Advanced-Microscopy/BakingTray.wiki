@@ -80,6 +80,10 @@ Motor max speed: 60 revs per second.
 Closing connection to Faulhaber MCDC motor controller
 ```
 
+Don't run the vibratome too fast. 
+Choose a slower speed that produces good results.
+If you run it too fast you will wear away the axel or the bearings and may need to replace the whole unit after a year or two. 
+
 BakingTray can also run devices such as the Leica VT1200 (the unit used by [Economo et al](https://elifesciences.org/articles/10566)) by gating its operation with a TTL pulse via the [JaneliaLeicaContoller](https://github.com/SainsburyWellcomeCentre/BakingTray/blob/master/code/components/cutting/JaneliaLeicaController.m) class. 
 
 
