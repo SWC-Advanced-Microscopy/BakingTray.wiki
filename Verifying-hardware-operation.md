@@ -86,7 +86,8 @@ BakingTray can also run devices such as the Leica VT1200 (the unit used by [Econ
 ## The Z-jack
 The X/Y/Z sample translation stage is pushed up and down by what we will refer to as a Z-jack, to distinguish it from any stage that might be driving the objective.
 You will now ensure that you can connect to the motor controller and issue motion commands. 
-Some motor controllers (such as that on the TC1000) are calibrated stepper motor drivers and so you will also need to measure how many motor pulses there are per mm. 
+Most devices, such as those sold by Aerotech, PI, or ThorLabs, will allow you to issue motion commands in mm.
+A few motor controllers (such as that on the TissueCyte 1000) are calibrated stepper motor drivers that require you to measure how many motor pulses there are per mm. 
 Since this is the more complicated scenario, this is what will be demonstrated here. 
 
 
