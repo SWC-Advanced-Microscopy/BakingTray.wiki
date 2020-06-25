@@ -1,4 +1,9 @@
 
+
+**THE DOCUMENTATION HAS MOVED** Please go to [http://bakingtray.mouse.vision](http://bakingtray.mouse.vision)
+
+
+
 ### Now is a good time to turn on the laser
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/05_power_on_laser.jpg" />
 
