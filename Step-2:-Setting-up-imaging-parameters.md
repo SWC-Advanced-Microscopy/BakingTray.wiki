@@ -4,7 +4,6 @@
 
 
 
-### Now is a good time to turn on the laser
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/SettingUpParameters/05_power_on_laser.jpg" />
 
 Hit the "Laser" button in the main view then press "Turn On" on the laser window. 
