@@ -1,5 +1,8 @@
 ### Start MATLAB and ScanImage
 
+**THE DOCUMENTATION HAS MOVED** Please go to [http://bakingtray.mouse.vision](http://bakingtray.mouse.vision)
+
+
 To start scanimage type `scanimage`
 <img src="https://raw.githubusercontent.com/wiki/BaselLaserMouse/BakingTray/images/StartingBakingTray/01_start_scanimage.jpg" />
 
