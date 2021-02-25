@@ -24,20 +24,6 @@ Installation: Calibration
 [Fine-tuning positioning accuracy](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Fine-tuning-positioning-accuracy)
 
 
-User Instructions: setting up a sample
-<br />
-[Step 1: Starting BakingTray](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Step-1:-Starting-BakingTray)
-<br />
-[Step 2: Setting imaging parameters](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Step-2:-Setting-up-imaging-parameters)
-<br />
-[Step 3: Preparing the sample](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Step-3:-Preparing-the-sample)
-<br />
-[Step 4: Selecting the imaging area](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Step-4:-Selecting-the-imaging-area)
-<br />
-[Step 5: Starting the acquisition](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Step-5:-Starting-the-acquisition)
-<br />
-[Step 6: Concluding the acquisition](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Step-6:-Concluding-or-restarting-the-acquisition)
-
 Further User Instructions
 <br />
 [FAQ](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/FAQ)
